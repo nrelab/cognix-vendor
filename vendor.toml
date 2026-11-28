@@ -180,15 +180,6 @@ packages = [
 "vte_generate_state_changes" = "cognix-vendor/vte/vte_generate_state_changes"
 
 [[vendor]]
-repo = "warp-proto-apis"
-rev = "78a78f21a75432bf0141e396fb318bf1694e47f0"
-packages = [
-  "warp_multi_agent_api",
-]
-[vendor.package_paths]
-"warp_multi_agent_api" = "cognix-vendor/warp-proto-apis/apis/multi_agent/v1/gen/rust"
-
-[[vendor]]
 repo = "winit"
 rev = "7ef01853ae3fe952e6014080a88dc4352662dfb1"
 packages = [

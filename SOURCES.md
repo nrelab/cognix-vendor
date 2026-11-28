@@ -21,7 +21,6 @@ Only repositories used as git dependencies by `cognix-dev`.
 | tink-rust | `0141035f04a5` | tink-core, tink-hybrid, tink-proto |
 | uneval | `df4d9fad372a` | uneval |
 | vte | `4b399c87b63b` | utf8parse, vte, vte_generate_state_changes |
-| warp-proto-apis | `78a78f21a754` | warp_multi_agent_api |
 | winit | `7ef01853ae3f` | dpi, winit |
 | workflows | `793a98ddda6e` | warp-workflows, warp-workflows-types |
 | yaml-rust | `51684719d010` | yaml-rust |
