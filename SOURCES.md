@@ -17,7 +17,6 @@ Only repositories used as git dependencies by `cognix-dev`.
 | rmcp | `c0f65dc441af` | rmcp, rmcp-macros |
 | rust-email_address | `b3e5205b4efd` | email_address |
 | rust-objc | `5b656827fa9f` | objc |
-| session-sharing-protocol | `3a12b871dfd1` | session-sharing-protocol |
 | tink-rust | `0141035f04a5` | tink-core, tink-hybrid, tink-proto |
 | uneval | `df4d9fad372a` | uneval |
 | vte | `4b399c87b63b` | utf8parse, vte, vte_generate_state_changes |

@@ -18,7 +18,6 @@ members = [
   "mermaid-to-svg/crates/dagre_rust",
   "rust-email_address",
   "rust-objc",
-  "session-sharing-protocol",
   "uneval",
   "yaml-rust",
 ]

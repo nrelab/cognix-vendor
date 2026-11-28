@@ -136,15 +136,6 @@ packages = [
 "objc" = "cognix-vendor/rust-objc/"
 
 [[vendor]]
-repo = "session-sharing-protocol"
-rev = "3a12b871dfd1019a66057e4d9b7d5c812b73ee8c"
-packages = [
-  "session-sharing-protocol",
-]
-[vendor.package_paths]
-"session-sharing-protocol" = "cognix-vendor/session-sharing-protocol/"
-
-[[vendor]]
 repo = "tink-rust"
 rev = "0141035f04a5e262b955c450857b689cff877469"
 packages = [
