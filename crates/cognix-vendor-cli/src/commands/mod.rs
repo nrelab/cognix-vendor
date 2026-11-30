@@ -171,7 +171,7 @@ pub fn run(cli: Cli) -> Result<()> {
                 output.as_deref(),
                 no_fail,
                 cli.offline,
-                false,
+                status::StatusMode::Summary,
             )
         }
         Command::Diff {
@@ -198,7 +198,7 @@ pub fn run(cli: Cli) -> Result<()> {
                 output.as_deref(),
                 no_fail,
                 cli.offline,
-                true,
+                status::StatusMode::Diff,
             )
         }
         Command::Report {

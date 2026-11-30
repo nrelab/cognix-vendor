@@ -46,8 +46,8 @@ Cognix Cargo.toml + Cargo.lock
 ## Future extensions
 
 - Multiple consumer snapshots (`metadata/<consumer>/`).
-- SBOM export in SPDX or CycloneDX format.
+- SPDX SBOM export (CycloneDX 1.5 SBOM export is already implemented).
 - Git source provenance, commit signatures, and allowlisted hosts.
-- License expression policy evaluation and full license text collection.
+- Full license text collection (SPDX expression evaluation is already implemented).
 - Signed release manifests and reproducible archive export.
 - CI that regenerates a snapshot and fails on uncommitted drift.
