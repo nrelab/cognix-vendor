@@ -1,0 +1,19 @@
+[package]
+name = "line-span"
+version = "0.1.5"
+authors = ["Christian Vallentin"]
+edition = "2018"
+description = "Find line ranges and jump between next and previous lines"
+keywords = ["text", "streaming", "line", "lines", "line-end"]
+categories = ["algorithms", "text-processing", "no-std"]
+license = "MIT"
+repository = "https://github.com/vallentin/line-span"
+documentation = "https://docs.rs/line-span"
+readme = "README.md"
+exclude = ["/tests/", "bench-lines.rs"]
+
+[features]
+default = ["alloc"]
+alloc = []
+
+[dependencies]

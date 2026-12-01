@@ -1,0 +1,3 @@
+[submodule "cfasttext-sys/cfasttext"]
+	path = cfasttext-sys/cfasttext
+	url = https://github.com/messense/cfasttext.git

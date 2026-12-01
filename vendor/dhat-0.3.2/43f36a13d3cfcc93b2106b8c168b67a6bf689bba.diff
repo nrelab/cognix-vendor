@@ -1,0 +1,25 @@
+diff --git a/Cargo.toml b/Cargo.toml
+index 51b81c1..606d74c 100644
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -15,6 +15,7 @@ categories = ["development-tools::profiling"]
+ 
+ [dependencies]
+ backtrace = "0.3.63"
++mintex = "0.1.2"
+ rustc-hash = "1.1"
+ lazy_static = "1.4"
+ parking_lot = "0.12"
+diff --git a/src/lib.rs b/src/lib.rs
+index 90223a2..6a9c843 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -363,7 +363,7 @@
+ 
+ use backtrace::SymbolName;
+ use lazy_static::lazy_static;
+-use parking_lot::Mutex;
++use mintex::Mutex;
+ use rustc_hash::FxHashMap;
+ use serde::Serialize;
+ use std::alloc::{GlobalAlloc, Layout, System};

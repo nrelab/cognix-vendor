@@ -1,0 +1,247 @@
+       Fresh unicode-xid v0.2.2
+       Fresh cfg-if v1.0.0
+       Fresh autocfg v1.0.1
+       Fresh smallvec v1.7.0
+       Fresh scopeguard v1.1.0
+       Fresh cc v1.0.72
+       Fresh adler v1.0.2
+       Fresh gimli v0.26.1
+warning: unused import: `core::mem`
+ --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/gimli-0.26.1/src/read/value.rs:3:5
+  |
+3 | use core::mem;
+  |     ^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` on by default
+
+warning: field is never read: `offset_entry_count`
+ --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/gimli-0.26.1/src/read/lists.rs:7:5
+  |
+7 |     offset_entry_count: u32,
+  |     ^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` on by default
+
+       Fresh itoa v0.4.8
+       Fresh lazy_static v1.4.0
+       Fresh rustc-demangle v0.1.21
+       Fresh thousands v0.2.0
+       Fresh rustc-hash v1.1.0
+warning: `gimli` (lib) generated 2 warnings
+       Fresh instant v0.1.12
+       Fresh proc-macro2 v1.0.32
+       Fresh lock_api v0.4.5
+       Fresh addr2line v0.17.0
+       Fresh quote v1.0.10
+       Fresh libc v0.2.107
+       Fresh memchr v2.4.1
+warning: unused variable: `ninfo`
+  --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/memchr-2.4.1/src/memmem/x86/avx.rs:83:13
+   |
+83 |             ninfo: &NeedleInfo,
+   |             ^^^^^ help: if this is intentional, prefix it with an underscore: `_ninfo`
+   |
+   = note: `#[warn(unused_variables)]` on by default
+
+warning: unused variable: `needle`
+  --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/memchr-2.4.1/src/memmem/x86/avx.rs:84:13
+   |
+84 |             needle: &[u8],
+   |             ^^^^^^ help: if this is intentional, prefix it with an underscore: `_needle`
+
+warning: unused variable: `haystack`
+  --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/memchr-2.4.1/src/memmem/x86/avx.rs:95:13
+   |
+95 |             haystack: &[u8],
+   |             ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_haystack`
+
+warning: unused variable: `needle`
+  --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/memchr-2.4.1/src/memmem/x86/avx.rs:96:13
+   |
+96 |             needle: &[u8],
+   |             ^^^^^^ help: if this is intentional, prefix it with an underscore: `_needle`
+
+       Fresh ryu v1.0.5
+warning: `memchr` (lib) generated 4 warnings
+       Fresh syn v1.0.81
+       Fresh parking_lot_core v0.8.5
+warning: use of deprecated function `std::sync::atomic::spin_loop_hint`: use hint::spin_loop instead
+ --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/parking_lot_core-0.8.5/src/spinwait.rs:9:24
+  |
+9 | use std::sync::atomic::spin_loop_hint;
+  |                        ^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(deprecated)]` on by default
+
+warning: use of deprecated function `std::sync::atomic::spin_loop_hint`: use hint::spin_loop instead
+  --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/parking_lot_core-0.8.5/src/spinwait.rs:16:9
+   |
+16 |         spin_loop_hint()
+   |         ^^^^^^^^^^^^^^
+
+       Fresh miniz_oxide v0.4.4
+       Fresh object v0.27.1
+warning: field is never read: `shndx_section`
+  --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/elf/symbol.rs:28:5
+   |
+28 |     shndx_section: SectionIndex,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(dead_code)]` on by default
+
+warning: field is never read: `index`
+  --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/elf/comdat.rs:61:5
+   |
+61 |     index: SectionIndex,
+   |     ^^^^^^^^^^^^^^^^^^^
+
+warning: field is never read: `header`
+  --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/macho/dyld_cache.rs:15:5
+   |
+15 |     header: &'data macho::DyldCacheHeader<E>,
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: field is never read: `file`
+   --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/macho/file.rs:382:5
+    |
+382 |     file: &'file MachOFile<'data, Mach, R>,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: field is never read: `file`
+   --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/macho/file.rs:413:5
+    |
+413 |     file: &'file MachOFile<'data, Mach, R>,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: field is never read: `file`
+   --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/macho/file.rs:471:5
+    |
+471 |     file: &'file MachOFile<'data, Mach, R>,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: field is never read: `file`
+   --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/pe/file.rs:384:5
+    |
+384 |     file: &'file PeFile<'data, Pe, R>,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: field is never read: `file`
+   --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/pe/file.rs:414:5
+    |
+414 |     file: &'file PeFile<'data, Pe, R>,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: field is never read: `file`
+   --> /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/object-0.27.1/src/read/pe/file.rs:471:5
+    |
+471 |     file: &'file PeFile<'data, Pe, R>,
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: `parking_lot_core` (lib) generated 2 warnings
+warning: `object` (lib) generated 9 warnings
+       Fresh serde_derive v1.0.130
+       Fresh parking_lot v0.11.2
+       Fresh serial_test_derive v0.5.1
+       Fresh backtrace v0.3.63
+   Compiling serde v1.0.130
+       Fresh serial_test v0.5.1
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=serde CARGO_MANIFEST_DIR=/home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/serde-1.0.130 CARGO_PKG_AUTHORS='Erick Tryzelaar <erick.tryzelaar@gmail.com>:David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='A generic serialization/deserialization framework' CARGO_PKG_HOMEPAGE='https://serde.rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=serde CARGO_PKG_REPOSITORY='https://github.com/serde-rs/serde' CARGO_PKG_VERSION=1.0.130 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=130 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' OUT_DIR=/home/njn/dev/dhat-rs/target/release/build/serde-285b6dc6222c9e45/out rustc --crate-name serde /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/serde-1.0.130/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="derive"' --cfg 'feature="serde_derive"' --cfg 'feature="std"' -C metadata=a446bdff4a090c02 -C extra-filename=-a446bdff4a090c02 --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern serde_derive=/home/njn/dev/dhat-rs/target/release/deps/libserde_derive-c754a0b57dfd279e.so --cap-lints warn -C link-arg=-fuse-ld=lld --cfg ops_bound --cfg core_reverse --cfg de_boxed_c_str --cfg de_boxed_path --cfg de_rc_dst --cfg core_duration --cfg integer128 --cfg range_inclusive --cfg iterator_try_fold --cfg num_nonzero --cfg serde_derive --cfg core_try_from --cfg num_nonzero_signed --cfg systemtime_checked_add --cfg std_atomic64 --cfg std_atomic`
+   Compiling serde_json v1.0.70
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=serde_json CARGO_MANIFEST_DIR=/home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/serde_json-1.0.70 CARGO_PKG_AUTHORS='Erick Tryzelaar <erick.tryzelaar@gmail.com>:David Tolnay <dtolnay@gmail.com>' CARGO_PKG_DESCRIPTION='A JSON serialization file format' CARGO_PKG_HOMEPAGE='' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=serde_json CARGO_PKG_REPOSITORY='https://github.com/serde-rs/json' CARGO_PKG_VERSION=1.0.70 CARGO_PKG_VERSION_MAJOR=1 CARGO_PKG_VERSION_MINOR=0 CARGO_PKG_VERSION_PATCH=70 CARGO_PKG_VERSION_PRE='' LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' OUT_DIR=/home/njn/dev/dhat-rs/target/release/build/serde_json-eb302638ee903930/out rustc --crate-name serde_json --edition=2018 /home/njn/.cargo/registry/src/github.com-1ecc6299db9ec823/serde_json-1.0.70/src/lib.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no --cfg 'feature="default"' --cfg 'feature="std"' -C metadata=2e406299e15af3ff -C extra-filename=-2e406299e15af3ff --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern itoa=/home/njn/dev/dhat-rs/target/release/deps/libitoa-8fa09739a7b12e77.rmeta --extern ryu=/home/njn/dev/dhat-rs/target/release/deps/libryu-67f560bc7789745e.rmeta --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rmeta --cap-lints warn -C link-arg=-fuse-ld=lld --cfg limb_width_64`
+   Compiling dhat v0.2.4 (/home/njn/dev/dhat-rs)
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=dhat CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name dhat --edition=2018 src/lib.rs --error-format=json --json=diagnostic-rendered-ansi --crate-type lib --emit=dep-info,metadata,link -C opt-level=3 -C embed-bitcode=no -C metadata=b92740f25e0cef1e -C extra-filename=-b92740f25e0cef1e --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rmeta --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rmeta --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rmeta --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rmeta --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rmeta --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rmeta --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rmeta -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=dhat CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name dhat --edition=2018 src/lib.rs --error-format=json --json=diagnostic-rendered-ansi --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --test -C metadata=e5e0ba3a47c45886 -C extra-filename=-e5e0ba3a47c45886 --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=ad_hoc CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name ad_hoc --edition=2018 examples/ad-hoc.rs --error-format=json --json=diagnostic-rendered-ansi --crate-type bin --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no -C metadata=c9784853a4cf013e -C extra-filename=-c9784853a4cf013e --out-dir /home/njn/dev/dhat-rs/target/release/examples -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=heap_panics CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_TARGET_TMPDIR=/home/njn/dev/dhat-rs/target/tmp LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name heap_panics --edition=2018 tests/heap-panics.rs --error-format=json --json=diagnostic-rendered-ansi --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --test -C metadata=d299c1adeb6fe308 -C extra-filename=-d299c1adeb6fe308 --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=assert_eq_failure CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_TARGET_TMPDIR=/home/njn/dev/dhat-rs/target/tmp LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name assert_eq_failure --edition=2018 tests/assert_eq-failure.rs --error-format=json --json=diagnostic-rendered-ansi --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --test -C metadata=f2090babba874ef6 -C extra-filename=-f2090babba874ef6 --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=assert_ne_failure CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_TARGET_TMPDIR=/home/njn/dev/dhat-rs/target/tmp LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name assert_ne_failure --edition=2018 tests/assert_ne-failure.rs --error-format=json --json=diagnostic-rendered-ansi --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --test -C metadata=79cdf8b39f5815c3 -C extra-filename=-79cdf8b39f5815c3 --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=assert_failure CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_TARGET_TMPDIR=/home/njn/dev/dhat-rs/target/tmp LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name assert_failure --edition=2018 tests/assert-failure.rs --error-format=json --json=diagnostic-rendered-ansi --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --test -C metadata=5728568dac3c5797 -C extra-filename=-5728568dac3c5797 --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=heap_testing CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name heap_testing --edition=2018 examples/heap-testing.rs --error-format=json --json=diagnostic-rendered-ansi --crate-type bin --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no -C metadata=c4ce638171fb2904 -C extra-filename=-c4ce638171fb2904 --out-dir /home/njn/dev/dhat-rs/target/release/examples -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=heap CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_TARGET_TMPDIR=/home/njn/dev/dhat-rs/target/tmp LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name heap --edition=2018 tests/heap.rs --error-format=json --json=diagnostic-rendered-ansi --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --test -C metadata=96792b62ec97df2f -C extra-filename=-96792b62ec97df2f --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=ad_hoc_panics CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_TARGET_TMPDIR=/home/njn/dev/dhat-rs/target/tmp LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name ad_hoc_panics --edition=2018 tests/ad-hoc-panics.rs --error-format=json --json=diagnostic-rendered-ansi --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --test -C metadata=c8874b94900b0c46 -C extra-filename=-c8874b94900b0c46 --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=heap CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name heap --edition=2018 examples/heap.rs --error-format=json --json=diagnostic-rendered-ansi --crate-type bin --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no -C metadata=b8463ce9fd440f77 -C extra-filename=-b8463ce9fd440f77 --out-dir /home/njn/dev/dhat-rs/target/release/examples -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+     Running `CARGO=/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/bin/cargo CARGO_CRATE_NAME=ad_hoc CARGO_MANIFEST_DIR=/home/njn/dev/dhat-rs CARGO_PKG_AUTHORS='Nicholas Nethercote <n.nethercote@gmail.com>' CARGO_PKG_DESCRIPTION='A library for heap profiling and ad hoc profiling with DHAT.' CARGO_PKG_HOMEPAGE='https://github.com/nnethercote/dhat-rs' CARGO_PKG_LICENSE='MIT OR Apache-2.0' CARGO_PKG_LICENSE_FILE='' CARGO_PKG_NAME=dhat CARGO_PKG_REPOSITORY='https://github.com/nnethercote/dhat-rs' CARGO_PKG_VERSION=0.2.4 CARGO_PKG_VERSION_MAJOR=0 CARGO_PKG_VERSION_MINOR=2 CARGO_PKG_VERSION_PATCH=4 CARGO_PKG_VERSION_PRE='' CARGO_PRIMARY_PACKAGE=1 CARGO_TARGET_TMPDIR=/home/njn/dev/dhat-rs/target/tmp LD_LIBRARY_PATH='/home/njn/dev/dhat-rs/target/release/deps:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/.rustup/toolchains/1.57.0-x86_64-unknown-linux-gnu/lib:/home/njn/local/lib:' rustc --crate-name ad_hoc --edition=2018 tests/ad-hoc.rs --error-format=json --json=diagnostic-rendered-ansi --emit=dep-info,link -C opt-level=3 -C embed-bitcode=no --test -C metadata=fd0a73a6f4973025 -C extra-filename=-fd0a73a6f4973025 --out-dir /home/njn/dev/dhat-rs/target/release/deps -L dependency=/home/njn/dev/dhat-rs/target/release/deps --extern backtrace=/home/njn/dev/dhat-rs/target/release/deps/libbacktrace-d53eedf75d0000d9.rlib --extern dhat=/home/njn/dev/dhat-rs/target/release/deps/libdhat-b92740f25e0cef1e.rlib --extern lazy_static=/home/njn/dev/dhat-rs/target/release/deps/liblazy_static-0df5d4f37a836555.rlib --extern parking_lot=/home/njn/dev/dhat-rs/target/release/deps/libparking_lot-e4d6ece13b4ddc17.rlib --extern rustc_hash=/home/njn/dev/dhat-rs/target/release/deps/librustc_hash-b9f4fe14ba24e9a5.rlib --extern serde=/home/njn/dev/dhat-rs/target/release/deps/libserde-a446bdff4a090c02.rlib --extern serde_json=/home/njn/dev/dhat-rs/target/release/deps/libserde_json-2e406299e15af3ff.rlib --extern serial_test=/home/njn/dev/dhat-rs/target/release/deps/libserial_test-df9d40a86f696ef1.rlib --extern thousands=/home/njn/dev/dhat-rs/target/release/deps/libthousands-3182228cb3cec85e.rlib -C link-arg=-fuse-ld=lld`
+    Finished release [optimized] target(s) in 5.27s
+     Running `/home/njn/dev/dhat-rs/target/release/deps/dhat-e5e0ba3a47c45886`
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running `/home/njn/dev/dhat-rs/target/release/deps/ad_hoc-fd0a73a6f4973025`
+
+running 1 test
+test main ... FAILED
+
+failures:
+
+---- main stdout ----
+dhat: Total:     106 units in 4 events
+dhat: The data has been saved to the memory buffer
+dhat: json = `{
+  "dhatFileVersion": 2,
+  "mode": "rust-ad-hoc",
+  "verb": "Allocated",
+  "bklt": false,
+  "bkacc": false,
+  "bu": "unit",
+  "bsu": "units",
+  "bksu": "events",
+  "tu": "µs",
+  "Mtu": "s",
+  "cmd": "/home/njn/dev/dhat-rs/target/release/deps/ad_hoc-fd0a73a6f4973025",
+  "pid": 41261,
+  "te": 43,
+  "pps": [
+    {
+      "tb": 1,
+      "tbk": 1,
+      "fs": [
+        1,
+        2
+      ]
+    },
+    {
+      "tb": 100,
+      "tbk": 1,
+      "fs": [
+        1,
+        3
+      ]
+    },
+    {
+      "tb": 3,
+      "tbk": 1,
+      "fs": [
+        1,
+        4
+      ]
+    },
+    {
+      "tb": 2,
+      "tbk": 1,
+      "fs": [
+        1,
+        5
+      ]
+    }
+  ],
+  "ftbl": [
+    "[root]",
+    "0x5556da74a0dd: dhat::ad_hoc_event (???:0:0)",
+    "0x5556da73be98: core::ops::function::FnOnce::call_once (???:0:0)",
+    "0x5556da73be8d: core::ops::function::FnOnce::call_once (???:0:0)",
+    "0x5556da73beae: core::ops::function::FnOnce::call_once (???:0:0)",
+    "0x5556da73bea3: core::ops::function::FnOnce::call_once (???:0:0)"
+  ]
+}`
+thread 'main' panicked at 'assertion failed: y(\"ad_hoc::f2 (ad-hoc.rs:5:5)\")', tests/ad-hoc.rs:142:9
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+
+
+failures:
+    main
+
+test result: FAILED. 0 passed; 1 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+error: test failed, to rerun pass '--test ad-hoc'
