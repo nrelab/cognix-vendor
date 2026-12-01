@@ -131,8 +131,9 @@ fn export_cargo_config(options: &ExportOptions) -> Result<ExportResult> {
 
     let output = paths::absolute_path(output)?;
     let output_parent = output.parent().unwrap_or_else(|| Path::new("."));
+    let path_base = cargo_config_base(output_parent);
     let adjusted_text =
-        adjust_configuration(&generated_text, &options.consumer.vendor_dir, output_parent)?;
+        adjust_configuration(&generated_text, &options.consumer.vendor_dir, path_base)?;
 
     let mut backup: Option<PathBuf> = None;
     let rendered = if output.is_file() {
@@ -199,6 +200,19 @@ fn result(format: &str, output: Option<&Path>, backup: Option<&Path>) -> ExportR
         format: format.to_owned(),
         output: output.map(|path| path.display().to_string()),
         backup: backup.map(|path| path.display().to_string()),
+    }
+}
+
+/// Cargo resolves relative paths in `.cargo/config.toml` against the
+/// directory containing `.cargo`, not the config file's own directory.
+fn cargo_config_base(output_parent: &Path) -> &Path {
+    if output_parent
+        .file_name()
+        .is_some_and(|name| name == ".cargo")
+    {
+        output_parent.parent().unwrap_or(output_parent)
+    } else {
+        output_parent
     }
 }
 
@@ -350,6 +364,16 @@ mod tests {
             paths::lexical_normalize(&consumer.vendor_dir)
         );
         assert!(directory.starts_with("../"));
+    }
+
+    #[test]
+    fn cargo_config_base_uses_parent_of_dot_cargo() {
+        let project = Path::new("/repo/cognix");
+        assert_eq!(cargo_config_base(&project.join(".cargo")), project);
+        assert_eq!(
+            cargo_config_base(Path::new("/repo/config")),
+            Path::new("/repo/config")
+        );
     }
 
     #[test]

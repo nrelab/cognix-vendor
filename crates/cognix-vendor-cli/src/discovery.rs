@@ -216,7 +216,11 @@ pub fn verify_recorded_lockfile_checksum(
 }
 
 fn run_cargo_metadata(manifest: &Path, offline: bool) -> Result<Metadata> {
-    let mut options = vec!["--locked".to_owned()];
+    // `--all-features` is required: `cargo vendor` emits sources for every
+    // optional and feature-gated dependency in the lockfile closure, while a
+    // default `cargo metadata` resolve only covers enabled features. The
+    // snapshot must describe everything the vendor tree can contain.
+    let mut options = vec!["--locked".to_owned(), "--all-features".to_owned()];
     if offline {
         options.push("--offline".to_owned());
     }

@@ -1,9 +1,21 @@
-# Add approved source rules as the repository policy matures.
+# Source policy for vendored dependencies.
 # Prefer immutable Git revisions in consumer Cargo.lock files.
 
 [git]
 require_locked_revision = true
 allow_unpinned = false
+
+# Only GitHub is an approved host for Git dependencies.
+allowed_hosts = ["github.com"]
+
+# Approved Git repositories. Keep in sync with the consumer's Cargo.toml.
+allowed_repositories = [
+    "https://github.com/nrelab/cmdforge.git",
+    "https://github.com/nrelab/cognix-proto-apis.git",
+    "https://github.com/nrelab/cognix-session.git",
+    "https://github.com/nrelab/cognix-vendor.git",
+    "https://github.com/servo/core-foundation-rs",
+]
 
 [registry]
 allow_crates_io = true

@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "consumer": "cognix",
+  "lockfile_sha256": "5780378ba4f9264d32fa0a93102c3f1c7627e56f13666dfd28e8c583097ee658",
+  "source_count": 5,
+  "sources": [
+    {
+      "url": "https://github.com/nrelab/cmdforge.git",
+      "host": "github.com",
+      "packages": [
+        {
+          "name": "cognix-cmdforge",
+          "version": "0.0.0",
+          "reference": "rev b5011c627260fb571ee0a9638aed0cbc8e7bfbf9",
+          "revision": "b5011c627260fb571ee0a9638aed0cbc8e7bfbf9"
+        },
+        {
+          "name": "cognix-completion-metadata",
+          "version": "0.0.0",
+          "reference": "rev b5011c627260fb571ee0a9638aed0cbc8e7bfbf9",
+          "revision": "b5011c627260fb571ee0a9638aed0cbc8e7bfbf9"
+        }
+      ],
+      "pinned": true,
+      "references": [
+        "rev b5011c627260fb571ee0a9638aed0cbc8e7bfbf9"
+      ],
+      "resolved_revisions": [
+        "b5011c627260fb571ee0a9638aed0cbc8e7bfbf9"
+      ]
+    },
+    {
+      "url": "https://github.com/nrelab/cognix-proto-apis.git",
+      "host": "github.com",
+      "packages": [
+        {
+          "name": "cognix_multi_agent_api",
+          "version": "0.0.0",
+          "reference": "rev 3090d3128d487a24616476e00e427f819eb412f9",
+          "revision": "3090d3128d487a24616476e00e427f819eb412f9"
+        }
+      ],
+      "pinned": true,
+      "references": [
+        "rev 3090d3128d487a24616476e00e427f819eb412f9"
+      ],
+      "resolved_revisions": [
+        "3090d3128d487a24616476e00e427f819eb412f9"
+      ]
+    },
+    {
+      "url": "https://github.com/nrelab/cognix-session.git",
+      "host": "github.com",
+      "packages": [
+        {
+          "name": "cognix-session",
+          "version": "0.0.0",
+          "reference": "rev a274f71f7a8afc87ccd38f6f803f2d29b694f004",
+          "revision": "a274f71f7a8afc87ccd38f6f803f2d29b694f004"
+        }
+      ],
+      "pinned": true,
+      "references": [
+        "rev a274f71f7a8afc87ccd38f6f803f2d29b694f004"
+      ],
+      "resolved_revisions": [
+        "a274f71f7a8afc87ccd38f6f803f2d29b694f004"
+      ]
+    },
+    {
+      "url": "https://github.com/nrelab/cognix-vendor.git",
+      "host": "github.com",
+      "packages": [
+        {
+          "name": "command-corrections",
+          "version": "0.0.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "cosmic-text",
+          "version": "0.12.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "dagre_rust",
+          "version": "0.0.5",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "difflib",
+          "version": "0.4.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "dpi",
+          "version": "0.1.1",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "dwrote",
+          "version": "0.11.5",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "email_address",
+          "version": "0.2.3",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "file-id",
+          "version": "0.2.2",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "font-kit",
+          "version": "0.12.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "mermaid_to_svg",
+          "version": "0.1.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "notify",
+          "version": "8.0.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "notify-debouncer-full",
+          "version": "0.5.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "notify-types",
+          "version": "2.0.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "objc",
+          "version": "0.2.7",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "pathfinder_simd",
+          "version": "0.5.4",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "rmcp",
+          "version": "0.10.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "rmcp-macros",
+          "version": "0.10.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "tikv-jemalloc-sys",
+          "version": "0.6.1+5.3.0-1-g0d7a26e9b6faa4ea33601ee605b5d86b68ff7790",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "tikv-jemallocator",
+          "version": "0.6.1",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "tink-core",
+          "version": "0.3.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "tink-hybrid",
+          "version": "0.3.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "tink-proto",
+          "version": "0.3.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "uneval",
+          "version": "0.2.3",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "utf8parse",
+          "version": "0.2.1",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "vte",
+          "version": "0.13.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "vte_generate_state_changes",
+          "version": "0.1.1",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "warp-workflows",
+          "version": "0.1.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "warp-workflows-types",
+          "version": "0.1.0",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "winit",
+          "version": "0.30.1",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        },
+        {
+          "name": "yaml-rust",
+          "version": "0.4.5",
+          "reference": "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b",
+          "revision": "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+        }
+      ],
+      "pinned": true,
+      "references": [
+        "rev 0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+      ],
+      "resolved_revisions": [
+        "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+      ]
+    },
+    {
+      "url": "https://github.com/servo/core-foundation-rs",
+      "host": "github.com",
+      "packages": [
+        {
+          "name": "core-foundation",
+          "version": "0.10.1",
+          "reference": "rev 0bcad1e103ead6bd71c4e5f85598ada9508e3a82",
+          "revision": "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
+        },
+        {
+          "name": "core-foundation-sys",
+          "version": "0.8.7",
+          "reference": "rev 0bcad1e103ead6bd71c4e5f85598ada9508e3a82",
+          "revision": "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
+        },
+        {
+          "name": "core-graphics",
+          "version": "0.25.0",
+          "reference": "rev 0bcad1e103ead6bd71c4e5f85598ada9508e3a82",
+          "revision": "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
+        },
+        {
+          "name": "core-graphics-types",
+          "version": "0.2.0",
+          "reference": "rev 0bcad1e103ead6bd71c4e5f85598ada9508e3a82",
+          "revision": "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
+        },
+        {
+          "name": "core-text",
+          "version": "21.0.0",
+          "reference": "rev 0bcad1e103ead6bd71c4e5f85598ada9508e3a82",
+          "revision": "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
+        }
+      ],
+      "pinned": true,
+      "references": [
+        "rev 0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
+      ],
+      "resolved_revisions": [
+        "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
+      ]
+    }
+  ]
+}

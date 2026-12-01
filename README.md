@@ -99,10 +99,11 @@ docs/                       Architecture and operations documentation
 
 ## Status
 
-Scaffold / early MVP. The CLI is designed to be extended as Cognix's dependency
-inventory and source policies are finalized. The environment used to generate
-this scaffold did not have Rust/Cargo installed, so compilation and tests have
-not yet been run here.
+Early MVP, validated against the real Cognix workspace: `discover`, `licenses`,
+and `status` run cleanly over Cognix's ~1,350-package graph (0 policy errors).
+`vendor/` and `metadata/cognix/` are populated by `sync`. The CLI is designed
+to be extended as Cognix's dependency inventory and source policies are
+finalized.
 
 ## License
 

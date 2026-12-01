@@ -69,6 +69,12 @@ fn tokenize(expression: &str) -> std::result::Result<Vec<Token>, String> {
                 chars.next();
                 tokens.push(Token::Close);
             }
+            // Cargo accepts the deprecated `/` separator in license metadata
+            // (for example `MIT/Apache-2.0`) as a synonym for `OR`.
+            '/' => {
+                chars.next();
+                tokens.push(Token::Or);
+            }
             _ if is_identifier_char(character) => {
                 let start = chars.peek().map(|(index, _)| *index).unwrap_or(0);
                 let mut end = start;
@@ -216,9 +222,20 @@ mod tests {
     }
 
     #[test]
+    fn parses_cargo_slash_separator_as_or() {
+        for expression in ["MIT/Apache-2.0", "MIT / Apache-2.0", "Apache-2.0/MIT"] {
+            let alternatives = license_alternatives(expression).expect("parse");
+            assert_eq!(alternatives.len(), 2, "{expression}");
+        }
+        let alternatives = license_alternatives("MIT/Apache-2.0/MPL-2.0").expect("parse");
+        assert_eq!(alternatives.len(), 3);
+    }
+
+    #[test]
     fn rejects_malformed_expressions() {
         assert!(license_alternatives("MIT AND").is_err());
         assert!(license_alternatives("(MIT").is_err());
-        assert!(license_alternatives("MIT / Apache-2.0").is_err());
+        assert!(license_alternatives("MIT /").is_err());
+        assert!(license_alternatives("/ MIT").is_err());
     }
 }

@@ -192,6 +192,15 @@ pub fn parse_git_source(rest: &str) -> GitSourceRef {
             git.resolved_revision = Some(fragment.to_owned());
         }
     }
+    // Cargo omits the `#<sha>` fragment when `rev` already names a full
+    // commit hash; in that case the requested revision is the resolved one.
+    if git.resolved_revision.is_none() {
+        if let Some(rev) = &git.rev {
+            if rev.len() == 40 && rev.bytes().all(|byte| byte.is_ascii_hexdigit()) {
+                git.resolved_revision = Some(rev.clone());
+            }
+        }
+    }
     git.pinned = git.rev.is_some();
     git
 }
@@ -330,6 +339,18 @@ mod tests {
         );
         assert!(parsed.pinned);
         assert_eq!(parsed.host().as_deref(), Some("github.com"));
+    }
+
+    #[test]
+    fn full_hash_rev_without_fragment_is_the_resolved_revision() {
+        let parsed = parse_git_source(
+            "https://github.com/nrelab/cognix-session.git?rev=a274f71f7a8afc87ccd38f6f803f2d29b694f004",
+        );
+        assert_eq!(
+            parsed.resolved_revision.as_deref(),
+            Some("a274f71f7a8afc87ccd38f6f803f2d29b694f004")
+        );
+        assert!(parsed.has_resolved_revision());
     }
 
     #[test]

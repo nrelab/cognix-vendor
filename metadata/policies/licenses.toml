@@ -1,6 +1,50 @@
-# Illustrative allowlist only. Confirm compatibility with Cognix's licensing model
-# and each upstream package's actual license before distribution.
-allowed = ["MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "ISC"]
+# License policy for vendored third-party sources.
+# This is a policy starting point, not a legal determination.
+# The allowlist mirrors cognix/deny.toml plus identifiers observed in the
+# resolved graph (SPDX exceptions and permissive variants).
+version = 1
+
+# SPDX license identifiers and exception identifiers accepted for
+# redistribution. Keep in sync with cognix/deny.toml's [licenses].allow.
+allowed = [
+    "0BSD",
+    "Apache-2.0",
+    "BSD-1-Clause",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "BSL-1.0",
+    "CC0-1.0",
+    "CDLA-Permissive-2.0",
+    "ISC",
+    "LLVM-exception",
+    "MIT",
+    "MIT-0",
+    "MPL-2.0",
+    "NCSA",
+    "Unlicense",
+    "Unicode-3.0",
+    "Unicode-DFS-2016",
+    "Zlib",
+    "zlib-acknowledgement",
+]
+
+# SPDX identifiers that are explicitly rejected. Copyleft licenses are
+# intentionally absent: expressions like `GPL-3.0+ OR BSD-3-Clause` still
+# pass through their permissive alternative, while a bare copyleft license
+# fails as an unknown term.
+denied = []
+
+# Reject packages without an SPDX license expression.
 deny_unknown = true
 
-# Consider separately reviewing AGPL, GPL, LGPL, MPL, custom, and dual licenses.
+# Do not apply license policy to private workspace members (cognix crates
+# are AGPL-3.0-only by design).
+ignore_workspace = true
+
+# Package names exempted from license policy, mapped to a review reason.
+# These are first-party nrelab crates hosted on Git that share the
+# consumer's AGPL-3.0-only license.
+[exceptions]
+cognix-session = "First-party nrelab crate; AGPL-3.0-only matches the consumer license"
+cognix_multi_agent_api = "First-party nrelab crate; AGPL-3.0-only matches the consumer license"
+command-corrections = "First-party nrelab crate; AGPL-3.0-only matches the consumer license"
