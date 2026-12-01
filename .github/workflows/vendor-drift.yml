@@ -1,0 +1,63 @@
+name: Vendor drift
+
+# Detects when the approved vendor snapshot no longer matches the consumer's
+# Cargo resolution or when the vendor tree fails integrity verification.
+# Drift is driven by upstream changes in nrelab/cognix, so this runs on a
+# schedule and on demand in addition to pushes that touch snapshot paths.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [develop]
+    paths:
+      - "vendor/**"
+      - "metadata/**"
+      - "config/**"
+      - "cognix-vendor.toml"
+      - "crates/**"
+      - ".github/workflows/vendor-drift.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out cognix-vendor
+        uses: actions/checkout@v4
+        with:
+          path: repos/cognix-vendor
+
+      - name: Check out cognix consumer
+        uses: actions/checkout@v4
+        with:
+          repository: nrelab/cognix
+          ref: master
+          path: repos/cognix
+          # Cross-repo checkout of a private repository requires a PAT or
+          # GitHub App token with read access to nrelab/cognix.
+          token: ${{ secrets.COGNIX_REPO_TOKEN || github.token }}
+
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: repos/cognix-vendor -> target
+
+      - name: Build cognix-vendor CLI
+        working-directory: repos/cognix-vendor
+        run: cargo build --release -p cognix-vendor-cli
+
+      - name: Verify vendor tree integrity
+        working-directory: repos/cognix-vendor
+        run: ./target/release/cognix-vendor verify --offline
+
+      - name: Check snapshot freshness against cognix
+        working-directory: repos/cognix-vendor
+        run: ./target/release/cognix-vendor status --offline
+
+      - name: Check license policy
+        working-directory: repos/cognix-vendor
+        run: ./target/release/cognix-vendor licenses --offline
