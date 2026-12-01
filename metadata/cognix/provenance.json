@@ -9,12 +9,18 @@
     "manifest_path": "/Users/khulnasoft/Desktop/cognix/cognix/Cargo.toml",
     "workspace_root_name": "cognix"
   },
-  "generated_at_unix": 1796129947,
+  "generated_at_unix": 1796134941,
   "cargo_version": "cargo 1.93.1 (Homebrew)",
   "lockfile": {
     "version": 4,
     "sha256": "5780378ba4f9264d32fa0a93102c3f1c7627e56f13666dfd28e8c583097ee658",
     "file_name": "Cargo.lock"
+  },
+  "vendor": {
+    "directory": "vendor",
+    "source_configuration": "config/cognix-source-replacement.toml",
+    "package_count": 1414,
+    "verified": true
   },
   "artifacts": {
     "git-sources.json": "88e658319463bfb9c1cff14d3749811ca3fb0a5d8522f6efadc7a3ec881fc520",
