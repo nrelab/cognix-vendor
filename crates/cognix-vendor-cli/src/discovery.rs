@@ -224,8 +224,22 @@ fn run_cargo_metadata(manifest: &Path, offline: bool) -> Result<Metadata> {
     if offline {
         options.push("--offline".to_owned());
     }
+    // Run Cargo from the consumer's directory so it discovers the consumer's
+    // `.cargo/config.toml` (e.g. vendored source replacement). `cargo vendor`
+    // already does this; `cargo metadata` must match or offline resolutions
+    // fail when the Cargo caches are cold.
+    let manifest = manifest
+        .canonicalize()
+        .with_context(|| format!("resolving consumer manifest {}", manifest.display()))?;
+    let manifest_dir = manifest
+        .parent()
+        .map(Path::to_path_buf)
+        .unwrap_or_else(|| PathBuf::from("."));
     let mut command = MetadataCommand::new();
-    command.manifest_path(manifest).other_options(options);
+    command
+        .manifest_path(&manifest)
+        .current_dir(manifest_dir)
+        .other_options(options);
     command.exec().with_context(|| {
         format!(
             "running `cargo metadata --locked` for {}; ensure the lockfile is current",
