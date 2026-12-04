@@ -6,20 +6,20 @@ git = "https://github.com/nrelab/cmdforge.git"
 replace-with = "vendored-sources"
 rev = "b5011c627260fb571ee0a9638aed0cbc8e7bfbf9"
 
-[source."git+https://github.com/nrelab/cognix-proto-apis.git?rev=3090d3128d487a24616476e00e427f819eb412f9"]
+[source."git+https://github.com/nrelab/cognix-proto-apis.git?rev=f0015da6ee212055042f3372d53ab9771e84de35"]
 git = "https://github.com/nrelab/cognix-proto-apis.git"
 replace-with = "vendored-sources"
-rev = "3090d3128d487a24616476e00e427f819eb412f9"
+rev = "f0015da6ee212055042f3372d53ab9771e84de35"
 
 [source."git+https://github.com/nrelab/cognix-session.git?rev=a274f71f7a8afc87ccd38f6f803f2d29b694f004"]
 git = "https://github.com/nrelab/cognix-session.git"
 replace-with = "vendored-sources"
 rev = "a274f71f7a8afc87ccd38f6f803f2d29b694f004"
 
-[source."git+https://github.com/nrelab/cognix-vendor.git?rev=0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"]
+[source."git+https://github.com/nrelab/cognix-vendor.git?rev=a631bd1526947172296a3d1ea989d936b376e536"]
 git = "https://github.com/nrelab/cognix-vendor.git"
 replace-with = "vendored-sources"
-rev = "0b36fcebb940766ea1bb7287e5d6eb15a0625f0b"
+rev = "a631bd1526947172296a3d1ea989d936b376e536"
 
 [source."git+https://github.com/servo/core-foundation-rs?rev=0bcad1e103ead6bd71c4e5f85598ada9508e3a82"]
 git = "https://github.com/servo/core-foundation-rs"
