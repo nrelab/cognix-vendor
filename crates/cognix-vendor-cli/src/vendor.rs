@@ -158,6 +158,11 @@ pub fn sync(options: &SyncOptions) -> Result<SyncReport> {
         }
     };
 
+    if let Err(error) = strip_self_checksum_entries(&staging) {
+        remove_dir_if_exists(&staging)?;
+        return Err(error).context("normalizing staged vendor checksums");
+    }
+
     let verification = match crate::verify::verify_snapshot(&staging, &discovery.snapshot) {
         Ok(verification) => verification,
         Err(error) => {
@@ -436,6 +441,43 @@ fn looks_like_cargo_vendor(vendor: &Path) -> Result<bool> {
     Ok(entries == 0)
 }
 
+/// Drop self-referential `.cargo-checksum.json` entries from staged manifests.
+///
+/// When a git dependency's package directory already contains a
+/// `.cargo-checksum.json` (for example crates vendored inside another vendor
+/// repository), `cargo vendor` records that file in the new manifest's `files`
+/// map and then overwrites it. The recorded digest can never match the
+/// manifest Cargo writes, so the entry is removed to keep the output in the
+/// canonical format produced for registry packages.
+fn strip_self_checksum_entries(staging: &Path) -> Result<()> {
+    for entry in fs::read_dir(staging).with_context(|| format!("reading {}", staging.display()))? {
+        let entry = entry?;
+        if !entry.file_type()?.is_dir() {
+            continue;
+        }
+        let checksum_path = entry.path().join(".cargo-checksum.json");
+        if !checksum_path.is_file() {
+            continue;
+        }
+        let text = fs::read_to_string(&checksum_path)
+            .with_context(|| format!("reading {}", checksum_path.display()))?;
+        let Ok(mut manifest) = serde_json::from_str::<serde_json::Value>(&text) else {
+            continue;
+        };
+        let Some(files) = manifest.get_mut("files").and_then(|files| files.as_object_mut()) else {
+            continue;
+        };
+        if files.remove(".cargo-checksum.json").is_none() {
+            continue;
+        }
+        let rendered = serde_json::to_string(&manifest)
+            .with_context(|| format!("serializing {}", checksum_path.display()))?;
+        fs::write(&checksum_path, rendered)
+            .with_context(|| format!("writing {}", checksum_path.display()))?;
+    }
+    Ok(())
+}
+
 fn remove_dir_if_exists(path: &Path) -> Result<()> {
     match fs::remove_dir_all(path) {
         Ok(()) => Ok(()),
@@ -550,6 +592,40 @@ directory = "/tmp/staging"
         let discovery = crate::discovery::discover(&manifest, true).expect("discovery");
         let error = ensure_safe_vendor_target(&consumer, &discovery, false).expect_err("unsafe");
         assert!(error.to_string().contains("repository root"));
+    }
+
+    #[test]
+    fn strips_self_referential_checksum_entries() {
+        let dir = tempfile::tempdir().expect("tempdir");
+        let package = dir.path().join("demo-0.1.0");
+        fs::create_dir_all(&package).expect("package dir");
+        fs::write(package.join("lib.rs"), "pub fn demo() {}\n").expect("lib");
+        fs::write(
+            package.join(".cargo-checksum.json"),
+            r#"{"files":{".cargo-checksum.json":"00","lib.rs":"11"},"package":null}"#,
+        )
+        .expect("checksum");
+        let untouched = dir.path().join("plain-0.1.0");
+        fs::create_dir_all(&untouched).expect("plain dir");
+        fs::write(
+            untouched.join(".cargo-checksum.json"),
+            r#"{"files":{"lib.rs":"11"},"package":null}"#,
+        )
+        .expect("checksum");
+
+        strip_self_checksum_entries(dir.path()).expect("strip");
+
+        let manifest: serde_json::Value = serde_json::from_str(
+            &fs::read_to_string(package.join(".cargo-checksum.json")).expect("read"),
+        )
+        .expect("parse");
+        assert!(manifest["files"].get(".cargo-checksum.json").is_none());
+        assert!(manifest["files"].get("lib.rs").is_some());
+        let plain: serde_json::Value = serde_json::from_str(
+            &fs::read_to_string(untouched.join(".cargo-checksum.json")).expect("read"),
+        )
+        .expect("parse");
+        assert_eq!(plain["files"].as_object().expect("files").len(), 1);
     }
 
     #[test]
