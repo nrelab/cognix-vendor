@@ -464,7 +464,10 @@ fn strip_self_checksum_entries(staging: &Path) -> Result<()> {
         let Ok(mut manifest) = serde_json::from_str::<serde_json::Value>(&text) else {
             continue;
         };
-        let Some(files) = manifest.get_mut("files").and_then(|files| files.as_object_mut()) else {
+        let Some(files) = manifest
+            .get_mut("files")
+            .and_then(|files| files.as_object_mut())
+        else {
             continue;
         };
         if files.remove(".cargo-checksum.json").is_none() {
