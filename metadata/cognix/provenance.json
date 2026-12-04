@@ -9,8 +9,8 @@
     "manifest_path": "/Users/khulnasoft/Desktop/cognix/cognix/Cargo.toml",
     "workspace_root_name": "cognix"
   },
-  "generated_at_unix": 1796134941,
-  "cargo_version": "cargo 1.93.1 (Homebrew)",
+  "generated_at_unix": 1796419732,
+  "cargo_version": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
   "lockfile": {
     "version": 4,
     "sha256": "5780378ba4f9264d32fa0a93102c3f1c7627e56f13666dfd28e8c583097ee658",
