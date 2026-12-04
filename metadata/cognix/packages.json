@@ -3,7 +3,7 @@
   "consumer": "cognix",
   "manifest_path": "/Users/khulnasoft/Desktop/cognix/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "5780378ba4f9264d32fa0a93102c3f1c7627e56f13666dfd28e8c583097ee658",
+  "lockfile_sha256": "6d84b0236c28bd1daf05a08f8c95ad163bbe056f4c7f207cea3d69472726b606",
   "package_count": 1478,
   "packages": [
     {
@@ -4660,7 +4660,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -5119,7 +5119,7 @@
         "workspace#cognix_graphql@0.1.0",
         "workspace#cognix_terminal@0.0.0",
         "workspace#cognix_util@0.1.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#cognixui_extras@0.0.0",
         "workspace#computer_use@0.0.0",
         "workspace#languages@0.0.0",
@@ -38001,6 +38001,24 @@
           ]
         },
         {
+          "name": "cognixui_core",
+          "requirement": "*",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "test-util"
+          ]
+        },
+        {
+          "name": "cognixui_core",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "cognixui_extras",
           "requirement": "*",
           "kind": "dev",
@@ -40279,6 +40297,7 @@
         "workspace#cognix_util@0.1.0",
         "workspace#cognix_web_event_bus@0.0.0",
         "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#cognixui_extras@0.0.0",
         "workspace#command-signatures-v2@0.1.0",
         "workspace#command@0.1.0",
@@ -41283,7 +41302,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -41496,7 +41515,7 @@
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_js@0.1.0",
         "workspace#cognix_util@0.1.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#command@0.1.0",
         "workspace#fuzzy_match@0.1.0",
         "workspace#string-offset@0.0.0"
@@ -41567,14 +41586,6 @@
           "features": []
         },
         {
-          "name": "asset_macro",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "async-broadcast",
           "requirement": "^0.7.2",
           "kind": "normal",
@@ -41618,7 +41629,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -42046,9 +42057,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.47.1",
         "registry+https://github.com/rust-lang/crates.io-index#url@2.5.4",
-        "workspace#asset_macro@0.1.0",
         "workspace#cognix_features@0.0.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#cognixui_extras@0.0.0",
         "workspace#settings@0.0.0",
         "workspace#settings_value@0.1.0",
@@ -42177,7 +42187,7 @@
           ]
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -42531,6 +42541,7 @@
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_util@0.1.0",
         "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#markdown_parser@0.1.0",
         "workspace#string-offset@0.0.0",
         "workspace#sum_tree@0.1.0",
@@ -42655,7 +42666,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -42744,7 +42755,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_util@0.1.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#remote_server@0.1.0",
         "workspace#repo_metadata@0.1.0",
         "workspace#watcher@0.1.0"
@@ -43619,7 +43630,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -43779,7 +43790,7 @@
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_graphql@0.1.0",
         "workspace#cognix_isolation_platform@0.1.0",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -44389,7 +44400,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -44589,7 +44600,7 @@
         "workspace#cognix_completer@0.1.0",
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_util@0.1.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#string-offset@0.0.0"
       ],
       "enabled_features": [
@@ -44620,7 +44631,7 @@
       "features": {},
       "dependencies": [
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "dev",
           "optional": false,
@@ -44804,7 +44815,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "registry+https://github.com/rust-lang/crates.io-index#typed-path@0.10.0",
         "registry+https://github.com/rust-lang/crates.io-index#windows@0.62.2",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -47045,7 +47056,7 @@
           "target": "cfg(target_os = \"macos\")"
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -47253,7 +47264,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#windows-registry@0.2.0",
         "registry+https://github.com/rust-lang/crates.io-index#windows-result@0.2.0",
         "registry+https://github.com/rust-lang/crates.io-index#windows@0.62.2",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#cognixui_extras@0.0.0"
       ],
       "enabled_features": [
@@ -49048,7 +49059,7 @@
           ]
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -49057,7 +49068,7 @@
           "target": "cfg(target_os = \"linux\")"
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -49066,7 +49077,7 @@
           "target": "cfg(target_os = \"macos\")"
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -49357,7 +49368,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#windows@0.62.2",
         "registry+https://github.com/rust-lang/crates.io-index#x11rb@0.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#zbus@5.9.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#command@0.1.0",
         "workspace#computer_use@0.0.0"
       ],
@@ -83279,7 +83290,7 @@
       "features": {},
       "dependencies": [
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -83288,7 +83299,7 @@
         }
       ],
       "resolved_dependencies": [
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -87125,7 +87136,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -87177,7 +87188,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.47.1",
         "registry+https://github.com/rust-lang/crates.io-index#tower-http@0.6.8",
         "registry+https://github.com/rust-lang/crates.io-index#tower@0.5.2",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -94115,7 +94126,7 @@
           ]
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -94414,6 +94425,7 @@
         "workspace#cognix_cli@0.0.0",
         "workspace#cognix_core@0.0.0",
         "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#cognixui_extras@0.0.0",
         "workspace#command@0.1.0",
         "workspace#settings@0.0.0",
@@ -95333,7 +95345,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -95443,7 +95455,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "registry+https://github.com/rust-lang/crates.io-index#uuid@1.19.0",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -99568,7 +99580,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -99627,7 +99639,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -104535,7 +104547,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -104761,7 +104773,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#url@2.5.4",
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_util@0.1.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#command@0.1.0",
         "workspace#http_client@0.0.0",
         "workspace#jsonrpc@0.1.0",
@@ -132799,7 +132811,7 @@
       ],
       "features": {
         "bin": [
-          "cognixui/log_named_telemetry_events"
+          "cognixui_core/log_named_telemetry_events"
         ]
       },
       "dependencies": [
@@ -132845,6 +132857,14 @@
         },
         {
           "name": "cognixui",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -132973,6 +132993,7 @@
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_logging@0.0.0",
         "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#ui_components@0.0.0"
       ],
       "enabled_features": [
@@ -153208,7 +153229,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -153369,7 +153390,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#uuid@1.19.0",
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_util@0.1.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#command@0.1.0",
         "workspace#repo_metadata@0.1.0"
       ],
@@ -153580,7 +153601,7 @@
           ]
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -153785,6 +153806,7 @@
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_util@0.1.0",
         "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#virtual-fs@0.1.0",
         "workspace#watcher@0.1.0"
       ],
@@ -171835,7 +171857,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -171960,7 +171982,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#serial_test@0.8.0",
         "registry+https://github.com/rust-lang/crates.io-index#tempfile@3.23.0",
         "workspace#cognix_features@0.0.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#cognixui_extras@0.0.0",
         "workspace#settings_value@0.1.0"
       ],
@@ -173821,7 +173843,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -173867,7 +173889,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "workspace#cognix_core@0.0.0",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -179286,7 +179308,7 @@
           ]
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -179375,6 +179397,7 @@
         "workspace#cognix_editor@0.1.0",
         "workspace#cognix_util@0.1.0",
         "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#languages@0.0.0",
         "workspace#string-offset@0.0.0"
       ],
@@ -197416,6 +197439,14 @@
         {
           "name": "cognixui",
           "requirement": "*",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognixui_core",
+          "requirement": "*",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -197464,7 +197495,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#rustls@0.23.39",
         "workspace#asset_cache@0.0.0",
         "workspace#cognix_core@0.0.0",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -201277,7 +201309,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -201326,7 +201358,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
         "registry+https://github.com/rust-lang/crates.io-index#unindent@0.2.4",
         "workspace#cognix_core@0.0.0",
-        "workspace#cognixui@0.0.0",
+        "workspace#cognixui_core@0.1.0",
         "workspace#string-offset@0.0.0"
       ],
       "enabled_features": []
@@ -201441,7 +201473,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -201533,7 +201565,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#parking_lot@0.12.5",
         "registry+https://github.com/rust-lang/crates.io-index#rubato@0.16.1",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
@@ -203149,7 +203181,7 @@
           "features": []
         },
         {
-          "name": "cognixui",
+          "name": "cognixui_core",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -203193,7 +203225,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#async-channel@2.3.1",
         "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
-        "workspace#cognixui@0.0.0"
+        "workspace#cognixui_core@0.1.0"
       ],
       "enabled_features": []
     },
