@@ -3,7 +3,29 @@ use std::io::{Result, Write};
 
 fn main() -> Result<()> {
     let manifest_dir = std::path::PathBuf::from(std::env::var("CARGO_MANIFEST_DIR").unwrap());
-    let proto_path = manifest_dir.parent().unwrap().parent().unwrap();
+    // In a full repo checkout the protos live next to the crate at
+    // apis/<api>/<version>/. When the crate is consumed through a vendored or
+    // packaged source that only contains this crate's directory, fall back to
+    // the copies bundled in `protos/`.
+    let repo_proto_path = manifest_dir
+        .parent()
+        .unwrap()
+        .parent()
+        .unwrap()
+        .to_path_buf();
+    let bundled_proto_path = manifest_dir.join("protos");
+    let has_proto_files = |dir: &std::path::Path| {
+        dir.read_dir().is_ok_and(|entries| {
+            entries.flatten().any(|entry| {
+                entry.path().extension().is_some_and(|ext| ext == "proto")
+            })
+        })
+    };
+    let proto_path = if has_proto_files(&repo_proto_path) {
+        repo_proto_path
+    } else {
+        bundled_proto_path
+    };
 
     let out_dir = std::path::PathBuf::from(std::env::var("OUT_DIR").unwrap());
 
