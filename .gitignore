@@ -7,3 +7,7 @@
 # Vendor snapshots must contain every file Cargo checksummed, including
 # files matched by *.log or by .gitignore files shipped inside crates.
 !vendor/**/*.log
+
+# Build artifacts generated inside vendored crates at build time
+# (e.g. warp-workflows' build.rs writes src/generated_workflows/).
+vendor/**/src/generated_workflows/
