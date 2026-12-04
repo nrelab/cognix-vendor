@@ -1,1 +1,1 @@
-{"$comment":"This file only protects against accidental modifications. It is not a security mechanism and does not protect against malicious changes.","files":{"Cargo.toml":"70a82bddd591f391c70193ac7ddc04ac0e2361a638e44795440858cb48da5f64","src/lib.rs":"d9875d63395b6d86ad738b70151640885be31c45a8f0d3274053259b925c839c"},"package":null}
+{"files":{"Cargo.toml":"70a82bddd591f391c70193ac7ddc04ac0e2361a638e44795440858cb48da5f64","src/lib.rs":"d9875d63395b6d86ad738b70151640885be31c45a8f0d3274053259b925c839c"},"package":null}
