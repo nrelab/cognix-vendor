@@ -4517,33 +4517,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#axum-extra@0.10.1",
-      "name": "axum-extra",
-      "version": "0.10.1",
-      "purl": "pkg:cargo/axum-extra@0.10.1",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "45bf463831f5131b7d3c756525b305d40f1185b688565648a92e1392ca35713d"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/tokio-rs/axum"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#axum@0.8.4",
       "name": "axum",
       "version": "0.8.4",
@@ -6515,15 +6488,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
       "name": "cfg_aliases",
-      "version": "0.2.1",
-      "purl": "pkg:cargo/cfg_aliases@0.2.1",
+      "version": "0.2.2",
+      "purl": "pkg:cargo/cfg_aliases@0.2.2",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "613afe47fcd5fac7ccf1db93babcb082c5994d996f20b8b159f2ad1658eb5724"
+          "content": "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527"
         }
       ],
       "licenses": [
