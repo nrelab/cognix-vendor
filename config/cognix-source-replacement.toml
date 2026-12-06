@@ -6,10 +6,10 @@ git = "https://github.com/nrelab/cmdforge.git"
 replace-with = "vendored-sources"
 rev = "b5011c627260fb571ee0a9638aed0cbc8e7bfbf9"
 
-[source."git+https://github.com/nrelab/cognix-proto-apis.git?rev=f0015da6ee212055042f3372d53ab9771e84de35"]
+[source."git+https://github.com/nrelab/cognix-proto-apis.git?rev=6f31c65e021b92cfbd4d9763a4745c5f9b715649"]
 git = "https://github.com/nrelab/cognix-proto-apis.git"
 replace-with = "vendored-sources"
-rev = "f0015da6ee212055042f3372d53ab9771e84de35"
+rev = "6f31c65e021b92cfbd4d9763a4745c5f9b715649"
 
 [source."git+https://github.com/nrelab/cognix-session.git?rev=a274f71f7a8afc87ccd38f6f803f2d29b694f004"]
 git = "https://github.com/nrelab/cognix-session.git"
@@ -26,5 +26,15 @@ git = "https://github.com/servo/core-foundation-rs"
 replace-with = "vendored-sources"
 rev = "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
 
+[source."git+https://github.com/warpdotdev/uneval?rev=df4d9fad372aedc447e6f93ca0f930fabaf9dd1a"]
+git = "https://github.com/warpdotdev/uneval"
+replace-with = "vendored-sources"
+rev = "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a"
+
+[source."git+https://github.com/warpdotdev/workflows?rev=793a98ddda6ef19682aed66364faebd2829f0e01"]
+git = "https://github.com/warpdotdev/workflows"
+replace-with = "vendored-sources"
+rev = "793a98ddda6ef19682aed66364faebd2829f0e01"
+
 [source.vendored-sources]
-directory = "/Users/khulnasoft/Desktop/cognix/cognix-vendor/vendor"
+directory = "/workspaces/cognix-vendor/vendor"

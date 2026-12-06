@@ -179,6 +179,7 @@ message Request {
         AskUserQuestionResult ask_user_question = 31;
         StartAgentV2Result start_agent_v2 = 32;
         UploadFileArtifactResult upload_file_artifact = 33;
+        WaitForEventsResult wait_for_events = 34;
       }
     }
 

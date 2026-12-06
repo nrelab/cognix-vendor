@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "consumer": "cognix",
-  "manifest_path": "/Users/khulnasoft/Desktop/cognix/cognix/Cargo.toml",
+  "manifest_path": "/workspaces/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "d14c4c906599c826522acaf08c69edee9694bf076e46cd269463f0bc1454ecd0",
+  "lockfile_sha256": "a544877590c1791c5095716cf6f36d8e3b3bb831d6f14f4923fee145a9c25cca",
   "package_count": 1478,
   "packages": [
     {
@@ -40074,9 +40074,9 @@
         "git+https://github.com/nrelab/cognix-vendor.git#rmcp@0.10.0",
         "git+https://github.com/nrelab/cognix-vendor.git#tikv-jemallocator@0.6.1",
         "git+https://github.com/nrelab/cognix-vendor.git#vte@0.13.0",
-        "git+https://github.com/nrelab/cognix-vendor.git#warp-workflows@0.1.0",
         "git+https://github.com/nrelab/cognix-vendor.git#winit@0.30.1",
         "git+https://github.com/servo/core-foundation-rs#core-foundation@0.10.1",
+        "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#addr@0.15.6",
         "registry+https://github.com/rust-lang/crates.io-index#aho-corasick@1.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
@@ -43798,12 +43798,12 @@
       "id": "git+https://github.com/nrelab/cognix-proto-apis.git#cognix_multi_agent_api@0.0.0",
       "name": "cognix_multi_agent_api",
       "version": "0.0.0",
-      "source": "git+https://github.com/nrelab/cognix-proto-apis.git?rev=f0015da6ee212055042f3372d53ab9771e84de35#f0015da6ee212055042f3372d53ab9771e84de35",
+      "source": "git+https://github.com/nrelab/cognix-proto-apis.git?rev=6f31c65e021b92cfbd4d9763a4745c5f9b715649#6f31c65e021b92cfbd4d9763a4745c5f9b715649",
       "source_kind": "git",
       "git": {
         "url": "https://github.com/nrelab/cognix-proto-apis.git",
-        "rev": "f0015da6ee212055042f3372d53ab9771e84de35",
-        "resolved_revision": "f0015da6ee212055042f3372d53ab9771e84de35",
+        "rev": "6f31c65e021b92cfbd4d9763a4745c5f9b715649",
+        "resolved_revision": "6f31c65e021b92cfbd4d9763a4745c5f9b715649",
         "pinned": true
       },
       "license": "AGPL-3.0-only",
@@ -94392,7 +94392,7 @@
       "resolved_dependencies": [
         "git+https://github.com/nrelab/cmdforge.git#cognix-cmdforge@0.0.0",
         "git+https://github.com/nrelab/cognix-proto-apis.git#cognix_multi_agent_api@0.0.0",
-        "git+https://github.com/nrelab/cognix-vendor.git#warp-workflows@0.1.0",
+        "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
         "registry+https://github.com/rust-lang/crates.io-index#backtrace@0.3.76",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
@@ -197551,15 +197551,15 @@
       "enabled_features": []
     },
     {
-      "id": "git+https://github.com/nrelab/cognix-vendor.git#uneval@0.2.3",
+      "id": "git+https://github.com/warpdotdev/uneval#uneval@0.2.3",
       "name": "uneval",
       "version": "0.2.3",
-      "source": "git+https://github.com/nrelab/cognix-vendor.git?rev=a631bd1526947172296a3d1ea989d936b376e536#a631bd1526947172296a3d1ea989d936b376e536",
+      "source": "git+https://github.com/warpdotdev/uneval?rev=df4d9fad372aedc447e6f93ca0f930fabaf9dd1a#df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
       "source_kind": "git",
       "git": {
-        "url": "https://github.com/nrelab/cognix-vendor.git",
-        "rev": "a631bd1526947172296a3d1ea989d936b376e536",
-        "resolved_revision": "a631bd1526947172296a3d1ea989d936b376e536",
+        "url": "https://github.com/warpdotdev/uneval",
+        "rev": "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
+        "resolved_revision": "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
         "pinned": true
       },
       "license": "MIT",
@@ -202120,15 +202120,15 @@
       "enabled_features": []
     },
     {
-      "id": "git+https://github.com/nrelab/cognix-vendor.git#warp-workflows@0.1.0",
+      "id": "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
       "name": "warp-workflows",
       "version": "0.1.0",
-      "source": "git+https://github.com/nrelab/cognix-vendor.git?rev=a631bd1526947172296a3d1ea989d936b376e536#a631bd1526947172296a3d1ea989d936b376e536",
+      "source": "git+https://github.com/warpdotdev/workflows?rev=793a98ddda6ef19682aed66364faebd2829f0e01#793a98ddda6ef19682aed66364faebd2829f0e01",
       "source_kind": "git",
       "git": {
-        "url": "https://github.com/nrelab/cognix-vendor.git",
-        "rev": "a631bd1526947172296a3d1ea989d936b376e536",
-        "resolved_revision": "a631bd1526947172296a3d1ea989d936b376e536",
+        "url": "https://github.com/warpdotdev/workflows",
+        "rev": "793a98ddda6ef19682aed66364faebd2829f0e01",
+        "resolved_revision": "793a98ddda6ef19682aed66364faebd2829f0e01",
         "pinned": true
       },
       "license": "Apache-2.0",
@@ -202223,8 +202223,8 @@
         }
       ],
       "resolved_dependencies": [
-        "git+https://github.com/nrelab/cognix-vendor.git#uneval@0.2.3",
-        "git+https://github.com/nrelab/cognix-vendor.git#warp-workflows-types@0.1.0",
+        "git+https://github.com/warpdotdev/uneval#uneval@0.2.3",
+        "git+https://github.com/warpdotdev/workflows#warp-workflows-types@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
         "registry+https://github.com/rust-lang/crates.io-index#convert_case@0.4.0",
         "registry+https://github.com/rust-lang/crates.io-index#memmap@0.7.0",
@@ -202234,15 +202234,15 @@
       "enabled_features": []
     },
     {
-      "id": "git+https://github.com/nrelab/cognix-vendor.git#warp-workflows-types@0.1.0",
+      "id": "git+https://github.com/warpdotdev/workflows#warp-workflows-types@0.1.0",
       "name": "warp-workflows-types",
       "version": "0.1.0",
-      "source": "git+https://github.com/nrelab/cognix-vendor.git?rev=a631bd1526947172296a3d1ea989d936b376e536#a631bd1526947172296a3d1ea989d936b376e536",
+      "source": "git+https://github.com/warpdotdev/workflows?rev=793a98ddda6ef19682aed66364faebd2829f0e01#793a98ddda6ef19682aed66364faebd2829f0e01",
       "source_kind": "git",
       "git": {
-        "url": "https://github.com/nrelab/cognix-vendor.git",
-        "rev": "a631bd1526947172296a3d1ea989d936b376e536",
-        "resolved_revision": "a631bd1526947172296a3d1ea989d936b376e536",
+        "url": "https://github.com/warpdotdev/workflows",
+        "rev": "793a98ddda6ef19682aed66364faebd2829f0e01",
+        "resolved_revision": "793a98ddda6ef19682aed66364faebd2829f0e01",
         "pinned": true
       },
       "license": "Apache-2.0",

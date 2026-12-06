@@ -39,7 +39,8 @@ serde_yaml = "0.8"
 walkdir = "2.3.2"
 
 [build-dependencies.uneval]
-path = "../../uneval"
+git = "https://github.com/warpdotdev/uneval"
+rev = "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a"
 
 [build-dependencies.warp-workflows-types]
 path = "../workflow-types"

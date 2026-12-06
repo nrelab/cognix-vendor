@@ -530,27 +530,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "git+https://github.com/nrelab/cognix-vendor.git#uneval@0.2.3",
-      "name": "uneval",
-      "version": "0.2.3",
-      "purl": "pkg:cargo/uneval@0.2.3?vcs_url=https://github.com/nrelab/cognix-vendor.git",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/Cerber-Ursi/uneval"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "git+https://github.com/nrelab/cognix-vendor.git#utf8parse@0.2.1",
       "name": "utf8parse",
       "version": "0.2.1",
@@ -609,36 +588,6 @@
         {
           "type": "vcs",
           "url": "https://github.com/alacritty/vte"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "git+https://github.com/nrelab/cognix-vendor.git#warp-workflows-types@0.1.0",
-      "name": "warp-workflows-types",
-      "version": "0.1.0",
-      "purl": "pkg:cargo/warp-workflows-types@0.1.0?vcs_url=https://github.com/nrelab/cognix-vendor.git",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "Apache-2.0"
-          }
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "git+https://github.com/nrelab/cognix-vendor.git#warp-workflows@0.1.0",
-      "name": "warp-workflows",
-      "version": "0.1.0",
-      "purl": "pkg:cargo/warp-workflows@0.1.0?vcs_url=https://github.com/nrelab/cognix-vendor.git",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "Apache-2.0"
-          }
         }
       ]
     },
@@ -786,6 +735,57 @@
         {
           "type": "vcs",
           "url": "https://github.com/servo/core-foundation-rs"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "git+https://github.com/warpdotdev/uneval#uneval@0.2.3",
+      "name": "uneval",
+      "version": "0.2.3",
+      "purl": "pkg:cargo/uneval@0.2.3?vcs_url=https://github.com/warpdotdev/uneval",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "expression": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Cerber-Ursi/uneval"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "git+https://github.com/warpdotdev/workflows#warp-workflows-types@0.1.0",
+      "name": "warp-workflows-types",
+      "version": "0.1.0",
+      "purl": "pkg:cargo/warp-workflows-types@0.1.0?vcs_url=https://github.com/warpdotdev/workflows",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "expression": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
+      "name": "warp-workflows",
+      "version": "0.1.0",
+      "purl": "pkg:cargo/warp-workflows@0.1.0?vcs_url=https://github.com/warpdotdev/workflows",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "expression": "Apache-2.0"
+          }
         }
       ]
     },
