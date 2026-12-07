@@ -9,11 +9,11 @@
     "manifest_path": "/workspaces/cognix/Cargo.toml",
     "workspace_root_name": "cognix"
   },
-  "generated_at_unix": 1796600018,
+  "generated_at_unix": 1796678356,
   "cargo_version": "cargo 1.100.1 (3acc79c0c 2026-11-05)",
   "lockfile": {
     "version": 4,
-    "sha256": "62caff6a62b6196cdf0c088fa6e0caeb6e29579767c7f28d812650d7e078f85c",
+    "sha256": "9316b236be9b70b920ac70cb0fe858806af219f652614ff4edc09f641dcf0073",
     "file_name": "Cargo.lock"
   },
   "vendor": {
@@ -23,9 +23,9 @@
     "verified": true
   },
   "artifacts": {
-    "git-sources.json": "dce21fb8be4ea848031e04487209959852b48126af4eccddc3300b18a4a1d898",
-    "lockfile.sha256": "39139cbff9c0d3c3a9dc7d4c4623f09cb236d29c5a027530cb5e35d6950fa324",
-    "packages.json": "d4b05d900b666c5558921a08b6983669ee68d7c53269b645e37492e413f92607",
-    "sbom.json": "2178bad8d5b87a4dd0252a4d31bd819fe53adf2e48b662707ca17920f3c6f792"
+    "git-sources.json": "25c94a56bc03a3432fc44d871dc1e51a7fbdb537fbf33a3a510e951f5a406757",
+    "lockfile.sha256": "39ff893bea924f4555a21ee5612e30a216e3269ff3b3a6159cadecf26d1ee01d",
+    "packages.json": "c6198b31de6f73cc09d051190fb528f1eb320287361526480a4907934ed4a93e",
+    "sbom.json": "affc970167c2ba2f2f794cd5b8f74aecfa2bdbcf8a8e844bfc660f116adfb116"
   }
 }

@@ -3,8 +3,8 @@
   "consumer": "cognix",
   "manifest_path": "/workspaces/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "62caff6a62b6196cdf0c088fa6e0caeb6e29579767c7f28d812650d7e078f85c",
-  "package_count": 1477,
+  "lockfile_sha256": "9316b236be9b70b920ac70cb0fe858806af219f652614ff4edc09f641dcf0073",
+  "package_count": 1478,
   "packages": [
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#ab_glyph@0.2.29",
@@ -5136,6 +5136,87 @@
         "local_fs",
         "test-util"
       ]
+    },
+    {
+      "id": "workspace#ai_types@0.1.0",
+      "name": "ai_types",
+      "version": "0.1.0",
+      "source_kind": "workspace",
+      "license": "AGPL-3.0-only",
+      "manifest_path": "crates/ai_types/Cargo.toml",
+      "is_workspace_member": true,
+      "targets": [
+        {
+          "name": "ai_types",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "anyhow",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "derive",
+            "rc"
+          ]
+        },
+        {
+          "name": "serde_json",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "raw_value"
+          ]
+        },
+        {
+          "name": "thiserror",
+          "requirement": "^2.0.17",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "uuid",
+          "requirement": "^1.1.2",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "v4",
+            "serde",
+            "js"
+          ]
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
+        "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
+        "registry+https://github.com/rust-lang/crates.io-index#uuid@1.19.0"
+      ],
+      "enabled_features": []
     },
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#aliasable@0.1.3",
@@ -37185,7 +37266,7 @@
         },
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -37252,6 +37333,14 @@
         },
         {
           "name": "cognix-session",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognix-workflows",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -39361,15 +39450,6 @@
           "features": []
         },
         {
-          "name": "warp-workflows",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "rename": "cognix-workflows"
-        },
-        {
           "name": "wasm-bindgen",
           "requirement": "^0.2.89",
           "kind": "normal",
@@ -39558,8 +39638,8 @@
         "git+https://github.com/nrelab/cognix-vendor.git#tikv-jemallocator@0.6.1",
         "git+https://github.com/nrelab/cognix-vendor.git#vte@0.13.0",
         "git+https://github.com/nrelab/cognix-vendor.git#winit@0.30.1",
+        "git+https://github.com/nrelab/workflows#cognix-workflows@0.1.0",
         "git+https://github.com/servo/core-foundation-rs#core-foundation@0.10.1",
-        "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#addr@0.15.6",
         "registry+https://github.com/rust-lang/crates.io-index#aho-corasick@1.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
@@ -40425,6 +40505,136 @@
       "enabled_features": []
     },
     {
+      "id": "git+https://github.com/nrelab/workflows#cognix-workflows@0.1.0",
+      "name": "cognix-workflows",
+      "version": "0.1.0",
+      "source": "git+https://github.com/nrelab/workflows?rev=108707af3196042487cd077cff40a090098427b8#108707af3196042487cd077cff40a090098427b8",
+      "source_kind": "git",
+      "git": {
+        "url": "https://github.com/nrelab/workflows",
+        "rev": "108707af3196042487cd077cff40a090098427b8",
+        "resolved_revision": "108707af3196042487cd077cff40a090098427b8",
+        "pinned": true
+      },
+      "license": "Apache-2.0",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "build-script-build",
+          "kind": [
+            "custom-build"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "cognix_workflows",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "anyhow",
+          "requirement": "^1.0",
+          "kind": "build",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognix-workflows-types",
+          "requirement": "*",
+          "kind": "build",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognix-workflows-types",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_yaml",
+          "requirement": "^0.9.34",
+          "kind": "build",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_yaml",
+          "requirement": "^0.9.34",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [
+        "git+https://github.com/nrelab/workflows#cognix-workflows-types@0.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.9.34+deprecated"
+      ],
+      "enabled_features": []
+    },
+    {
+      "id": "git+https://github.com/nrelab/workflows#cognix-workflows-types@0.1.0",
+      "name": "cognix-workflows-types",
+      "version": "0.1.0",
+      "source": "git+https://github.com/nrelab/workflows?rev=108707af3196042487cd077cff40a090098427b8#108707af3196042487cd077cff40a090098427b8",
+      "source_kind": "git",
+      "git": {
+        "url": "https://github.com/nrelab/workflows",
+        "rev": "108707af3196042487cd077cff40a090098427b8",
+        "resolved_revision": "108707af3196042487cd077cff40a090098427b8",
+        "pinned": true
+      },
+      "license": "Apache-2.0",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "cognix_workflows_types",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "serde",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "derive"
+          ]
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
+      ],
+      "enabled_features": []
+    },
+    {
       "id": "workspace#cognix_cli@0.0.0",
       "name": "cognix_cli",
       "version": "0.0.0",
@@ -40479,7 +40689,7 @@
         },
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -44774,7 +44984,7 @@
         },
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -45816,7 +46026,7 @@
         },
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -93528,6 +93738,14 @@
           "rename": "cognix-command-signatures"
         },
         {
+          "name": "cognix-workflows",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "cognix_cli",
           "requirement": "*",
           "kind": "normal",
@@ -93813,15 +94031,6 @@
           "features": []
         },
         {
-          "name": "warp-workflows",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "rename": "cognix-workflows"
-        },
-        {
           "name": "whoami",
           "requirement": "^1.5.2",
           "kind": "normal",
@@ -93833,7 +94042,7 @@
       "resolved_dependencies": [
         "git+https://github.com/nrelab/cmdforge.git#cognix-cmdforge@0.0.0",
         "git+https://github.com/nrelab/cognix-proto-apis.git#cognix_multi_agent_api@0.0.0",
-        "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
+        "git+https://github.com/nrelab/workflows#cognix-workflows@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
         "registry+https://github.com/rust-lang/crates.io-index#backtrace@0.3.76",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
@@ -106225,82 +106434,6 @@
         "default",
         "std"
       ]
-    },
-    {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#memmap@0.7.0",
-      "name": "memmap",
-      "version": "0.7.0",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "source_kind": "registry",
-      "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "6585fd95e7bb50d6cc31e20d4cf9afb4e2ba16c5846fc76793f11218da9c475b",
-      "license": "MIT/Apache-2.0",
-      "repository": "https://github.com/danburkert/memmap-rs",
-      "description": "Cross-platform Rust API for memory-mapped file IO",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "cat",
-          "kind": [
-            "example"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "memmap",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "libc",
-          "requirement": "^0.2",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "target": "cfg(unix)"
-        },
-        {
-          "name": "tempdir",
-          "requirement": "^0.3",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "winapi",
-          "requirement": "^0.3",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "basetsd",
-            "handleapi",
-            "memoryapi",
-            "minwindef",
-            "std",
-            "sysinfoapi"
-          ],
-          "target": "cfg(windows)"
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.180",
-        "registry+https://github.com/rust-lang/crates.io-index#winapi@0.3.9"
-      ],
-      "enabled_features": []
     },
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#memmap2@0.8.0",
@@ -142632,7 +142765,7 @@
       "dependencies": [
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -142657,6 +142790,18 @@
           "uses_default_features": true,
           "features": [],
           "target": "cfg(windows)"
+        },
+        {
+          "name": "log",
+          "requirement": "^0.4",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "serde",
+            "std"
+          ],
+          "target": "cfg(target_os = \"macos\")"
         },
         {
           "name": "log",
@@ -170906,6 +171051,146 @@
       "enabled_features": []
     },
     {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.9.34+deprecated",
+      "name": "serde_yaml",
+      "version": "0.9.34+deprecated",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "6a8b1a1a2ebf674015cc02edccce75287f1a0130d394307b36743c2f5d504b47",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/serde-yaml",
+      "description": "YAML data format for Serde",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "serde_yaml",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_de",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_error",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_serde",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_value",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "anyhow",
+          "requirement": "^1.0.79",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "indexmap",
+          "requirement": "^2.2.1",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "indoc",
+          "requirement": "^2.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "itoa",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "ryu",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde",
+          "requirement": "^1.0.195",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_derive",
+          "requirement": "^1.0.195",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "unsafe-libyaml",
+          "requirement": "^0.2.11",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.12.0",
+        "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.9",
+        "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.20",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#unsafe-libyaml@0.2.11"
+      ],
+      "enabled_features": []
+    },
+    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#serial_test@0.8.0",
       "name": "serial_test",
       "version": "0.8.0",
@@ -196983,85 +197268,6 @@
       "enabled_features": []
     },
     {
-      "id": "git+https://github.com/warpdotdev/uneval#uneval@0.2.3",
-      "name": "uneval",
-      "version": "0.2.3",
-      "source": "git+https://github.com/warpdotdev/uneval?rev=df4d9fad372aedc447e6f93ca0f930fabaf9dd1a#df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/warpdotdev/uneval",
-        "rev": "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
-        "resolved_revision": "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
-        "pinned": true
-      },
-      "license": "MIT",
-      "repository": "https://github.com/Cerber-Ursi/uneval",
-      "description": "Serde serializer to embed data as Rust code",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "generate_and_use",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "uneval",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "batch_run",
-          "requirement": "^1.2",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "thiserror",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "toml",
-          "requirement": "^0.5",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#thiserror@1.0.63"
-      ],
-      "enabled_features": []
-    },
-    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#unicase@2.7.0",
       "name": "unicase",
       "version": "2.7.0",
@@ -198129,6 +198335,94 @@
         "registry+https://github.com/rust-lang/crates.io-index#crypto-common@0.1.6",
         "registry+https://github.com/rust-lang/crates.io-index#subtle@2.6.1"
       ],
+      "enabled_features": []
+    },
+    {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#unsafe-libyaml@0.2.11",
+      "name": "unsafe-libyaml",
+      "version": "0.2.11",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "673aac59facbab8a9007c7f6108d11f63b603f7cabff99fabf650fea5c32b861",
+      "license": "MIT",
+      "repository": "https://github.com/dtolnay/unsafe-libyaml",
+      "description": "libyaml transpiled to rust by c2rust",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "run-emitter-test-suite",
+          "kind": [
+            "bin"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "run-parser-test-suite",
+          "kind": [
+            "bin"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_emitter",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_parser",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_parser_error",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "unsafe_libyaml",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "pretty_assertions",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [],
       "enabled_features": []
     },
     {
@@ -201539,164 +201833,6 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#try-lock@0.2.4"
-      ],
-      "enabled_features": []
-    },
-    {
-      "id": "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
-      "name": "warp-workflows",
-      "version": "0.1.0",
-      "source": "git+https://github.com/warpdotdev/workflows?rev=793a98ddda6ef19682aed66364faebd2829f0e01#793a98ddda6ef19682aed66364faebd2829f0e01",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/warpdotdev/workflows",
-        "rev": "793a98ddda6ef19682aed66364faebd2829f0e01",
-        "resolved_revision": "793a98ddda6ef19682aed66364faebd2829f0e01",
-        "pinned": true
-      },
-      "license": "Apache-2.0",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "build-script-build",
-          "kind": [
-            "custom-build"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "warp_workflows",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "anyhow",
-          "requirement": "^1.0",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "convert_case",
-          "requirement": "^0.4.0",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "memmap",
-          "requirement": "^0.7.0",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde_yaml",
-          "requirement": "^0.8",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "uneval",
-          "requirement": "*",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "walkdir",
-          "requirement": "^2.3.2",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "warp-workflows-types",
-          "requirement": "*",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "warp-workflows-types",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        }
-      ],
-      "resolved_dependencies": [
-        "git+https://github.com/warpdotdev/uneval#uneval@0.2.3",
-        "git+https://github.com/warpdotdev/workflows#warp-workflows-types@0.1.0",
-        "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
-        "registry+https://github.com/rust-lang/crates.io-index#convert_case@0.4.0",
-        "registry+https://github.com/rust-lang/crates.io-index#memmap@0.7.0",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.8.26",
-        "registry+https://github.com/rust-lang/crates.io-index#walkdir@2.4.0"
-      ],
-      "enabled_features": []
-    },
-    {
-      "id": "git+https://github.com/warpdotdev/workflows#warp-workflows-types@0.1.0",
-      "name": "warp-workflows-types",
-      "version": "0.1.0",
-      "source": "git+https://github.com/warpdotdev/workflows?rev=793a98ddda6ef19682aed66364faebd2829f0e01#793a98ddda6ef19682aed66364faebd2829f0e01",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/warpdotdev/workflows",
-        "rev": "793a98ddda6ef19682aed66364faebd2829f0e01",
-        "resolved_revision": "793a98ddda6ef19682aed66364faebd2829f0e01",
-        "pinned": true
-      },
-      "license": "Apache-2.0",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "warp_workflows_types",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "serde",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "derive"
-          ]
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "enabled_features": []
     },
@@ -211531,7 +211667,6 @@
         "registry+https://github.com/rust-lang/crates.io-index#winapi-x86_64-pc-windows-gnu@0.4.0"
       ],
       "enabled_features": [
-        "basetsd",
         "cfg",
         "consoleapi",
         "dwrite",

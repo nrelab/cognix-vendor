@@ -635,6 +635,36 @@
     },
     {
       "type": "library",
+      "bom-ref": "git+https://github.com/nrelab/workflows#cognix-workflows-types@0.1.0",
+      "name": "cognix-workflows-types",
+      "version": "0.1.0",
+      "purl": "pkg:cargo/cognix-workflows-types@0.1.0?vcs_url=https://github.com/nrelab/workflows",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "expression": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "git+https://github.com/nrelab/workflows#cognix-workflows@0.1.0",
+      "name": "cognix-workflows",
+      "version": "0.1.0",
+      "purl": "pkg:cargo/cognix-workflows@0.1.0?vcs_url=https://github.com/nrelab/workflows",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "expression": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "git+https://github.com/servo/core-foundation-rs#core-foundation-sys@0.8.7",
       "name": "core-foundation-sys",
       "version": "0.8.7",
@@ -735,57 +765,6 @@
         {
           "type": "vcs",
           "url": "https://github.com/servo/core-foundation-rs"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "git+https://github.com/warpdotdev/uneval#uneval@0.2.3",
-      "name": "uneval",
-      "version": "0.2.3",
-      "purl": "pkg:cargo/uneval@0.2.3?vcs_url=https://github.com/warpdotdev/uneval",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/Cerber-Ursi/uneval"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "git+https://github.com/warpdotdev/workflows#warp-workflows-types@0.1.0",
-      "name": "warp-workflows-types",
-      "version": "0.1.0",
-      "purl": "pkg:cargo/warp-workflows-types@0.1.0?vcs_url=https://github.com/warpdotdev/workflows",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "Apache-2.0"
-          }
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
-      "name": "warp-workflows",
-      "version": "0.1.0",
-      "purl": "pkg:cargo/warp-workflows@0.1.0?vcs_url=https://github.com/warpdotdev/workflows",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "Apache-2.0"
-          }
         }
       ]
     },
@@ -18539,33 +18518,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#memmap@0.7.0",
-      "name": "memmap",
-      "version": "0.7.0",
-      "purl": "pkg:cargo/memmap@0.7.0",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "6585fd95e7bb50d6cc31e20d4cf9afb4e2ba16c5846fc76793f11218da9c475b"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT/Apache-2.0"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/danburkert/memmap-rs"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#memo-map@0.3.2",
       "name": "memo-map",
       "version": "0.3.2",
@@ -28112,6 +28064,33 @@
     },
     {
       "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.9.34+deprecated",
+      "name": "serde_yaml",
+      "version": "0.9.34+deprecated",
+      "purl": "pkg:cargo/serde_yaml@0.9.34+deprecated",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6a8b1a1a2ebf674015cc02edccce75287f1a0130d394307b36743c2f5d504b47"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "expression": "MIT OR Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dtolnay/serde-yaml"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#serial_test@0.8.0",
       "name": "serial_test",
       "version": "0.8.0",
@@ -32967,6 +32946,33 @@
         {
           "type": "vcs",
           "url": "https://github.com/RustCrypto/traits"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#unsafe-libyaml@0.2.11",
+      "name": "unsafe-libyaml",
+      "version": "0.2.11",
+      "purl": "pkg:cargo/unsafe-libyaml@0.2.11",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "673aac59facbab8a9007c7f6108d11f63b603f7cabff99fabf650fea5c32b861"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "expression": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dtolnay/unsafe-libyaml"
         }
       ]
     },
@@ -37849,6 +37855,19 @@
       "type": "application",
       "bom-ref": "workspace#ai@0.1.0",
       "name": "ai",
+      "version": "0.1.0",
+      "licenses": [
+        {
+          "license": {
+            "expression": "AGPL-3.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "bom-ref": "workspace#ai_types@0.1.0",
+      "name": "ai_types",
       "version": "0.1.0",
       "licenses": [
         {
