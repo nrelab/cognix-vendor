@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "consumer": "cognix",
-  "lockfile_sha256": "a544877590c1791c5095716cf6f36d8e3b3bb831d6f14f4923fee145a9c25cca",
-  "source_count": 7,
+  "lockfile_sha256": "9316b236be9b70b920ac70cb0fe858806af219f652614ff4edc09f641dcf0073",
+  "source_count": 6,
   "sources": [
     {
       "url": "https://github.com/nrelab/cmdforge.git",
@@ -243,6 +243,31 @@
       ]
     },
     {
+      "url": "https://github.com/nrelab/workflows",
+      "host": "github.com",
+      "packages": [
+        {
+          "name": "cognix-workflows",
+          "version": "0.1.0",
+          "reference": "rev 108707af3196042487cd077cff40a090098427b8",
+          "revision": "108707af3196042487cd077cff40a090098427b8"
+        },
+        {
+          "name": "cognix-workflows-types",
+          "version": "0.1.0",
+          "reference": "rev 108707af3196042487cd077cff40a090098427b8",
+          "revision": "108707af3196042487cd077cff40a090098427b8"
+        }
+      ],
+      "pinned": true,
+      "references": [
+        "rev 108707af3196042487cd077cff40a090098427b8"
+      ],
+      "resolved_revisions": [
+        "108707af3196042487cd077cff40a090098427b8"
+      ]
+    },
+    {
       "url": "https://github.com/servo/core-foundation-rs",
       "host": "github.com",
       "packages": [
@@ -283,50 +308,6 @@
       ],
       "resolved_revisions": [
         "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
-      ]
-    },
-    {
-      "url": "https://github.com/warpdotdev/uneval",
-      "host": "github.com",
-      "packages": [
-        {
-          "name": "uneval",
-          "version": "0.2.3",
-          "reference": "rev df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
-          "revision": "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a"
-        }
-      ],
-      "pinned": true,
-      "references": [
-        "rev df4d9fad372aedc447e6f93ca0f930fabaf9dd1a"
-      ],
-      "resolved_revisions": [
-        "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a"
-      ]
-    },
-    {
-      "url": "https://github.com/warpdotdev/workflows",
-      "host": "github.com",
-      "packages": [
-        {
-          "name": "warp-workflows",
-          "version": "0.1.0",
-          "reference": "rev 793a98ddda6ef19682aed66364faebd2829f0e01",
-          "revision": "793a98ddda6ef19682aed66364faebd2829f0e01"
-        },
-        {
-          "name": "warp-workflows-types",
-          "version": "0.1.0",
-          "reference": "rev 793a98ddda6ef19682aed66364faebd2829f0e01",
-          "revision": "793a98ddda6ef19682aed66364faebd2829f0e01"
-        }
-      ],
-      "pinned": true,
-      "references": [
-        "rev 793a98ddda6ef19682aed66364faebd2829f0e01"
-      ],
-      "resolved_revisions": [
-        "793a98ddda6ef19682aed66364faebd2829f0e01"
       ]
     }
   ]

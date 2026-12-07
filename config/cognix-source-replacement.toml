@@ -21,20 +21,15 @@ git = "https://github.com/nrelab/cognix-vendor.git"
 replace-with = "vendored-sources"
 rev = "a631bd1526947172296a3d1ea989d936b376e536"
 
+[source."git+https://github.com/nrelab/workflows?rev=108707af3196042487cd077cff40a090098427b8"]
+git = "https://github.com/nrelab/workflows"
+replace-with = "vendored-sources"
+rev = "108707af3196042487cd077cff40a090098427b8"
+
 [source."git+https://github.com/servo/core-foundation-rs?rev=0bcad1e103ead6bd71c4e5f85598ada9508e3a82"]
 git = "https://github.com/servo/core-foundation-rs"
 replace-with = "vendored-sources"
 rev = "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
-
-[source."git+https://github.com/warpdotdev/uneval?rev=df4d9fad372aedc447e6f93ca0f930fabaf9dd1a"]
-git = "https://github.com/warpdotdev/uneval"
-replace-with = "vendored-sources"
-rev = "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a"
-
-[source."git+https://github.com/warpdotdev/workflows?rev=793a98ddda6ef19682aed66364faebd2829f0e01"]
-git = "https://github.com/warpdotdev/workflows"
-replace-with = "vendored-sources"
-rev = "793a98ddda6ef19682aed66364faebd2829f0e01"
 
 [source.vendored-sources]
 directory = "/workspaces/cognix-vendor/vendor"

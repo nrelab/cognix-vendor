@@ -3,7 +3,7 @@
   "consumer": "cognix",
   "manifest_path": "/workspaces/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "a544877590c1791c5095716cf6f36d8e3b3bb831d6f14f4923fee145a9c25cca",
+  "lockfile_sha256": "9316b236be9b70b920ac70cb0fe858806af219f652614ff4edc09f641dcf0073",
   "package_count": 1478,
   "packages": [
     {
@@ -5138,6 +5138,87 @@
       ]
     },
     {
+      "id": "workspace#ai_types@0.1.0",
+      "name": "ai_types",
+      "version": "0.1.0",
+      "source_kind": "workspace",
+      "license": "AGPL-3.0-only",
+      "manifest_path": "crates/ai_types/Cargo.toml",
+      "is_workspace_member": true,
+      "targets": [
+        {
+          "name": "ai_types",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "anyhow",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "derive",
+            "rc"
+          ]
+        },
+        {
+          "name": "serde_json",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "raw_value"
+          ]
+        },
+        {
+          "name": "thiserror",
+          "requirement": "^2.0.17",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "uuid",
+          "requirement": "^1.1.2",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "v4",
+            "serde",
+            "js"
+          ]
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
+        "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
+        "registry+https://github.com/rust-lang/crates.io-index#uuid@1.19.0"
+      ],
+      "enabled_features": []
+    },
+    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#aliasable@0.1.3",
       "name": "aliasable",
       "version": "0.1.3",
@@ -6843,54 +6924,12 @@
       "features": {},
       "dependencies": [
         {
-          "name": "anyhow",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "axum",
           "requirement": "^0.8.4",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
           "features": []
-        },
-        {
-          "name": "axum-extra",
-          "requirement": "^0.10.1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "cognix_cli",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "command",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "nix",
-          "requirement": "^0.26.4",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": false,
-          "features": [
-            "signal"
-          ]
         },
         {
           "name": "tokio",
@@ -6930,16 +6969,6 @@
           "features": []
         },
         {
-          "name": "tracing-subscriber",
-          "requirement": "^0.3",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "env-filter"
-          ]
-        },
-        {
           "name": "win32job",
           "requirement": "^2.0.1",
           "kind": "normal",
@@ -6950,18 +6979,12 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
-        "registry+https://github.com/rust-lang/crates.io-index#axum-extra@0.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#axum@0.8.4",
-        "registry+https://github.com/rust-lang/crates.io-index#nix@0.26.4",
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.47.1",
         "registry+https://github.com/rust-lang/crates.io-index#tower-http@0.6.8",
         "registry+https://github.com/rust-lang/crates.io-index#tower@0.5.2",
-        "registry+https://github.com/rust-lang/crates.io-index#tracing-subscriber@0.3.20",
         "registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.41",
-        "registry+https://github.com/rust-lang/crates.io-index#win32job@2.0.3",
-        "workspace#cognix_cli@0.0.0",
-        "workspace#command@0.1.0"
+        "registry+https://github.com/rust-lang/crates.io-index#win32job@2.0.3"
       ],
       "enabled_features": []
     },
@@ -23841,461 +23864,6 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#axum-extra@0.10.1",
-      "name": "axum-extra",
-      "version": "0.10.1",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "source_kind": "registry",
-      "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "45bf463831f5131b7d3c756525b305d40f1185b688565648a92e1392ca35713d",
-      "license": "MIT",
-      "repository": "https://github.com/tokio-rs/axum",
-      "description": "Extra utilities for axum",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "axum_extra",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {
-        "__private_docs": [
-          "axum/json"
-        ],
-        "async-read-body": [
-          "dep:tokio",
-          "dep:tokio-util",
-          "tokio-util?/io"
-        ],
-        "async-stream": [],
-        "attachment": [
-          "dep:tracing"
-        ],
-        "cookie": [
-          "dep:cookie"
-        ],
-        "cookie-key-expansion": [
-          "cookie",
-          "cookie?/key-expansion"
-        ],
-        "cookie-private": [
-          "cookie",
-          "cookie?/private"
-        ],
-        "cookie-signed": [
-          "cookie",
-          "cookie?/signed"
-        ],
-        "default": [
-          "tracing"
-        ],
-        "erased-json": [
-          "dep:serde_json",
-          "dep:typed-json"
-        ],
-        "error-response": [
-          "dep:tracing",
-          "tracing/std"
-        ],
-        "file-stream": [
-          "dep:tokio",
-          "dep:tokio-util",
-          "tokio-util?/io",
-          "tokio?/fs",
-          "tokio?/io-util"
-        ],
-        "form": [
-          "dep:form_urlencoded",
-          "dep:serde_html_form",
-          "dep:serde_path_to_error"
-        ],
-        "json-deserializer": [
-          "dep:serde_json",
-          "dep:serde_path_to_error"
-        ],
-        "json-lines": [
-          "dep:serde_json",
-          "dep:tokio",
-          "dep:tokio-stream",
-          "dep:tokio-util",
-          "tokio-stream?/io-util",
-          "tokio-util?/io"
-        ],
-        "multipart": [
-          "dep:fastrand",
-          "dep:multer"
-        ],
-        "protobuf": [
-          "dep:prost"
-        ],
-        "query": [
-          "dep:form_urlencoded",
-          "dep:serde_html_form",
-          "dep:serde_path_to_error"
-        ],
-        "scheme": [],
-        "tracing": [
-          "axum-core/tracing",
-          "axum/tracing"
-        ],
-        "typed-header": [
-          "dep:headers"
-        ],
-        "typed-routing": [
-          "dep:axum-macros",
-          "dep:form_urlencoded",
-          "dep:percent-encoding",
-          "dep:serde_html_form"
-        ]
-      },
-      "dependencies": [
-        {
-          "name": "axum",
-          "requirement": "^0.8.3",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": false,
-          "features": [
-            "original-uri"
-          ]
-        },
-        {
-          "name": "axum-core",
-          "requirement": "^0.5.2",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "axum-macros",
-          "requirement": "^0.5.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "bytes",
-          "requirement": "^1.1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "cookie",
-          "requirement": "^0.18.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": [
-            "percent-encode"
-          ],
-          "rename": "cookie"
-        },
-        {
-          "name": "fastrand",
-          "requirement": "^2.1.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "form_urlencoded",
-          "requirement": "^1.1.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "futures-util",
-          "requirement": "^0.3",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": false,
-          "features": [
-            "alloc"
-          ]
-        },
-        {
-          "name": "headers",
-          "requirement": "^0.4.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "http",
-          "requirement": "^1.0.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "http-body",
-          "requirement": "^1.0.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "http-body-util",
-          "requirement": "^0.1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "hyper",
-          "requirement": "^1.0.0",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "mime",
-          "requirement": "^0.3",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "multer",
-          "requirement": "^3.0.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "percent-encoding",
-          "requirement": "^2.1",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "pin-project-lite",
-          "requirement": "^0.2",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "prost",
-          "requirement": "^0.13",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "reqwest",
-          "requirement": "^0.12",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": false,
-          "features": [
-            "json",
-            "stream",
-            "multipart"
-          ]
-        },
-        {
-          "name": "rustversion",
-          "requirement": "^1.0.9",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde",
-          "requirement": "^1.0",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "derive"
-          ]
-        },
-        {
-          "name": "serde",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde_html_form",
-          "requirement": "^0.2.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde_json",
-          "requirement": "^1.0.71",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde_json",
-          "requirement": "^1.0.71",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde_path_to_error",
-          "requirement": "^0.1.8",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "tokio",
-          "requirement": "^1.14",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "full"
-          ]
-        },
-        {
-          "name": "tokio",
-          "requirement": "^1.19",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "tokio-stream",
-          "requirement": "^0.1.9",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "tokio-util",
-          "requirement": "^0.7",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "tower",
-          "requirement": "^0.5.2",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "util"
-          ]
-        },
-        {
-          "name": "tower",
-          "requirement": "^0.5.2",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": false,
-          "features": [
-            "util"
-          ]
-        },
-        {
-          "name": "tower-http",
-          "requirement": "^0.6.0",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "map-response-body",
-            "timeout"
-          ]
-        },
-        {
-          "name": "tower-layer",
-          "requirement": "^0.3",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "tower-service",
-          "requirement": "^0.3",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "tracing",
-          "requirement": "^0.1.37",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": false,
-          "features": []
-        },
-        {
-          "name": "typed-json",
-          "requirement": "^0.1.1",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#axum-core@0.5.2",
-        "registry+https://github.com/rust-lang/crates.io-index#axum@0.8.4",
-        "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
-        "registry+https://github.com/rust-lang/crates.io-index#futures-util@0.3.31",
-        "registry+https://github.com/rust-lang/crates.io-index#http-body-util@0.1.3",
-        "registry+https://github.com/rust-lang/crates.io-index#http-body@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#http@1.1.0",
-        "registry+https://github.com/rust-lang/crates.io-index#mime@0.3.17",
-        "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
-        "registry+https://github.com/rust-lang/crates.io-index#rustversion@1.0.14",
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#tower-layer@0.3.3",
-        "registry+https://github.com/rust-lang/crates.io-index#tower-service@0.3.3",
-        "registry+https://github.com/rust-lang/crates.io-index#tower@0.5.2"
-      ],
-      "enabled_features": [
-        "default",
-        "tracing"
-      ]
-    },
-    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#backtrace@0.3.76",
       "name": "backtrace",
       "version": "0.3.76",
@@ -32966,13 +32534,13 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
       "name": "cfg_aliases",
-      "version": "0.2.1",
+      "version": "0.2.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "613afe47fcd5fac7ccf1db93babcb082c5994d996f20b8b159f2ad1658eb5724",
+      "checksum": "f079e83a288787bcd14a6aea84cee5c87a67c5a3e660c30f557a3d24761b3527",
       "license": "MIT",
       "repository": "https://github.com/katharostech/cfg_aliases",
       "description": "A tiny utility to help save you a lot of effort with long winded `#[cfg()]` checks.",
@@ -37265,6 +36833,7 @@
         "plugin_host": [
           "cognix_cli/plugin_host",
           "dep:cognix_js",
+          "dep:ipc",
           "dep:rquickjs"
         ],
         "pprof_cpu_profiling": [
@@ -37697,7 +37266,7 @@
         },
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -37764,6 +37333,14 @@
         },
         {
           "name": "cognix-session",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognix-workflows",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -38155,7 +37732,8 @@
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
-          "features": []
+          "features": [],
+          "target": "cfg(target_os = \"macos\")"
         },
         {
           "name": "ctor",
@@ -38300,7 +37878,8 @@
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
-          "features": []
+          "features": [],
+          "target": "cfg(target_os = \"macos\")"
         },
         {
           "name": "enclose",
@@ -38614,6 +38193,15 @@
           "requirement": "*",
           "kind": "normal",
           "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(target_os = \"windows\")"
+        },
+        {
+          "name": "ipc",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": true,
           "uses_default_features": true,
           "features": []
         },
@@ -39093,14 +38681,6 @@
           "name": "prost",
           "requirement": "^0.14.3",
           "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "prost-build",
-          "requirement": "^0.14.3",
-          "kind": "build",
           "optional": false,
           "uses_default_features": true,
           "features": []
@@ -39628,14 +39208,6 @@
         {
           "name": "tempfile",
           "requirement": "^3.8.0",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "tempfile",
-          "requirement": "^3.8.0",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -39878,15 +39450,6 @@
           "features": []
         },
         {
-          "name": "warp-workflows",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "rename": "cognix-workflows"
-        },
-        {
           "name": "wasm-bindgen",
           "requirement": "^0.2.89",
           "kind": "normal",
@@ -40075,8 +39638,8 @@
         "git+https://github.com/nrelab/cognix-vendor.git#tikv-jemallocator@0.6.1",
         "git+https://github.com/nrelab/cognix-vendor.git#vte@0.13.0",
         "git+https://github.com/nrelab/cognix-vendor.git#winit@0.30.1",
+        "git+https://github.com/nrelab/workflows#cognix-workflows@0.1.0",
         "git+https://github.com/servo/core-foundation-rs#core-foundation@0.10.1",
-        "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#addr@0.15.6",
         "registry+https://github.com/rust-lang/crates.io-index#aho-corasick@1.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
@@ -40110,7 +39673,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#cc@1.2.56",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
         "registry+https://github.com/rust-lang/crates.io-index#clap@4.5.48",
         "registry+https://github.com/rust-lang/crates.io-index#cocoa@0.26.0",
@@ -40203,7 +39766,6 @@
         "registry+https://github.com/rust-lang/crates.io-index#pin-project@1.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#plist@1.5.1",
         "registry+https://github.com/rust-lang/crates.io-index#pprof@0.15.0",
-        "registry+https://github.com/rust-lang/crates.io-index#prost-build@0.14.3",
         "registry+https://github.com/rust-lang/crates.io-index#prost-types@0.14.3",
         "registry+https://github.com/rust-lang/crates.io-index#prost@0.14.3",
         "registry+https://github.com/rust-lang/crates.io-index#rand@0.8.5",
@@ -40943,6 +40505,136 @@
       "enabled_features": []
     },
     {
+      "id": "git+https://github.com/nrelab/workflows#cognix-workflows@0.1.0",
+      "name": "cognix-workflows",
+      "version": "0.1.0",
+      "source": "git+https://github.com/nrelab/workflows?rev=108707af3196042487cd077cff40a090098427b8#108707af3196042487cd077cff40a090098427b8",
+      "source_kind": "git",
+      "git": {
+        "url": "https://github.com/nrelab/workflows",
+        "rev": "108707af3196042487cd077cff40a090098427b8",
+        "resolved_revision": "108707af3196042487cd077cff40a090098427b8",
+        "pinned": true
+      },
+      "license": "Apache-2.0",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "build-script-build",
+          "kind": [
+            "custom-build"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "cognix_workflows",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "anyhow",
+          "requirement": "^1.0",
+          "kind": "build",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognix-workflows-types",
+          "requirement": "*",
+          "kind": "build",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognix-workflows-types",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_yaml",
+          "requirement": "^0.9.34",
+          "kind": "build",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_yaml",
+          "requirement": "^0.9.34",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [
+        "git+https://github.com/nrelab/workflows#cognix-workflows-types@0.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.9.34+deprecated"
+      ],
+      "enabled_features": []
+    },
+    {
+      "id": "git+https://github.com/nrelab/workflows#cognix-workflows-types@0.1.0",
+      "name": "cognix-workflows-types",
+      "version": "0.1.0",
+      "source": "git+https://github.com/nrelab/workflows?rev=108707af3196042487cd077cff40a090098427b8#108707af3196042487cd077cff40a090098427b8",
+      "source_kind": "git",
+      "git": {
+        "url": "https://github.com/nrelab/workflows",
+        "rev": "108707af3196042487cd077cff40a090098427b8",
+        "resolved_revision": "108707af3196042487cd077cff40a090098427b8",
+        "pinned": true
+      },
+      "license": "Apache-2.0",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "cognix_workflows_types",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "serde",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "derive"
+          ]
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
+      ],
+      "enabled_features": []
+    },
+    {
       "id": "workspace#cognix_cli@0.0.0",
       "name": "cognix_cli",
       "version": "0.0.0",
@@ -40997,7 +40689,7 @@
         },
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -41128,7 +40820,7 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
         "registry+https://github.com/rust-lang/crates.io-index#clap@4.5.48",
         "registry+https://github.com/rust-lang/crates.io-index#clap_complete@4.5.58",
@@ -41174,6 +40866,7 @@
           "cognix_js?/test-util"
         ],
         "v2": [
+          "dep:bincode",
           "dep:cognix_js",
           "dep:rquickjs"
         ]
@@ -41215,7 +40908,7 @@
           "name": "bincode",
           "requirement": "^1.3.3",
           "kind": "normal",
-          "optional": false,
+          "optional": true,
           "uses_default_features": true,
           "features": []
         },
@@ -41446,14 +41139,6 @@
           ]
         },
         {
-          "name": "shellexpand",
-          "requirement": "^3.1.1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "smol_str",
           "requirement": "^0.2.2",
           "kind": "normal",
@@ -41506,7 +41191,6 @@
         "registry+https://github.com/rust-lang/crates.io-index#regex@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#rquickjs@0.3.1",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#shellexpand@3.1.1",
         "registry+https://github.com/rust-lang/crates.io-index#smol_str@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "registry+https://github.com/rust-lang/crates.io-index#typed-path@0.10.0",
@@ -41938,14 +41622,6 @@
           ]
         },
         {
-          "name": "shellexpand",
-          "requirement": "^3.1.1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "string-offset",
           "requirement": "*",
           "kind": "normal",
@@ -42050,7 +41726,6 @@
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
         "registry+https://github.com/rust-lang/crates.io-index#serde_with@2.3.3",
         "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.8.26",
-        "registry+https://github.com/rust-lang/crates.io-index#shellexpand@3.1.1",
         "registry+https://github.com/rust-lang/crates.io-index#strum@0.27.1",
         "registry+https://github.com/rust-lang/crates.io-index#sysinfo@0.37.0",
         "registry+https://github.com/rust-lang/crates.io-index#tempfile@3.23.0",
@@ -44847,7 +44522,8 @@
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
-          "features": []
+          "features": [],
+          "target": "cfg(target_family = \"wasm\")"
         },
         {
           "name": "log",
@@ -44858,7 +44534,8 @@
           "features": [
             "serde",
             "std"
-          ]
+          ],
+          "target": "cfg(target_family = \"wasm\")"
         },
         {
           "name": "serde",
@@ -44877,7 +44554,8 @@
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
-          "features": []
+          "features": [],
+          "target": "cfg(target_family = \"wasm\")"
         },
         {
           "name": "serde_json",
@@ -44895,7 +44573,8 @@
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
-          "features": []
+          "features": [],
+          "target": "cfg(target_family = \"wasm\")"
         }
       ],
       "resolved_dependencies": [
@@ -45305,7 +44984,7 @@
         },
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -46133,7 +45812,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#bytemuck@1.24.0",
         "registry+https://github.com/rust-lang/crates.io-index#cc@1.2.56",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
         "registry+https://github.com/rust-lang/crates.io-index#cocoa@0.26.0",
         "registry+https://github.com/rust-lang/crates.io-index#ctrlc@3.4.7",
@@ -46279,14 +45958,6 @@
           "target": "cfg(any(target_os = \"linux\", target_os = \"windows\"))"
         },
         {
-          "name": "async-broadcast",
-          "requirement": "^0.7.2",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "async-channel",
           "requirement": "^2.3.1",
           "kind": "normal",
@@ -46355,7 +46026,7 @@
         },
         {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -46495,7 +46166,8 @@
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
-          "features": []
+          "features": [],
+          "target": "cfg(target_family = \"wasm\")"
         },
         {
           "name": "futures-util",
@@ -46752,16 +46424,6 @@
           ]
         },
         {
-          "name": "similar",
-          "requirement": "^2.7",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "inline"
-          ]
-        },
-        {
           "name": "simplelog",
           "requirement": "^0.12.2",
           "kind": "dev",
@@ -46901,7 +46563,6 @@
         "git+https://github.com/nrelab/cognix-vendor.git#font-kit@0.12.0",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
         "registry+https://github.com/rust-lang/crates.io-index#arboard@3.6.1",
-        "registry+https://github.com/rust-lang/crates.io-index#async-broadcast@0.7.2",
         "registry+https://github.com/rust-lang/crates.io-index#async-channel@2.3.1",
         "registry+https://github.com/rust-lang/crates.io-index#async-executor@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#async-fs@2.1.2",
@@ -46910,7 +46571,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#bounded-vec-deque@0.1.1",
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
         "registry+https://github.com/rust-lang/crates.io-index#concat-idents@1.1.5",
         "registry+https://github.com/rust-lang/crates.io-index#ctor@0.1.26",
@@ -46950,7 +46611,6 @@
         "registry+https://github.com/rust-lang/crates.io-index#schemars@1.0.4",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
-        "registry+https://github.com/rust-lang/crates.io-index#similar@2.7.0",
         "registry+https://github.com/rust-lang/crates.io-index#simplelog@0.12.2",
         "registry+https://github.com/rust-lang/crates.io-index#smallvec@1.15.1",
         "registry+https://github.com/rust-lang/crates.io-index#strum@0.27.1",
@@ -48385,11 +48045,10 @@
         {
           "name": "futures-lite",
           "requirement": "^1.13.0",
-          "kind": "normal",
+          "kind": "dev",
           "optional": false,
           "uses_default_features": true,
-          "features": [],
-          "target": "cfg(not(target_family = \"wasm\"))"
+          "features": []
         },
         {
           "name": "lazy_static",
@@ -49348,7 +49007,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#ashpd@0.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#async-trait@0.1.89",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#clap@4.5.48",
         "registry+https://github.com/rust-lang/crates.io-index#dispatch2@0.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.31",
@@ -94079,6 +93738,14 @@
           "rename": "cognix-command-signatures"
         },
         {
+          "name": "cognix-workflows",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "cognix_cli",
           "requirement": "*",
           "kind": "normal",
@@ -94320,14 +93987,6 @@
           "features": []
         },
         {
-          "name": "simplelog",
-          "requirement": "^0.12.2",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "strum",
           "requirement": "^0.27",
           "kind": "normal",
@@ -94372,15 +94031,6 @@
           "features": []
         },
         {
-          "name": "warp-workflows",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "rename": "cognix-workflows"
-        },
-        {
           "name": "whoami",
           "requirement": "^1.5.2",
           "kind": "normal",
@@ -94392,7 +94042,7 @@
       "resolved_dependencies": [
         "git+https://github.com/nrelab/cmdforge.git#cognix-cmdforge@0.0.0",
         "git+https://github.com/nrelab/cognix-proto-apis.git#cognix_multi_agent_api@0.0.0",
-        "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
+        "git+https://github.com/nrelab/workflows#cognix-workflows@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
         "registry+https://github.com/rust-lang/crates.io-index#backtrace@0.3.76",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
@@ -94414,7 +94064,6 @@
         "registry+https://github.com/rust-lang/crates.io-index#rust-embed@8.7.2",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
-        "registry+https://github.com/rust-lang/crates.io-index#simplelog@0.12.2",
         "registry+https://github.com/rust-lang/crates.io-index#strum@0.27.1",
         "registry+https://github.com/rust-lang/crates.io-index#strum_macros@0.27.1",
         "registry+https://github.com/rust-lang/crates.io-index#sysinfo@0.37.0",
@@ -104566,7 +104215,7 @@
         {
           "name": "env_logger",
           "requirement": "^0.10.0",
-          "kind": "normal",
+          "kind": "dev",
           "optional": false,
           "uses_default_features": true,
           "features": []
@@ -105878,14 +105527,6 @@
           "optional": false,
           "uses_default_features": true,
           "features": []
-        },
-        {
-          "name": "thiserror",
-          "requirement": "^2.0.17",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
         }
       ],
       "resolved_dependencies": [
@@ -105895,8 +105536,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
         "registry+https://github.com/rust-lang/crates.io-index#markup5ever_rcdom@0.35.0+unofficial",
         "registry+https://github.com/rust-lang/crates.io-index#nom@7.1.3",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.8.26",
-        "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17"
+        "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.8.26"
       ],
       "enabled_features": []
     },
@@ -106794,82 +106434,6 @@
         "default",
         "std"
       ]
-    },
-    {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#memmap@0.7.0",
-      "name": "memmap",
-      "version": "0.7.0",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "source_kind": "registry",
-      "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "6585fd95e7bb50d6cc31e20d4cf9afb4e2ba16c5846fc76793f11218da9c475b",
-      "license": "MIT/Apache-2.0",
-      "repository": "https://github.com/danburkert/memmap-rs",
-      "description": "Cross-platform Rust API for memory-mapped file IO",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "cat",
-          "kind": [
-            "example"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "memmap",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "libc",
-          "requirement": "^0.2",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "target": "cfg(unix)"
-        },
-        {
-          "name": "tempdir",
-          "requirement": "^0.3",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "winapi",
-          "requirement": "^0.3",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "basetsd",
-            "handleapi",
-            "memoryapi",
-            "minwindef",
-            "std",
-            "sysinfoapi"
-          ],
-          "target": "cfg(windows)"
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.180",
-        "registry+https://github.com/rust-lang/crates.io-index#winapi@0.3.9"
-      ],
-      "enabled_features": []
     },
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#memmap2@0.8.0",
@@ -110518,7 +110082,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#bit-set@0.9.1",
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.9.4",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#codespan-reporting@0.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#half@2.6.0",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.16.0",
@@ -112944,7 +112508,7 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.9.4",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.180",
         "registry+https://github.com/rust-lang/crates.io-index#memoffset@0.9.0"
       ],
@@ -132811,7 +132375,9 @@
       ],
       "features": {
         "bin": [
-          "cognixui_core/log_named_telemetry_events"
+          "cognixui_core/log_named_telemetry_events",
+          "dep:cognix_logging",
+          "dep:cognixui"
         ]
       },
       "dependencies": [
@@ -132850,7 +132416,23 @@
         {
           "name": "cognix_logging",
           "requirement": "*",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognix_logging",
+          "requirement": "*",
           "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cognixui",
+          "requirement": "*",
+          "kind": "dev",
           "optional": false,
           "uses_default_features": true,
           "features": []
@@ -132859,7 +132441,7 @@
           "name": "cognixui",
           "requirement": "*",
           "kind": "normal",
-          "optional": false,
+          "optional": true,
           "uses_default_features": true,
           "features": []
         },
@@ -143182,16 +142764,8 @@
       "features": {},
       "dependencies": [
         {
-          "name": "cfg-if",
-          "requirement": "^1.0.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "cfg_aliases",
-          "requirement": "^0.2.1",
+          "requirement": "^0.2.2",
           "kind": "build",
           "optional": false,
           "uses_default_features": true,
@@ -143226,7 +142800,20 @@
           "features": [
             "serde",
             "std"
-          ]
+          ],
+          "target": "cfg(target_os = \"macos\")"
+        },
+        {
+          "name": "log",
+          "requirement": "^0.4",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "serde",
+            "std"
+          ],
+          "target": "cfg(windows)"
         },
         {
           "name": "objc2",
@@ -143290,8 +142877,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
@@ -147674,7 +147260,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
         "registry+https://github.com/rust-lang/crates.io-index#quinn-proto@0.11.14",
         "registry+https://github.com/rust-lang/crates.io-index#quinn-udp@0.5.13",
@@ -148188,7 +147774,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.180",
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
         "registry+https://github.com/rust-lang/crates.io-index#socket2@0.5.10",
@@ -171465,6 +171051,146 @@
       "enabled_features": []
     },
     {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.9.34+deprecated",
+      "name": "serde_yaml",
+      "version": "0.9.34+deprecated",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "6a8b1a1a2ebf674015cc02edccce75287f1a0130d394307b36743c2f5d504b47",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/dtolnay/serde-yaml",
+      "description": "YAML data format for Serde",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "serde_yaml",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_de",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_error",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_serde",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_value",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "anyhow",
+          "requirement": "^1.0.79",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "indexmap",
+          "requirement": "^2.2.1",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "indoc",
+          "requirement": "^2.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "itoa",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "ryu",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde",
+          "requirement": "^1.0.195",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_derive",
+          "requirement": "^1.0.195",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "unsafe-libyaml",
+          "requirement": "^0.2.11",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.12.0",
+        "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.9",
+        "registry+https://github.com/rust-lang/crates.io-index#ryu@1.0.20",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#unsafe-libyaml@0.2.11"
+      ],
+      "enabled_features": []
+    },
+    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#serial_test@0.8.0",
       "name": "serial_test",
       "version": "0.8.0",
@@ -171738,14 +171464,6 @@
           "features": []
         },
         {
-          "name": "axum-extra",
-          "requirement": "^0.10.1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "clap",
           "requirement": "^4.5",
           "kind": "normal",
@@ -171805,7 +171523,6 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#axum-extra@0.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#axum@0.8.4",
         "registry+https://github.com/rust-lang/crates.io-index#clap@4.5.48",
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.47.1",
@@ -197551,85 +197268,6 @@
       "enabled_features": []
     },
     {
-      "id": "git+https://github.com/warpdotdev/uneval#uneval@0.2.3",
-      "name": "uneval",
-      "version": "0.2.3",
-      "source": "git+https://github.com/warpdotdev/uneval?rev=df4d9fad372aedc447e6f93ca0f930fabaf9dd1a#df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/warpdotdev/uneval",
-        "rev": "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
-        "resolved_revision": "df4d9fad372aedc447e6f93ca0f930fabaf9dd1a",
-        "pinned": true
-      },
-      "license": "MIT",
-      "repository": "https://github.com/Cerber-Ursi/uneval",
-      "description": "Serde serializer to embed data as Rust code",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "generate_and_use",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "uneval",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "batch_run",
-          "requirement": "^1.2",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "thiserror",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "toml",
-          "requirement": "^0.5",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
-        "registry+https://github.com/rust-lang/crates.io-index#thiserror@1.0.63"
-      ],
-      "enabled_features": []
-    },
-    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#unicase@2.7.0",
       "name": "unicase",
       "version": "2.7.0",
@@ -198697,6 +198335,94 @@
         "registry+https://github.com/rust-lang/crates.io-index#crypto-common@0.1.6",
         "registry+https://github.com/rust-lang/crates.io-index#subtle@2.6.1"
       ],
+      "enabled_features": []
+    },
+    {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#unsafe-libyaml@0.2.11",
+      "name": "unsafe-libyaml",
+      "version": "0.2.11",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "673aac59facbab8a9007c7f6108d11f63b603f7cabff99fabf650fea5c32b861",
+      "license": "MIT",
+      "repository": "https://github.com/dtolnay/unsafe-libyaml",
+      "description": "libyaml transpiled to rust by c2rust",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "run-emitter-test-suite",
+          "kind": [
+            "bin"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "run-parser-test-suite",
+          "kind": [
+            "bin"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_emitter",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_parser",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_parser_error",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "unsafe_libyaml",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "pretty_assertions",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [],
       "enabled_features": []
     },
     {
@@ -201408,21 +201134,12 @@
           "optional": false,
           "uses_default_features": true,
           "features": []
-        },
-        {
-          "name": "typed-path",
-          "requirement": "^0.10.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
         }
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#dunce@1.0.5",
         "registry+https://github.com/rust-lang/crates.io-index#getset@0.1.2",
-        "registry+https://github.com/rust-lang/crates.io-index#tempfile@3.23.0",
-        "registry+https://github.com/rust-lang/crates.io-index#typed-path@0.10.0"
+        "registry+https://github.com/rust-lang/crates.io-index#tempfile@3.23.0"
       ],
       "enabled_features": []
     },
@@ -202116,164 +201833,6 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#try-lock@0.2.4"
-      ],
-      "enabled_features": []
-    },
-    {
-      "id": "git+https://github.com/warpdotdev/workflows#warp-workflows@0.1.0",
-      "name": "warp-workflows",
-      "version": "0.1.0",
-      "source": "git+https://github.com/warpdotdev/workflows?rev=793a98ddda6ef19682aed66364faebd2829f0e01#793a98ddda6ef19682aed66364faebd2829f0e01",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/warpdotdev/workflows",
-        "rev": "793a98ddda6ef19682aed66364faebd2829f0e01",
-        "resolved_revision": "793a98ddda6ef19682aed66364faebd2829f0e01",
-        "pinned": true
-      },
-      "license": "Apache-2.0",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "build-script-build",
-          "kind": [
-            "custom-build"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "warp_workflows",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "anyhow",
-          "requirement": "^1.0",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "convert_case",
-          "requirement": "^0.4.0",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "memmap",
-          "requirement": "^0.7.0",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde_yaml",
-          "requirement": "^0.8",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "uneval",
-          "requirement": "*",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "walkdir",
-          "requirement": "^2.3.2",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "warp-workflows-types",
-          "requirement": "*",
-          "kind": "build",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "warp-workflows-types",
-          "requirement": "*",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        }
-      ],
-      "resolved_dependencies": [
-        "git+https://github.com/warpdotdev/uneval#uneval@0.2.3",
-        "git+https://github.com/warpdotdev/workflows#warp-workflows-types@0.1.0",
-        "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
-        "registry+https://github.com/rust-lang/crates.io-index#convert_case@0.4.0",
-        "registry+https://github.com/rust-lang/crates.io-index#memmap@0.7.0",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_yaml@0.8.26",
-        "registry+https://github.com/rust-lang/crates.io-index#walkdir@2.4.0"
-      ],
-      "enabled_features": []
-    },
-    {
-      "id": "git+https://github.com/warpdotdev/workflows#warp-workflows-types@0.1.0",
-      "name": "warp-workflows-types",
-      "version": "0.1.0",
-      "source": "git+https://github.com/warpdotdev/workflows?rev=793a98ddda6ef19682aed66364faebd2829f0e01#793a98ddda6ef19682aed66364faebd2829f0e01",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/warpdotdev/workflows",
-        "rev": "793a98ddda6ef19682aed66364faebd2829f0e01",
-        "resolved_revision": "793a98ddda6ef19682aed66364faebd2829f0e01",
-        "pinned": true
-      },
-      "license": "Apache-2.0",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "warp_workflows_types",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "serde",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "derive"
-          ]
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
       ],
       "enabled_features": []
     },
@@ -208638,24 +208197,6 @@
           "features": []
         },
         {
-          "name": "async-io",
-          "requirement": "^2.4.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "target": "cfg(not(target_family = \"wasm\"))"
-        },
-        {
-          "name": "async-net",
-          "requirement": "^2.0.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "target": "cfg(not(target_family = \"wasm\"))"
-        },
-        {
           "name": "async-tungstenite",
           "requirement": "^0.28.2",
           "kind": "normal",
@@ -208886,8 +208427,6 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
-        "registry+https://github.com/rust-lang/crates.io-index#async-io@2.6.0",
-        "registry+https://github.com/rust-lang/crates.io-index#async-net@2.0.0",
         "registry+https://github.com/rust-lang/crates.io-index#async-tungstenite@0.28.2",
         "registry+https://github.com/rust-lang/crates.io-index#base64@0.22.1",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
@@ -209655,7 +209194,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.9.4",
         "registry+https://github.com/rust-lang/crates.io-index#bytemuck@1.24.0",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#document-features@0.2.12",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.16.0",
         "registry+https://github.com/rust-lang/crates.io-index#js-sys@0.3.94",
@@ -210076,7 +209615,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#bit-vec@0.9.1",
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.9.4",
         "registry+https://github.com/rust-lang/crates.io-index#bytemuck@1.24.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#document-features@0.2.12",
         "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.16.0",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.12.0",
@@ -211082,7 +210621,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#block2@0.6.2",
         "registry+https://github.com/rust-lang/crates.io-index#bytemuck@1.24.0",
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#glow@0.17.0",
         "registry+https://github.com/rust-lang/crates.io-index#glutin_wgl_sys@0.6.0",
         "registry+https://github.com/rust-lang/crates.io-index#gpu-allocator@0.28.0",
@@ -212128,7 +211667,6 @@
         "registry+https://github.com/rust-lang/crates.io-index#winapi-x86_64-pc-windows-gnu@0.4.0"
       ],
       "enabled_features": [
-        "basetsd",
         "cfg",
         "consoleapi",
         "dwrite",
@@ -222894,7 +222432,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#block2@0.5.1",
         "registry+https://github.com/rust-lang/crates.io-index#bytemuck@1.24.0",
         "registry+https://github.com/rust-lang/crates.io-index#calloop@0.12.3",
-        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#concurrent-queue@2.5.0",
         "registry+https://github.com/rust-lang/crates.io-index#core-foundation@0.9.4",
         "registry+https://github.com/rust-lang/crates.io-index#core-graphics@0.23.1",
