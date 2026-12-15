@@ -54,6 +54,13 @@ jobs:
         working-directory: repos/cognix-vendor
         run: ./target/release/cognix-vendor verify --offline
 
+      # warp-workflows cannot be vendored (its build script reads `../specs`
+      # from the upstream repo layout), so it stays a git dependency. Warm the
+      # Cargo git cache so `status --offline` can resolve it without network.
+      - name: Fetch cargo git dependencies
+        working-directory: repos/cognix
+        run: cargo fetch --locked
+
       - name: Check snapshot freshness against cognix
         working-directory: repos/cognix-vendor
         run: ./target/release/cognix-vendor status --offline
