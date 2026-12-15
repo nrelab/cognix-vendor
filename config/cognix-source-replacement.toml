@@ -32,4 +32,4 @@ replace-with = "vendored-sources"
 rev = "0bcad1e103ead6bd71c4e5f85598ada9508e3a82"
 
 [source.vendored-sources]
-directory = "/workspaces/cognix-vendor/vendor"
+directory = "/Users/khulnasoft/Desktop/cognix/cognix-vendor/vendor"

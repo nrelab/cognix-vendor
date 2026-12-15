@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "consumer": "cognix",
-  "manifest_path": "/workspaces/cognix/Cargo.toml",
+  "manifest_path": "/Users/khulnasoft/Desktop/cognix/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "9316b236be9b70b920ac70cb0fe858806af219f652614ff4edc09f641dcf0073",
+  "lockfile_sha256": "53f0adcf2035901d01b7ab822f351d983bb940f7c4dfe0e78b43ba8a038b1cae",
   "package_count": 1478,
   "packages": [
     {
@@ -36499,6 +36499,7 @@
           "cognix_logging/crash_reporting",
           "dep:crash-handler",
           "dep:minidumper",
+          "dep:prost-reflect",
           "dep:sentry",
           "dep:sentry-log"
         ],
@@ -36963,6 +36964,14 @@
         },
         {
           "name": "ai",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "ai_types",
           "requirement": "*",
           "kind": "normal",
           "optional": false,
@@ -38686,6 +38695,14 @@
           "features": []
         },
         {
+          "name": "prost-reflect",
+          "requirement": "^0.16.3",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "prost-types",
           "requirement": "^0.14.3",
           "kind": "normal",
@@ -39766,6 +39783,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#pin-project@1.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#plist@1.5.1",
         "registry+https://github.com/rust-lang/crates.io-index#pprof@0.15.0",
+        "registry+https://github.com/rust-lang/crates.io-index#prost-reflect@0.16.3",
         "registry+https://github.com/rust-lang/crates.io-index#prost-types@0.14.3",
         "registry+https://github.com/rust-lang/crates.io-index#prost@0.14.3",
         "registry+https://github.com/rust-lang/crates.io-index#rand@0.8.5",
@@ -39839,6 +39857,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#x11rb@0.13.2",
         "registry+https://github.com/rust-lang/crates.io-index#zbus@5.9.0",
         "workspace#ai@0.1.0",
+        "workspace#ai_types@0.1.0",
         "workspace#app-installation-detection@0.1.0",
         "workspace#asset_cache@0.0.0",
         "workspace#asset_macro@0.1.0",
@@ -137628,6 +137647,14 @@
       },
       "dependencies": [
         {
+          "name": "ai_types",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "chrono",
           "requirement": "^0.4.38",
           "kind": "normal",
@@ -137682,7 +137709,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
         "registry+https://github.com/rust-lang/crates.io-index#diesel@2.3.4",
         "registry+https://github.com/rust-lang/crates.io-index#diesel_migrations@2.3.1",
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228"
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
+        "workspace#ai_types@0.1.0"
       ],
       "enabled_features": [
         "local_fs"

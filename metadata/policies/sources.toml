@@ -16,7 +16,7 @@ allowed_repositories = [
     "https://github.com/nrelab/cognix-vendor.git",
     "https://github.com/servo/core-foundation-rs",
     "https://github.com/warpdotdev/uneval",
-    "https://github.com/warpdotdev/workflows",
+    "https://github.com/nrelab/workflows",
 ]
 
 [registry]
