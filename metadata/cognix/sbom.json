@@ -770,6 +770,26 @@
     },
     {
       "type": "library",
+      "bom-ref": "local#block@0.1.6",
+      "name": "block",
+      "version": "0.1.6",
+      "scope": "required",
+      "licenses": [
+        {
+          "license": {
+            "expression": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "http://github.com/SSheldon/rust-block"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#ab_glyph@0.2.29",
       "name": "ab_glyph",
       "version": "0.2.29",
@@ -5328,33 +5348,6 @@
         {
           "type": "vcs",
           "url": "https://github.com/madsmtm/objc2"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#block@0.1.6",
-      "name": "block",
-      "version": "0.1.6",
-      "purl": "pkg:cargo/block@0.1.6",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "0d8c1fef690941d3e7788d328517591fecc684c084084702d6ff1641e993699a"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "http://github.com/SSheldon/rust-block"
         }
       ]
     },
