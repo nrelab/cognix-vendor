@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "consumer": "cognix",
-  "lockfile_sha256": "c51b8529d20537674db3504cd0d81c2adf7f7e3e545adc0ba712e0f087e0b8e3",
+  "lockfile_sha256": "bb90adc9efffa460b2704de7884809acef56dbf65533163d7a2c1b5aff681fd5",
   "source_count": 6,
   "sources": [
     {

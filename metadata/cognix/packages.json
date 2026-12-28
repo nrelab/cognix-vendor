@@ -3,8 +3,8 @@
   "consumer": "cognix",
   "manifest_path": "/Users/khulnasoft/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "c51b8529d20537674db3504cd0d81c2adf7f7e3e545adc0ba712e0f087e0b8e3",
-  "package_count": 1527,
+  "lockfile_sha256": "bb90adc9efffa460b2704de7884809acef56dbf65533163d7a2c1b5aff681fd5",
+  "package_count": 1528,
   "packages": [
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#ab_glyph@0.2.29",
@@ -36811,6 +36811,8 @@
         "file_based_mcp": [],
         "file_retrieval_tools": [],
         "file_tree": [],
+        "first_party_telemetry_dual_write": [],
+        "first_party_telemetry_only": [],
         "force_classic_completions": [],
         "fork_from_command": [],
         "full_screen_zen_mode": [],
@@ -37648,6 +37650,27 @@
           "optional": false,
           "uses_default_features": true,
           "features": []
+        },
+        {
+          "name": "cognix_telemetry_sdk",
+          "requirement": "*",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "cognix-http-client",
+            "test-util"
+          ]
+        },
+        {
+          "name": "cognix_telemetry_sdk",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "cognix-http-client"
+          ]
         },
         {
           "name": "cognix_terminal",
@@ -40003,6 +40026,7 @@
         "workspace#cognix_managed_secrets@0.1.0",
         "workspace#cognix_ripgrep@0.1.0",
         "workspace#cognix_server_client@0.1.0",
+        "workspace#cognix_telemetry_sdk@0.1.0",
         "workspace#cognix_terminal@0.0.0",
         "workspace#cognix_util@0.1.0",
         "workspace#cognix_web_event_bus@0.0.0",
@@ -40154,6 +40178,8 @@
         "file_based_mcp",
         "file_retrieval_tools",
         "file_tree",
+        "first_party_telemetry_dual_write",
+        "first_party_telemetry_only",
         "force_classic_completions",
         "fork_from_command",
         "full_screen_zen_mode",
@@ -44631,6 +44657,173 @@
         "workspace#settings_value@0.1.0"
       ],
       "enabled_features": [
+        "test-util"
+      ]
+    },
+    {
+      "id": "workspace#cognix_telemetry_sdk@0.1.0",
+      "name": "cognix_telemetry_sdk",
+      "version": "0.1.0",
+      "source_kind": "workspace",
+      "license": "AGPL-3.0-only",
+      "manifest_path": "crates/cognix_telemetry_sdk/Cargo.toml",
+      "is_workspace_member": true,
+      "targets": [
+        {
+          "name": "cognix_telemetry_sdk",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {
+        "cognix-http-client": [
+          "dep:http_client",
+          "dep:reqwest"
+        ],
+        "default": [],
+        "test-util": [
+          "http_client?/test-util"
+        ]
+      },
+      "dependencies": [
+        {
+          "name": "cfg-if",
+          "requirement": "^1.0.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "chrono",
+          "requirement": "^0.4.38",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "serde"
+          ]
+        },
+        {
+          "name": "futures",
+          "requirement": "^0.3",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "executor",
+            "thread-pool"
+          ]
+        },
+        {
+          "name": "http",
+          "requirement": "^1.1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "http_client",
+          "requirement": "*",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "log",
+          "requirement": "^0.4",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "serde",
+            "std"
+          ]
+        },
+        {
+          "name": "reqwest",
+          "requirement": "^0.12.28",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "blocking",
+            "brotli",
+            "charset",
+            "gzip",
+            "http2",
+            "json",
+            "macos-system-configuration",
+            "rustls-tls-native-roots-no-provider",
+            "stream",
+            "system-proxy"
+          ]
+        },
+        {
+          "name": "serde",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "derive",
+            "rc"
+          ]
+        },
+        {
+          "name": "serde_json",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "raw_value"
+          ]
+        },
+        {
+          "name": "thiserror",
+          "requirement": "^2.0.17",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "uuid",
+          "requirement": "^1.1.2",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "v4",
+            "serde",
+            "js"
+          ]
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.4",
+        "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
+        "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.31",
+        "registry+https://github.com/rust-lang/crates.io-index#http@1.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
+        "registry+https://github.com/rust-lang/crates.io-index#reqwest@0.12.28",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.228",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
+        "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
+        "registry+https://github.com/rust-lang/crates.io-index#uuid@1.19.0",
+        "workspace#http_client@0.0.0"
+      ],
+      "enabled_features": [
+        "cognix-http-client",
+        "default",
         "test-util"
       ]
     },

@@ -39373,6 +39373,19 @@
     },
     {
       "type": "application",
+      "bom-ref": "workspace#cognix_telemetry_sdk@0.1.0",
+      "name": "cognix_telemetry_sdk",
+      "version": "0.1.0",
+      "licenses": [
+        {
+          "license": {
+            "expression": "AGPL-3.0-only"
+          }
+        }
+      ]
+    },
+    {
+      "type": "application",
       "bom-ref": "workspace#cognix_terminal@0.0.0",
       "name": "cognix_terminal",
       "version": "0.0.0",
