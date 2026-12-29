@@ -3,8 +3,8 @@
   "consumer": "cognix",
   "manifest_path": "/Users/khulnasoft/Desktop/cognix/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "ec6df8159754ae8f31a6c17006c711456088f4d8d80c22ec89c00d6d0dbb946b",
-  "package_count": 1577,
+  "lockfile_sha256": "ff3c508816f5b6127e97691a4fc93f36dfe0e707f52a33fcb43d30552903bee2",
+  "package_count": 1576,
   "packages": [
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#ab_glyph@0.2.29",
@@ -7558,7 +7558,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#objc2@0.6.3",
         "registry+https://github.com/rust-lang/crates.io-index#parking_lot@0.12.5",
         "registry+https://github.com/rust-lang/crates.io-index#percent-encoding@2.3.1",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0",
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0",
         "registry+https://github.com/rust-lang/crates.io-index#wl-clipboard-rs@0.9.3",
         "registry+https://github.com/rust-lang/crates.io-index#x11rb@0.13.2"
       ],
@@ -18685,7 +18685,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime@1.11.3",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-schema@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
         "registry+https://github.com/rust-lang/crates.io-index#base64-simd@0.8.0",
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#fastrand@2.3.0",
@@ -19497,7 +19497,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime-api@1.23.1",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime@1.11.3",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
         "registry+https://github.com/rust-lang/crates.io-index#bytes-utils@0.1.4",
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#fastrand@2.3.0",
@@ -19756,7 +19756,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime-api@1.23.1",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime@1.11.3",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#fastrand@2.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@0.2.12",
@@ -20010,7 +20010,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime-api@1.23.1",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime@1.11.3",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#fastrand@2.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@0.2.12",
@@ -20264,7 +20264,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime-api@1.23.1",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime@1.11.3",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#fastrand@2.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@0.2.12",
@@ -20651,7 +20651,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime@1.11.3",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-xml@0.60.15",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
         "registry+https://github.com/rust-lang/crates.io-index#fastrand@2.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@0.2.12",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
@@ -23143,107 +23143,6 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-schema@1.4.0",
-      "name": "aws-smithy-schema",
-      "version": "1.4.0",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "source_kind": "registry",
-      "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "eeacc8b7928a6348cfc65e3897cc9e292722a8527292dc48370f5d64982a3bde",
-      "license": "Apache-2.0",
-      "repository": "https://github.com/smithy-lang/smithy-rs",
-      "description": "Schema types for the smithy-rs ecosystem",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "aws_smithy_schema",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "discriminated_document_ext_call_forms",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "document_v2_default_methods",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "registry_compatibility",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "type_registry_call_forms",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "aws-smithy-runtime-api",
-          "requirement": "^1.23.1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "client",
-            "http-1x"
-          ]
-        },
-        {
-          "name": "aws-smithy-types",
-          "requirement": "^1.10.1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": false,
-          "features": []
-        },
-        {
-          "name": "http",
-          "requirement": "^1.3.1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime-api@1.23.1",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
-        "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0"
-      ],
-      "enabled_features": []
-    },
-    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
       "name": "aws-smithy-types",
       "version": "1.10.1",
@@ -23711,13 +23610,13 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
       "name": "aws-types",
-      "version": "1.8.0",
+      "version": "1.3.16",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "2dfcdb13a8067e5df12559411770b3bda63b202525cd265bdcf5d13ede2ce0a4",
+      "checksum": "d16bf10b03a3c01e6b3b7d47cd964e873ffe9e7d4e80fad16bd4c077cb068531",
       "license": "Apache-2.0",
       "repository": "https://github.com/smithy-lang/smithy-rs",
       "description": "Cross-service types for the AWS SDK.",
@@ -23742,26 +23641,6 @@
             "bin"
           ],
           "required_features": []
-        },
-        {
-          "name": "file_size_limit",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "umask",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
         }
       ],
       "features": {
@@ -23778,7 +23657,7 @@
       "dependencies": [
         {
           "name": "aws-credential-types",
-          "requirement": "^1.3.2",
+          "requirement": "^1.2.14",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -23786,7 +23665,7 @@
         },
         {
           "name": "aws-smithy-async",
-          "requirement": "^1.3.1",
+          "requirement": "^1.2.14",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -23794,7 +23673,7 @@
         },
         {
           "name": "aws-smithy-runtime",
-          "requirement": "^1.17.0",
+          "requirement": "^1.11.3",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -23804,7 +23683,7 @@
         },
         {
           "name": "aws-smithy-runtime",
-          "requirement": "^1.17.0",
+          "requirement": "^1.11.3",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -23812,7 +23691,7 @@
         },
         {
           "name": "aws-smithy-runtime-api",
-          "requirement": "^1.22.2",
+          "requirement": "^1.12.1",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -23822,7 +23701,7 @@
         },
         {
           "name": "aws-smithy-runtime-api",
-          "requirement": "^1.22.2",
+          "requirement": "^1.12.1",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -23832,7 +23711,7 @@
         },
         {
           "name": "aws-smithy-schema",
-          "requirement": "^1.3.0",
+          "requirement": "^0.1.0",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -23840,7 +23719,7 @@
         },
         {
           "name": "aws-smithy-types",
-          "requirement": "^1.10.0",
+          "requirement": "^1.4.8",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -23848,7 +23727,7 @@
         },
         {
           "name": "http",
-          "requirement": "^0.2.12",
+          "requirement": "^0.2.4",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -23864,15 +23743,6 @@
             "http2",
             "webpki-roots"
           ]
-        },
-        {
-          "name": "libc",
-          "requirement": "^0.2",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [],
-          "target": "cfg(unix)"
         },
         {
           "name": "rustc_version",
@@ -23892,7 +23762,7 @@
         },
         {
           "name": "tokio",
-          "requirement": "^1.49.0",
+          "requirement": "^1",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -23922,7 +23792,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-credential-types@1.4.0",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-async@1.3.1",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime-api@1.23.1",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-schema@1.4.0",
+        "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-schema@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#rustc_version@0.4.0",
         "registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.45"
@@ -41135,7 +41005,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-config@1.8.18",
         "registry+https://github.com/rust-lang/crates.io-index#aws-credential-types@1.4.0",
         "registry+https://github.com/rust-lang/crates.io-index#aws-sdk-sts@1.107.0",
-        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+        "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
         "registry+https://github.com/rust-lang/crates.io-index#axum@0.8.4",
         "registry+https://github.com/rust-lang/crates.io-index#base64@0.22.1",
         "registry+https://github.com/rust-lang/crates.io-index#bimap@0.6.3",
@@ -49702,7 +49572,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -69655,7 +69525,7 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.4",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -73165,7 +73035,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "std"
@@ -95131,7 +95001,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
         "registry+https://github.com/rust-lang/crates.io-index#percent-encoding@2.3.1",
         "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
-        "registry+https://github.com/rust-lang/crates.io-index#socket2@0.6.0",
+        "registry+https://github.com/rust-lang/crates.io-index#socket2@0.5.10",
         "registry+https://github.com/rust-lang/crates.io-index#system-configuration@0.6.1",
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.50.0",
         "registry+https://github.com/rust-lang/crates.io-index#tower-service@0.3.3",
@@ -102082,7 +101952,7 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#hermit-abi@0.5.2",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -104915,7 +104785,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic-util@0.2.4",
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "alloc",
@@ -157561,7 +157431,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
         "registry+https://github.com/rust-lang/crates.io-index#socket2@0.5.10",
         "registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.45",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "tracing"
@@ -171855,7 +171725,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#errno@0.3.10",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
         "registry+https://github.com/rust-lang/crates.io-index#linux-raw-sys@0.4.15",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "alloc",
@@ -172220,7 +172090,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#errno@0.3.10",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
         "registry+https://github.com/rust-lang/crates.io-index#linux-raw-sys@0.11.0",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "alloc",
@@ -173496,7 +173366,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#security-framework-sys@2.15.0",
         "registry+https://github.com/rust-lang/crates.io-index#security-framework@3.5.1",
         "registry+https://github.com/rust-lang/crates.io-index#webpki-root-certs@1.0.1",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -196248,7 +196118,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#getrandom@0.3.4",
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
         "registry+https://github.com/rust-lang/crates.io-index#rustix@1.1.2",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "default",
@@ -226939,7 +226809,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -234070,17 +233940,29 @@
         "Win32_Graphics_Dwm",
         "Win32_Graphics_Gdi",
         "Win32_Media",
+        "Win32_NetworkManagement",
+        "Win32_NetworkManagement_IpHelper",
         "Win32_Networking",
         "Win32_Networking_WinSock",
+        "Win32_Security",
+        "Win32_Security_Cryptography",
+        "Win32_Storage",
+        "Win32_Storage_FileSystem",
         "Win32_System",
         "Win32_System_Com",
         "Win32_System_Com_StructuredStorage",
+        "Win32_System_Console",
+        "Win32_System_DataExchange",
+        "Win32_System_Diagnostics",
+        "Win32_System_Diagnostics_Debug",
         "Win32_System_IO",
         "Win32_System_LibraryLoader",
+        "Win32_System_Memory",
         "Win32_System_Ole",
         "Win32_System_SystemInformation",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
+        "Win32_System_Time",
         "Win32_System_WindowsProgramming",
         "Win32_UI",
         "Win32_UI_Accessibility",
@@ -234873,12 +234755,10 @@
         "Win32_Storage_FileSystem",
         "Win32_System",
         "Win32_System_Console",
-        "Win32_System_DataExchange",
         "Win32_System_Diagnostics",
         "Win32_System_Diagnostics_Debug",
         "Win32_System_IO",
         "Win32_System_Memory",
-        "Win32_System_Ole",
         "Win32_System_Registry",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
@@ -235697,7 +235577,6 @@
         "Win32_System_SystemInformation",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
-        "Win32_System_Time",
         "Win32_System_WindowsProgramming",
         "Win32_UI",
         "Win32_UI_Shell",

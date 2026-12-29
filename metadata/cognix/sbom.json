@@ -4516,33 +4516,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-schema@1.4.0",
-      "name": "aws-smithy-schema",
-      "version": "1.4.0",
-      "purl": "pkg:cargo/aws-smithy-schema@1.4.0",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "eeacc8b7928a6348cfc65e3897cc9e292722a8527292dc48370f5d64982a3bde"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "expression": "Apache-2.0"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/smithy-lang/smithy-rs"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
       "name": "aws-smithy-types",
       "version": "1.10.1",
@@ -4597,15 +4570,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.8.0",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#aws-types@1.3.16",
       "name": "aws-types",
-      "version": "1.8.0",
-      "purl": "pkg:cargo/aws-types@1.8.0",
+      "version": "1.3.16",
+      "purl": "pkg:cargo/aws-types@1.3.16",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2dfcdb13a8067e5df12559411770b3bda63b202525cd265bdcf5d13ede2ce0a4"
+          "content": "d16bf10b03a3c01e6b3b7d47cd964e873ffe9e7d4e80fad16bd4c077cb068531"
         }
       ],
       "licenses": [
