@@ -200,27 +200,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "git+https://github.com/nrelab/cognix-vendor.git#email_address@0.2.3",
-      "name": "email_address",
-      "version": "0.2.3",
-      "purl": "pkg:cargo/email_address@0.2.3?vcs_url=https://github.com/nrelab/cognix-vendor.git",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/johnstonskj/rust-email_address.git"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "git+https://github.com/nrelab/cognix-vendor.git#file-id@0.2.2",
       "name": "file-id",
       "version": "0.2.2",
@@ -378,48 +357,6 @@
         {
           "type": "vcs",
           "url": "https://github.com/servo/pathfinder"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "git+https://github.com/nrelab/cognix-vendor.git#rmcp-macros@0.10.0",
-      "name": "rmcp-macros",
-      "version": "0.10.0",
-      "purl": "pkg:cargo/rmcp-macros@0.10.0?vcs_url=https://github.com/nrelab/cognix-vendor.git",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/modelcontextprotocol/rust-sdk/"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "bom-ref": "git+https://github.com/nrelab/cognix-vendor.git#rmcp@0.10.0",
-      "name": "rmcp",
-      "version": "0.10.0",
-      "purl": "pkg:cargo/rmcp@0.10.0?vcs_url=https://github.com/nrelab/cognix-vendor.git",
-      "scope": "required",
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/modelcontextprotocol/rust-sdk/"
         }
       ]
     },
@@ -14812,15 +14749,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.12",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.21",
       "name": "h2",
-      "version": "0.4.12",
-      "purl": "pkg:cargo/h2@0.4.12",
+      "version": "0.4.21",
+      "purl": "pkg:cargo/h2@0.4.21",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "f3c0b69cfcb4e1b9f1bf2f53f95f766e4661169728ec61cd3fe5a0166f2d1386"
+          "content": "b634322c4924093fe6a6e05ecbe5717cd3c6014934455f4ae8e5cf14ba3264a8"
         }
       ],
       "licenses": [
@@ -15865,15 +15802,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.16",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
       "name": "hyper-util",
-      "version": "0.1.16",
-      "purl": "pkg:cargo/hyper-util@0.1.16",
+      "version": "0.1.23",
+      "purl": "pkg:cargo/hyper-util@0.1.23",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "8d9b05277c7e8da2c93a568989bb6207bef0112e8d17df7a6eda4a3cf143bc5e"
+          "content": "3ed6bc133d1596e01ed1c7cffec4c4e3cf6de9ff0e22bd3e805c89977614a2a7"
         }
       ],
       "licenses": [
@@ -15919,15 +15856,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
       "name": "hyper",
-      "version": "1.8.1",
-      "purl": "pkg:cargo/hyper@1.8.1",
+      "version": "1.13.1",
+      "purl": "pkg:cargo/hyper@1.13.1",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "2ab2d4f250c3d7b1c9fcdff1cece94ea4e2dfbec68614f7b87cb205f24ca9d11"
+          "content": "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c"
         }
       ],
       "licenses": [
@@ -20806,6 +20743,33 @@
     },
     {
       "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#nix@0.31.4",
+      "name": "nix",
+      "version": "0.31.4",
+      "purl": "pkg:cargo/nix@0.31.4",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2bc81ce8148d3b4f3274da811f11cdd824ae661ee4ef732cdb229825cf5be7f7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "expression": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/nix-rust/nix"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#nom@7.1.3",
       "name": "nom",
       "version": "7.1.3",
@@ -23398,33 +23362,6 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#pastey@0.2.1",
-      "name": "pastey",
-      "version": "0.2.1",
-      "purl": "pkg:cargo/pastey@0.2.1",
-      "scope": "required",
-      "hashes": [
-        {
-          "alg": "SHA-256",
-          "content": "b867cad97c0791bbd3aaa6472142568c6c9e8f71937e98379f584cfb0cf35bec"
-        }
-      ],
-      "licenses": [
-        {
-          "license": {
-            "expression": "MIT OR Apache-2.0"
-          }
-        }
-      ],
-      "externalReferences": [
-        {
-          "type": "vcs",
-          "url": "https://github.com/as1100k/pastey"
-        }
-      ]
-    },
-    {
-      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#pathdiff@0.2.1",
       "name": "pathdiff",
       "version": "0.2.1",
@@ -25126,15 +25063,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#process-wrap@8.2.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#process-wrap@9.1.1",
       "name": "process-wrap",
-      "version": "8.2.1",
-      "purl": "pkg:cargo/process-wrap@8.2.1",
+      "version": "9.1.1",
+      "purl": "pkg:cargo/process-wrap@9.1.1",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "a3ef4f2f0422f23a82ec9f628ea2acd12871c81a9362b02c43c1aa86acfc3ba1"
+          "content": "f95f6259ebd0640685b7cd26d635861f39208df0f89b2b61ff5cf76310fa54f6"
         }
       ],
       "licenses": [
@@ -27421,6 +27358,33 @@
     },
     {
       "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#reqwest@0.13.6",
+      "name": "reqwest",
+      "version": "0.13.6",
+      "purl": "pkg:cargo/reqwest@0.13.6",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0e0653e9e1f72c9407e6ce9b60f1b71b1a8a1d73ad6ba82a8060205ac785ebe6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "expression": "MIT OR Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/seanmonstar/reqwest"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#resvg@0.47.0",
       "name": "resvg",
       "version": "0.47.0",
@@ -27605,6 +27569,33 @@
         {
           "type": "vcs",
           "url": "https://github.com/rkyv/rkyv"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#rmcp@2.2.0",
+      "name": "rmcp",
+      "version": "2.2.0",
+      "purl": "pkg:cargo/rmcp@2.2.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "14db48ee17a9ba61810ab1a9c1beb7d06d8136ae39ac25a1137f10d357af01af"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "expression": "Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/modelcontextprotocol/rust-sdk/"
         }
       ]
     },
@@ -31276,21 +31267,21 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#sse-stream@0.2.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#sse-stream@0.2.6",
       "name": "sse-stream",
-      "version": "0.2.1",
-      "purl": "pkg:cargo/sse-stream@0.2.1",
+      "version": "0.2.6",
+      "purl": "pkg:cargo/sse-stream@0.2.6",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "eb4dc4d33c68ec1f27d386b5610a351922656e1fdf5c05bbaad930cd1519479a"
+          "content": "c25ac7aff0abd1dbc474536e40416e1102c7dd9bfba0b9861c6d357f835dcfb4"
         }
       ],
       "licenses": [
         {
           "license": {
-            "expression": "MIT/Apache-2.0"
+            "expression": "MIT OR Apache-2.0"
           }
         }
       ],
@@ -32113,15 +32104,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#system-configuration@0.6.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#system-configuration@0.8.0",
       "name": "system-configuration",
-      "version": "0.6.1",
-      "purl": "pkg:cargo/system-configuration@0.6.1",
+      "version": "0.8.0",
+      "purl": "pkg:cargo/system-configuration@0.8.0",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3c879d448e9d986b661742763247d3693ed13609438cf3d006f51f5368a5ba6b"
+          "content": "501336eb7ba9e417300a6a0fa985721065467aa83a6dcf0422a8e43e4c0328fa"
         }
       ],
       "licenses": [
@@ -34066,6 +34057,33 @@
         {
           "alg": "SHA-256",
           "content": "d4e6559d53cc268e5031cd8429d05415bc4cb4aefc4aa5d6cc35fbf5b924a1f8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "expression": "MIT"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tower-rs/tower-http"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#tower-http@0.7.1",
+      "name": "tower-http",
+      "version": "0.7.1",
+      "purl": "pkg:cargo/tower-http@0.7.1",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "08a05a66a4fdd61cbbe0a1d755ffe0ca6aba159dd4820936a0ff8a8278245b9c"
         }
       ],
       "licenses": [
@@ -36217,15 +36235,15 @@
     },
     {
       "type": "library",
-      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#want@0.3.1",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#want@0.3.2",
       "name": "want",
-      "version": "0.3.1",
-      "purl": "pkg:cargo/want@0.3.1",
+      "version": "0.3.2",
+      "purl": "pkg:cargo/want@0.3.2",
       "scope": "required",
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "bfa7760aed19e106de2c7c0b581b509f2f25d3dacaf737cb82ac61bc6d760b0e"
+          "content": "ec4cdd0dd910afe868b7ef477227d8d538b46b3075031afee8a9f2acb0a2ed0b"
         }
       ],
       "licenses": [
@@ -36469,6 +36487,33 @@
         {
           "alg": "SHA-256",
           "content": "b65dc4c90b63b118468cf747d8bf3566c1913ef60be765b5730ead9e0a3ba129"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "expression": "MIT OR Apache-2.0"
+          }
+        }
+      ],
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/MattiasBuelens/wasm-streams/"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "bom-ref": "registry+https://github.com/rust-lang/crates.io-index#wasm-streams@0.5.0",
+      "name": "wasm-streams",
+      "version": "0.5.0",
+      "purl": "pkg:cargo/wasm-streams@0.5.0",
+      "scope": "required",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9d1ec4f6517c9e11ae630e200b2b65d193279042e28edd4a2cda233e46670bbb"
         }
       ],
       "licenses": [

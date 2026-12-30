@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "consumer": "cognix",
-  "lockfile_sha256": "72c527054e6495f6ec85f030272ede407ec6df011d9237494e79516498cd57e1",
+  "lockfile_sha256": "2e34ad92d66f5b33599f600e9e836fc6ef6b8865a6db18ccea193890d3a59f08",
   "source_count": 6,
   "sources": [
     {
@@ -108,12 +108,6 @@
           "revision": "a631bd1526947172296a3d1ea989d936b376e536"
         },
         {
-          "name": "email_address",
-          "version": "0.2.3",
-          "reference": "rev a631bd1526947172296a3d1ea989d936b376e536",
-          "revision": "a631bd1526947172296a3d1ea989d936b376e536"
-        },
-        {
           "name": "file-id",
           "version": "0.2.2",
           "reference": "rev a631bd1526947172296a3d1ea989d936b376e536",
@@ -158,18 +152,6 @@
         {
           "name": "pathfinder_simd",
           "version": "0.5.4",
-          "reference": "rev a631bd1526947172296a3d1ea989d936b376e536",
-          "revision": "a631bd1526947172296a3d1ea989d936b376e536"
-        },
-        {
-          "name": "rmcp",
-          "version": "0.10.0",
-          "reference": "rev a631bd1526947172296a3d1ea989d936b376e536",
-          "revision": "a631bd1526947172296a3d1ea989d936b376e536"
-        },
-        {
-          "name": "rmcp-macros",
-          "version": "0.10.0",
           "reference": "rev a631bd1526947172296a3d1ea989d936b376e536",
           "revision": "a631bd1526947172296a3d1ea989d936b376e536"
         },

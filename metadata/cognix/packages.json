@@ -3,8 +3,8 @@
   "consumer": "cognix",
   "manifest_path": "/Users/khulnasoft/Desktop/cognix/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "72c527054e6495f6ec85f030272ede407ec6df011d9237494e79516498cd57e1",
-  "package_count": 1582,
+  "lockfile_sha256": "2e34ad92d66f5b33599f600e9e836fc6ef6b8865a6db18ccea193890d3a59f08",
+  "package_count": 1583,
   "packages": [
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#ab_glyph@0.2.29",
@@ -5044,10 +5044,10 @@
         },
         {
           "name": "rmcp",
-          "requirement": "*",
+          "requirement": "^2.1",
           "kind": "normal",
           "optional": false,
-          "uses_default_features": true,
+          "uses_default_features": false,
           "features": []
         },
         {
@@ -5247,7 +5247,6 @@
       "resolved_dependencies": [
         "git+https://github.com/nrelab/cognix-proto-apis.git#cognix_multi_agent_api@0.0.0",
         "git+https://github.com/nrelab/cognix-vendor.git#notify-debouncer-full@0.5.0",
-        "git+https://github.com/nrelab/cognix-vendor.git#rmcp@0.10.0",
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
         "registry+https://github.com/rust-lang/crates.io-index#arborium@2.13.0",
         "registry+https://github.com/rust-lang/crates.io-index#async-channel@2.3.1",
@@ -5275,6 +5274,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#prost-types@0.14.3",
         "registry+https://github.com/rust-lang/crates.io-index#rayon@1.10.0",
         "registry+https://github.com/rust-lang/crates.io-index#regex@1.11.1",
+        "registry+https://github.com/rust-lang/crates.io-index#rmcp@2.2.0",
         "registry+https://github.com/rust-lang/crates.io-index#sentry@0.41.0",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
@@ -7676,7 +7676,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#objc2@0.6.3",
         "registry+https://github.com/rust-lang/crates.io-index#parking_lot@0.12.5",
         "registry+https://github.com/rust-lang/crates.io-index#percent-encoding@2.3.1",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0",
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0",
         "registry+https://github.com/rust-lang/crates.io-index#wl-clipboard-rs@0.9.3",
         "registry+https://github.com/rust-lang/crates.io-index#x11rb@0.13.2"
       ],
@@ -22319,15 +22319,15 @@
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-runtime-api@1.23.1",
         "registry+https://github.com/rust-lang/crates.io-index#aws-smithy-types@1.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#h2@0.3.27",
-        "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.12",
+        "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.21",
         "registry+https://github.com/rust-lang/crates.io-index#http-body@0.4.6",
         "registry+https://github.com/rust-lang/crates.io-index#http@0.2.12",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
         "registry+https://github.com/rust-lang/crates.io-index#hyper-rustls@0.24.2",
         "registry+https://github.com/rust-lang/crates.io-index#hyper-rustls@0.27.7",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.16",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
         "registry+https://github.com/rust-lang/crates.io-index#hyper@0.14.32",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
         "registry+https://github.com/rust-lang/crates.io-index#rustls-native-certs@0.8.2",
         "registry+https://github.com/rust-lang/crates.io-index#rustls-pki-types@1.12.0",
@@ -24545,8 +24545,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#http-body-util@0.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#http-body@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.16",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.19",
         "registry+https://github.com/rust-lang/crates.io-index#matchit@0.8.4",
         "registry+https://github.com/rust-lang/crates.io-index#memchr@2.7.6",
@@ -39516,7 +39516,7 @@
         },
         {
           "name": "email_address",
-          "requirement": "*",
+          "requirement": "^0.2.9",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -40447,24 +40447,23 @@
         },
         {
           "name": "rmcp",
-          "requirement": "*",
+          "requirement": "^2.1",
           "kind": "normal",
           "optional": false,
-          "uses_default_features": true,
+          "uses_default_features": false,
           "features": [
             "auth",
             "transport-streamable-http-client-reqwest",
-            "transport-sse-client-reqwest",
             "transport-child-process"
           ],
           "target": "cfg(not(target_family = \"wasm\"))"
         },
         {
           "name": "rmcp",
-          "requirement": "*",
+          "requirement": "^2.1",
           "kind": "normal",
           "optional": false,
-          "uses_default_features": true,
+          "uses_default_features": false,
           "features": [
             "client"
           ]
@@ -40760,6 +40759,14 @@
         {
           "name": "smol_str",
           "requirement": "^0.2.2",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "sse-stream",
+          "requirement": "^0.2",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -41297,11 +41304,9 @@
         "git+https://github.com/nrelab/cognix-session.git#cognix-session@0.0.0",
         "git+https://github.com/nrelab/cognix-vendor.git#command-corrections@0.0.0",
         "git+https://github.com/nrelab/cognix-vendor.git#difflib@0.4.0",
-        "git+https://github.com/nrelab/cognix-vendor.git#email_address@0.2.3",
         "git+https://github.com/nrelab/cognix-vendor.git#mermaid_to_svg@0.1.0",
         "git+https://github.com/nrelab/cognix-vendor.git#notify-debouncer-full@0.5.0",
         "git+https://github.com/nrelab/cognix-vendor.git#objc@0.2.7",
-        "git+https://github.com/nrelab/cognix-vendor.git#rmcp@0.10.0",
         "git+https://github.com/nrelab/cognix-vendor.git#tikv-jemallocator@0.6.1",
         "git+https://github.com/nrelab/cognix-vendor.git#vte@0.13.0",
         "git+https://github.com/nrelab/cognix-vendor.git#winit@0.30.1",
@@ -41364,6 +41369,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#directories@6.0.0",
         "registry+https://github.com/rust-lang/crates.io-index#dirs@6.0.0",
         "registry+https://github.com/rust-lang/crates.io-index#dunce@1.0.5",
+        "registry+https://github.com/rust-lang/crates.io-index#email_address@0.2.9",
         "registry+https://github.com/rust-lang/crates.io-index#embed-resource@3.0.6",
         "registry+https://github.com/rust-lang/crates.io-index#embed_plist@1.2.2",
         "registry+https://github.com/rust-lang/crates.io-index#enclose@1.1.8",
@@ -41384,7 +41390,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#gloo@0.11.0",
         "registry+https://github.com/rust-lang/crates.io-index#hex@0.4.3",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#image@0.25.9",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.15.0",
         "registry+https://github.com/rust-lang/crates.io-index#infer@0.19.0",
@@ -41442,6 +41448,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#regex@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#reqwest-eventsource@0.6.0",
         "registry+https://github.com/rust-lang/crates.io-index#reqwest@0.12.28",
+        "registry+https://github.com/rust-lang/crates.io-index#rmcp@2.2.0",
         "registry+https://github.com/rust-lang/crates.io-index#rquickjs@0.3.1",
         "registry+https://github.com/rust-lang/crates.io-index#rust-embed@8.7.2",
         "registry+https://github.com/rust-lang/crates.io-index#rustc-hash@2.1.1",
@@ -41470,6 +41477,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#siphasher@0.3.11",
         "registry+https://github.com/rust-lang/crates.io-index#smallvec@1.15.1",
         "registry+https://github.com/rust-lang/crates.io-index#smol_str@0.2.2",
+        "registry+https://github.com/rust-lang/crates.io-index#sse-stream@0.2.6",
         "registry+https://github.com/rust-lang/crates.io-index#static_assertions@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#strum@0.27.1",
         "registry+https://github.com/rust-lang/crates.io-index#strum_macros@0.27.1",
@@ -49892,7 +49900,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
       ],
       "enabled_features": []
     },
@@ -69840,7 +69848,7 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.4",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
       ],
       "enabled_features": []
     },
@@ -71680,66 +71688,6 @@
       ]
     },
     {
-      "id": "git+https://github.com/nrelab/cognix-vendor.git#email_address@0.2.3",
-      "name": "email_address",
-      "version": "0.2.3",
-      "source": "git+https://github.com/nrelab/cognix-vendor.git?rev=a631bd1526947172296a3d1ea989d936b376e536#a631bd1526947172296a3d1ea989d936b376e536",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/nrelab/cognix-vendor.git",
-        "rev": "a631bd1526947172296a3d1ea989d936b376e536",
-        "resolved_revision": "a631bd1526947172296a3d1ea989d936b376e536",
-        "pinned": true
-      },
-      "license": "MIT",
-      "repository": "https://github.com/johnstonskj/rust-email_address.git",
-      "description": "A Rust crate providing an implementation of an RFC-compliant `EmailAddress` newtype. ",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "email_address",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {
-        "default": [
-          "serde_support"
-        ],
-        "serde": [
-          "dep:serde"
-        ],
-        "serde_support": [
-          "serde"
-        ]
-      },
-      "dependencies": [
-        {
-          "name": "serde",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": [
-            "derive"
-          ]
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230"
-      ],
-      "enabled_features": [
-        "default",
-        "serde",
-        "serde_support"
-      ]
-    },
-    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#email_address@0.2.9",
       "name": "email_address",
       "version": "0.2.9",
@@ -73350,7 +73298,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
       ],
       "enabled_features": [
         "std"
@@ -88602,13 +88550,13 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.12",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.21",
       "name": "h2",
-      "version": "0.4.12",
+      "version": "0.4.21",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "f3c0b69cfcb4e1b9f1bf2f53f95f766e4661169728ec61cd3fe5a0166f2d1386",
+      "checksum": "b634322c4924093fe6a6e05ecbe5717cd3c6014934455f4ae8e5cf14ba3264a8",
       "license": "MIT",
       "repository": "https://github.com/hyperium/h2",
       "description": "An HTTP/2 client and server",
@@ -88728,7 +88676,7 @@
         },
         {
           "name": "http",
-          "requirement": "^1",
+          "requirement": "^1.1",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -94127,7 +94075,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.50.0",
         "registry+https://github.com/rust-lang/crates.io-index#tower-service@0.3.3",
         "registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.45",
-        "registry+https://github.com/rust-lang/crates.io-index#want@0.3.1"
+        "registry+https://github.com/rust-lang/crates.io-index#want@0.3.2"
       ],
       "enabled_features": [
         "client",
@@ -94142,13 +94090,13 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
       "name": "hyper",
-      "version": "1.8.1",
+      "version": "1.13.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "2ab2d4f250c3d7b1c9fcdff1cece94ea4e2dfbec68614f7b87cb205f24ca9d11",
+      "checksum": "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c",
       "license": "MIT",
       "repository": "https://github.com/hyperium/hyper",
       "description": "A protective and efficient HTTP library for all.",
@@ -94166,6 +94114,7 @@
         }
       ],
       "features": {
+        "__deny_warnings": [],
         "capi": [],
         "client": [
           "dep:pin-project-lite",
@@ -94185,13 +94134,12 @@
         ],
         "http1": [
           "dep:atomic-waker",
-          "dep:futures-channel",
           "dep:futures-core",
           "dep:httparse",
-          "dep:itoa",
-          "dep:pin-utils"
+          "dep:itoa"
         ],
         "http2": [
+          "dep:atomic-waker",
           "dep:futures-channel",
           "dep:futures-core",
           "dep:h2"
@@ -94280,7 +94228,7 @@
         },
         {
           "name": "h2",
-          "requirement": "^0.4.2",
+          "requirement": "^0.4.16",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -94359,16 +94307,8 @@
           "features": []
         },
         {
-          "name": "pin-utils",
-          "requirement": "^0.1",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "pretty_env_logger",
-          "requirement": "^0.5",
+          "requirement": "^0.6",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -94459,6 +94399,14 @@
         {
           "name": "tracing",
           "requirement": "^0.1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tracing",
+          "requirement": "^0.1",
           "kind": "normal",
           "optional": true,
           "uses_default_features": false,
@@ -94467,8 +94415,16 @@
           ]
         },
         {
-          "name": "want",
+          "name": "tracing-subscriber",
           "requirement": "^0.3",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "want",
+          "requirement": "^0.3.2",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -94480,17 +94436,16 @@
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#futures-channel@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#futures-core@0.3.31",
-        "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.12",
+        "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.21",
         "registry+https://github.com/rust-lang/crates.io-index#http-body@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
         "registry+https://github.com/rust-lang/crates.io-index#httparse@1.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#httpdate@1.0.3",
         "registry+https://github.com/rust-lang/crates.io-index#itoa@1.0.19",
         "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
-        "registry+https://github.com/rust-lang/crates.io-index#pin-utils@0.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#smallvec@1.15.1",
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.50.0",
-        "registry+https://github.com/rust-lang/crates.io-index#want@0.3.1"
+        "registry+https://github.com/rust-lang/crates.io-index#want@0.3.2"
       ],
       "enabled_features": [
         "client",
@@ -95016,8 +94971,8 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.16",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#rustls-native-certs@0.8.2",
         "registry+https://github.com/rust-lang/crates.io-index#rustls-pki-types@1.12.0",
         "registry+https://github.com/rust-lang/crates.io-index#rustls@0.23.49",
@@ -95038,13 +94993,13 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.16",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
       "name": "hyper-util",
-      "version": "0.1.16",
+      "version": "0.1.23",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "8d9b05277c7e8da2c93a568989bb6207bef0112e8d17df7a6eda4a3cf143bc5e",
+      "checksum": "3ed6bc133d1596e01ed1c7cffec4c4e3cf6de9ff0e22bd3e805c89977614a2a7",
       "license": "MIT",
       "repository": "https://github.com/hyperium/hyper-util",
       "description": "hyper utilities",
@@ -95065,6 +95020,16 @@
           ]
         },
         {
+          "name": "client_tracing",
+          "kind": [
+            "example"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
           "name": "hyper_util",
           "kind": [
             "lib"
@@ -95075,7 +95040,27 @@
           "required_features": []
         },
         {
-          "name": "legacy_client",
+          "name": "legacy_client_connection_regression",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "legacy_client_http1",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "legacy_client_http2",
           "kind": [
             "test"
           ],
@@ -95121,22 +95106,45 @@
             "server-graceful",
             "tokio"
           ]
+        },
+        {
+          "name": "single_threaded_server",
+          "kind": [
+            "example"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "http1",
+            "http2",
+            "server",
+            "tokio"
+          ]
         }
       ],
       "features": {
-        "__internal_happy_eyeballs_tests": [],
         "client": [
           "dep:futures-channel",
           "dep:tower-service",
           "dep:tracing",
-          "hyper/client",
-          "tokio/net"
+          "hyper/client"
         ],
         "client-legacy": [
           "client",
           "dep:futures-util",
+          "dep:httparse",
           "dep:libc",
           "dep:socket2",
+          "dep:sync_wrapper",
+          "futures-util/alloc",
+          "tokio/sync"
+        ],
+        "client-pool": [
+          "client",
+          "dep:futures-util",
+          "dep:slab",
+          "dep:tower-layer",
           "tokio/sync"
         ],
         "client-proxy": [
@@ -95153,6 +95161,7 @@
         "full": [
           "client",
           "client-legacy",
+          "client-pool",
           "client-proxy",
           "client-proxy-system",
           "http1",
@@ -95169,6 +95178,10 @@
         ],
         "http2": [
           "hyper/http2"
+        ],
+        "rt-tracing-exec-force": [
+          "tokio",
+          "tracing"
         ],
         "server": [
           "hyper/server"
@@ -95197,7 +95210,7 @@
       "dependencies": [
         {
           "name": "base64",
-          "requirement": "^0.22",
+          "requirement": "^0.23",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -95224,14 +95237,6 @@
           "requirement": "^0.3",
           "kind": "normal",
           "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "futures-core",
-          "requirement": "^0.3",
-          "kind": "normal",
-          "optional": false,
           "uses_default_features": true,
           "features": []
         },
@@ -95278,6 +95283,14 @@
           "features": []
         },
         {
+          "name": "httparse",
+          "requirement": "^1",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "hyper",
           "requirement": "^1.4.0",
           "kind": "dev",
@@ -95289,7 +95302,7 @@
         },
         {
           "name": "hyper",
-          "requirement": "^1.6.0",
+          "requirement": "^1.9.0",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -95309,7 +95322,8 @@
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
-          "features": []
+          "features": [],
+          "target": "cfg(not(any(target_family = \"wasm\", target_os = \"fuchsia\")))"
         },
         {
           "name": "percent-encoding",
@@ -95338,25 +95352,42 @@
         },
         {
           "name": "pretty_env_logger",
-          "requirement": "^0.5",
+          "requirement": "^0.6",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
           "features": []
         },
         {
+          "name": "slab",
+          "requirement": "^0.4.4",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "socket2",
-          "requirement": ">=0.5.9, <0.7",
+          "requirement": "^0.6",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
           "features": [
             "all"
-          ]
+          ],
+          "target": "cfg(not(any(target_family = \"wasm\", target_os = \"fuchsia\")))"
+        },
+        {
+          "name": "sync_wrapper",
+          "requirement": "^1",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
         },
         {
           "name": "system-configuration",
-          "requirement": "^0.6.1",
+          "requirement": "^0.8",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -95372,22 +95403,53 @@
           "features": [
             "macros",
             "test-util",
-            "signal"
+            "signal",
+            "net",
+            "io-util"
           ]
         },
         {
           "name": "tokio",
-          "requirement": "^1",
+          "requirement": "^1.49",
           "kind": "normal",
           "optional": true,
           "uses_default_features": false,
           "features": []
         },
         {
+          "name": "tokio",
+          "requirement": "^1.49",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "net"
+          ],
+          "target": "cfg(not(any(target_family = \"wasm\", target_os = \"fuchsia\")))"
+        },
+        {
           "name": "tokio-test",
           "requirement": "^0.4",
           "kind": "dev",
           "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tokio-util",
+          "requirement": "^0.7",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "rt"
+          ]
+        },
+        {
+          "name": "tower-layer",
+          "requirement": "^0.3",
+          "kind": "normal",
+          "optional": true,
           "uses_default_features": true,
           "features": []
         },
@@ -95400,8 +95462,16 @@
           "features": []
         },
         {
+          "name": "tower-test",
+          "requirement": "^0.4",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "tracing",
-          "requirement": "^0.1",
+          "requirement": "^0.1.36",
           "kind": "normal",
           "optional": true,
           "uses_default_features": false,
@@ -95410,8 +95480,28 @@
           ]
         },
         {
+          "name": "tracing-core",
+          "requirement": "^0.1.29",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tracing-subscriber",
+          "requirement": "^0.3",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "fmt",
+            "registry",
+            "std"
+          ]
+        },
+        {
           "name": "windows-registry",
-          "requirement": "^0.5",
+          "requirement": ">=0.3, <0.102",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -95420,20 +95510,21 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#base64@0.22.1",
+        "registry+https://github.com/rust-lang/crates.io-index#base64@0.23.1",
         "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#futures-channel@0.3.31",
-        "registry+https://github.com/rust-lang/crates.io-index#futures-core@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#futures-util@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#http-body@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+        "registry+https://github.com/rust-lang/crates.io-index#httparse@1.10.1",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#ipnet@2.11.0",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
         "registry+https://github.com/rust-lang/crates.io-index#percent-encoding@2.3.1",
         "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
         "registry+https://github.com/rust-lang/crates.io-index#socket2@0.6.0",
-        "registry+https://github.com/rust-lang/crates.io-index#system-configuration@0.6.1",
+        "registry+https://github.com/rust-lang/crates.io-index#sync_wrapper@1.0.1",
+        "registry+https://github.com/rust-lang/crates.io-index#system-configuration@0.8.0",
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.50.0",
         "registry+https://github.com/rust-lang/crates.io-index#tower-service@0.3.3",
         "registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.45",
@@ -102455,7 +102546,7 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#hermit-abi@0.5.2",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
       ],
       "enabled_features": []
     },
@@ -105288,7 +105379,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic-util@0.2.4",
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
       ],
       "enabled_features": [
         "alloc",
@@ -117683,8 +117774,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#http-body-util@0.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#http-body@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.16",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
         "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
         "registry+https://github.com/rust-lang/crates.io-index#rand@0.9.5",
@@ -121089,12 +121180,278 @@
         "feature",
         "fs",
         "memoffset",
-        "poll",
         "process",
         "signal",
         "socket",
         "uio",
         "user"
+      ]
+    },
+    {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#nix@0.31.4",
+      "name": "nix",
+      "version": "0.31.4",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "2bc81ce8148d3b4f3274da811f11cdd824ae661ee4ef732cdb229825cf5be7f7",
+      "license": "MIT",
+      "repository": "https://github.com/nix-rust/nix",
+      "description": "Rust friendly bindings to *nix APIs",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "build-script-build",
+          "kind": [
+            "custom-build"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "nix",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test-aio-drop",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test-clearenv",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test-prctl",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {
+        "acct": [],
+        "aio": [
+          "pin-project-lite"
+        ],
+        "default": [],
+        "dir": [
+          "fs"
+        ],
+        "env": [],
+        "event": [
+          "poll"
+        ],
+        "fanotify": [],
+        "feature": [],
+        "fs": [],
+        "hostname": [],
+        "inotify": [],
+        "ioctl": [],
+        "kmod": [],
+        "memoffset": [
+          "dep:memoffset"
+        ],
+        "mman": [],
+        "mount": [
+          "uio"
+        ],
+        "mqueue": [
+          "fs"
+        ],
+        "net": [
+          "socket"
+        ],
+        "personality": [],
+        "pin-project-lite": [
+          "dep:pin-project-lite"
+        ],
+        "poll": [],
+        "process": [],
+        "pthread": [],
+        "ptrace": [
+          "process"
+        ],
+        "quota": [],
+        "reboot": [],
+        "resource": [],
+        "sched": [
+          "process"
+        ],
+        "signal": [
+          "process"
+        ],
+        "socket": [
+          "memoffset"
+        ],
+        "syslog": [],
+        "term": [],
+        "time": [],
+        "ucontext": [
+          "signal"
+        ],
+        "uio": [],
+        "user": [
+          "feature"
+        ],
+        "zerocopy": [
+          "fs",
+          "uio"
+        ]
+      },
+      "dependencies": [
+        {
+          "name": "assert-impl",
+          "requirement": "^0.1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "bitflags",
+          "requirement": "^2.3.3",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "caps",
+          "requirement": "^0.5.3",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(any(target_os = \"android\", target_os = \"linux\"))"
+        },
+        {
+          "name": "cfg-if",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cfg_aliases",
+          "requirement": "^0.2.2",
+          "kind": "build",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "libc",
+          "requirement": "^0.2.186",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "extra_traits"
+          ]
+        },
+        {
+          "name": "memoffset",
+          "requirement": "^0.9",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "parking_lot",
+          "requirement": "^0.12",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "pin-project-lite",
+          "requirement": "^0.2",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "rand",
+          "requirement": "^0.9",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "semver",
+          "requirement": "^1.0.7",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "sysctl",
+          "requirement": "^0.4",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(target_os = \"freebsd\")"
+        },
+        {
+          "name": "tempfile",
+          "requirement": "^3.7.1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.0",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.4",
+        "registry+https://github.com/rust-lang/crates.io-index#cfg_aliases@0.2.2",
+        "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192"
+      ],
+      "enabled_features": [
+        "fs",
+        "poll",
+        "process",
+        "signal"
       ]
     },
     {
@@ -124756,7 +125113,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#base64@0.21.7",
+        "registry+https://github.com/rust-lang/crates.io-index#base64@0.22.1",
         "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
         "registry+https://github.com/rust-lang/crates.io-index#getrandom@0.2.16",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
@@ -124770,9 +125127,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#url@2.5.4"
       ],
       "enabled_features": [
-        "default",
-        "reqwest",
-        "rustls-tls"
+        "reqwest"
       ]
     },
     {
@@ -144393,7 +144748,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.45.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
       ],
       "enabled_features": [
         "io_safety"
@@ -146448,35 +146803,6 @@
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
       "checksum": "35fb2e5f958ec131621fdd531e9fc186ed768cbe395337403ae56c17a74c68ec",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/as1100k/pastey",
-      "description": "Macros for all your token pasting needs. Successor of paste.",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "pastey",
-          "kind": [
-            "proc-macro"
-          ],
-          "crate_types": [
-            "proc-macro"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [],
-      "resolved_dependencies": [],
-      "enabled_features": []
-    },
-    {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#pastey@0.2.1",
-      "name": "pastey",
-      "version": "0.2.1",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "source_kind": "registry",
-      "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "b867cad97c0791bbd3aaa6472142568c6c9e8f71937e98379f584cfb0cf35bec",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/as1100k/pastey",
       "description": "Macros for all your token pasting needs. Successor of paste.",
@@ -154413,13 +154739,13 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#process-wrap@8.2.1",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#process-wrap@9.1.1",
       "name": "process-wrap",
-      "version": "8.2.1",
+      "version": "9.1.1",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "a3ef4f2f0422f23a82ec9f628ea2acd12871c81a9362b02c43c1aa86acfc3ba1",
+      "checksum": "f95f6259ebd0640685b7cd26d635861f39208df0f89b2b61ff5cf76310fa54f6",
       "license": "Apache-2.0 OR MIT",
       "repository": "https://github.com/watchexec/process-wrap",
       "description": "Wrap a Command, to spawn processes in a group or session or job etc",
@@ -154499,7 +154825,6 @@
           "process-session",
           "tracing"
         ],
-        "downcasting": [],
         "job-object": [
           "dep:windows",
           "windows/Win32_Security",
@@ -154545,7 +154870,7 @@
         },
         {
           "name": "nix",
-          "requirement": "^0.30.1",
+          "requirement": "^0.31.1",
           "kind": "normal",
           "optional": true,
           "uses_default_features": false,
@@ -154562,6 +154887,14 @@
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tempfile",
+          "requirement": "^3.20.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": false,
           "features": []
         },
         {
@@ -154602,7 +154935,7 @@
         },
         {
           "name": "windows",
-          "requirement": "^0.61.1",
+          "requirement": "^0.62.2",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -154613,10 +154946,10 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#indexmap@2.15.0",
-        "registry+https://github.com/rust-lang/crates.io-index#nix@0.30.1",
+        "registry+https://github.com/rust-lang/crates.io-index#nix@0.31.4",
         "registry+https://github.com/rust-lang/crates.io-index#tokio@1.50.0",
         "registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.45",
-        "registry+https://github.com/rust-lang/crates.io-index#windows@0.61.3"
+        "registry+https://github.com/rust-lang/crates.io-index#windows@0.62.2"
       ],
       "enabled_features": [
         "creation-flags",
@@ -155391,7 +155724,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0",
-        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.10.5",
+        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
         "registry+https://github.com/rust-lang/crates.io-index#multimap@0.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#petgraph@0.8.3",
@@ -155478,7 +155811,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
-        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.10.5",
+        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.113",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.45",
         "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.117"
@@ -155556,7 +155889,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
-        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.10.5",
+        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.113",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.45",
         "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.117"
@@ -158328,7 +158661,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
         "registry+https://github.com/rust-lang/crates.io-index#socket2@0.5.10",
         "registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.45",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
       ],
       "enabled_features": [
         "tracing"
@@ -166604,13 +166937,13 @@
         "registry+https://github.com/rust-lang/crates.io-index#futures-channel@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#futures-core@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#futures-util@0.3.31",
-        "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.12",
+        "registry+https://github.com/rust-lang/crates.io-index#h2@0.4.21",
         "registry+https://github.com/rust-lang/crates.io-index#http-body-util@0.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#http-body@1.1.0",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
         "registry+https://github.com/rust-lang/crates.io-index#hyper-rustls@0.27.7",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.16",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#js-sys@0.3.94",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
         "registry+https://github.com/rust-lang/crates.io-index#mime@0.3.17",
@@ -166655,6 +166988,817 @@
         "rustls-tls-webpki-roots-no-provider",
         "stream",
         "system-proxy"
+      ]
+    },
+    {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#reqwest@0.13.6",
+      "name": "reqwest",
+      "version": "0.13.6",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "0e0653e9e1f72c9407e6ce9b60f1b71b1a8a1d73ad6ba82a8060205ac785ebe6",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/seanmonstar/reqwest",
+      "description": "higher level HTTP client library",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "reqwest",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {
+        "__native-tls": [
+          "__tls",
+          "dep:hyper-tls",
+          "dep:native-tls-crate",
+          "dep:tokio-native-tls"
+        ],
+        "__native-tls-alpn": [
+          "hyper-tls?/alpn",
+          "native-tls-crate?/alpn"
+        ],
+        "__rustls": [
+          "__tls",
+          "dep:hyper-rustls",
+          "dep:rustls",
+          "dep:tokio-rustls"
+        ],
+        "__rustls-aws-lc-rs": [
+          "hyper-rustls?/aws-lc-rs",
+          "quinn?/rustls-aws-lc-rs",
+          "rustls?/aws-lc-rs",
+          "tokio-rustls?/aws-lc-rs"
+        ],
+        "__tls": [
+          "dep:rustls-pki-types",
+          "tokio/io-util"
+        ],
+        "blocking": [
+          "dep:futures-channel",
+          "dep:futures-util",
+          "futures-channel?/sink",
+          "futures-util?/io",
+          "futures-util?/sink",
+          "tokio/sync"
+        ],
+        "brotli": [
+          "tower-http/decompression-br"
+        ],
+        "charset": [
+          "dep:encoding_rs",
+          "dep:mime"
+        ],
+        "cookies": [
+          "dep:cookie_crate",
+          "dep:cookie_store"
+        ],
+        "default": [
+          "charset",
+          "default-tls",
+          "http2",
+          "system-proxy"
+        ],
+        "default-tls": [
+          "rustls"
+        ],
+        "deflate": [
+          "tower-http/decompression-deflate"
+        ],
+        "form": [
+          "dep:serde",
+          "dep:serde_urlencoded"
+        ],
+        "gzip": [
+          "tower-http/decompression-gzip"
+        ],
+        "hickory-dns": [
+          "dep:hickory-resolver"
+        ],
+        "http2": [
+          "dep:h2",
+          "hyper-rustls?/http2",
+          "hyper-util/http2",
+          "hyper/http2"
+        ],
+        "http3": [
+          "dep:h3",
+          "dep:h3-quinn",
+          "dep:quinn",
+          "rustls",
+          "tokio/macros"
+        ],
+        "json": [
+          "dep:serde",
+          "dep:serde_json"
+        ],
+        "multipart": [
+          "dep:futures-util",
+          "dep:mime_guess"
+        ],
+        "native-tls": [
+          "__native-tls",
+          "__native-tls-alpn"
+        ],
+        "native-tls-no-alpn": [
+          "__native-tls"
+        ],
+        "native-tls-vendored": [
+          "__native-tls",
+          "__native-tls-alpn",
+          "native-tls-crate?/vendored"
+        ],
+        "native-tls-vendored-no-alpn": [
+          "__native-tls",
+          "native-tls-crate?/vendored"
+        ],
+        "query": [
+          "dep:serde",
+          "dep:serde_urlencoded"
+        ],
+        "rustls": [
+          "__rustls",
+          "__rustls-aws-lc-rs",
+          "dep:rustls-platform-verifier"
+        ],
+        "rustls-no-provider": [
+          "__rustls",
+          "dep:rustls-platform-verifier"
+        ],
+        "socks": [],
+        "stream": [
+          "dep:futures-util",
+          "dep:tokio-util",
+          "dep:wasm-streams",
+          "tokio/fs"
+        ],
+        "system-proxy": [
+          "hyper-util/client-proxy-system"
+        ],
+        "zstd": [
+          "tower-http/decompression-zstd"
+        ]
+      },
+      "dependencies": [
+        {
+          "name": "base64",
+          "requirement": "^0.23",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "std"
+          ]
+        },
+        {
+          "name": "brotli",
+          "requirement": "^8",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))",
+          "rename": "brotli_crate"
+        },
+        {
+          "name": "bytes",
+          "requirement": "^1.2",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "cookie",
+          "requirement": "^0.18.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))",
+          "rename": "cookie_crate"
+        },
+        {
+          "name": "cookie_store",
+          "requirement": "^0.22.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "doc-comment",
+          "requirement": "^0.3",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "encoding_rs",
+          "requirement": "^0.8",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "env_logger",
+          "requirement": "^0.10",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "flate2",
+          "requirement": "^1.0.13",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "futures-channel",
+          "requirement": "^0.3",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "futures-core",
+          "requirement": "^0.3.28",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "futures-util",
+          "requirement": "^0.3.28",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "std",
+            "alloc"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "futures-util",
+          "requirement": "^0.3.28",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "h2",
+          "requirement": "^0.4",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "h3",
+          "requirement": "^0.0.9",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "h3-quinn",
+          "requirement": "^0.0.12",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "hickory-resolver",
+          "requirement": "^0.26",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [
+            "tokio"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "http",
+          "requirement": "^1.1",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "http-body",
+          "requirement": "^1",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "http-body-util",
+          "requirement": "^0.1.2",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "hyper",
+          "requirement": "^1.1",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "http1",
+            "client"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "hyper",
+          "requirement": "^1.1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "http1",
+            "http2",
+            "client",
+            "server"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "hyper-rustls",
+          "requirement": "^0.27.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "http1",
+            "tls12"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "hyper-tls",
+          "requirement": "^0.6",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "hyper-util",
+          "requirement": "^0.1.23",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "http1",
+            "http2",
+            "client",
+            "client-legacy",
+            "server-auto",
+            "server-graceful",
+            "tokio"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "hyper-util",
+          "requirement": "^0.1.23",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "http1",
+            "client",
+            "client-legacy",
+            "client-proxy",
+            "tokio"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "js-sys",
+          "requirement": "^0.3.77",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\")))"
+        },
+        {
+          "name": "libc",
+          "requirement": "^0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "log",
+          "requirement": "^0.4.17",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "mime",
+          "requirement": "^0.3.16",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "mime_guess",
+          "requirement": "^2.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "native-tls",
+          "requirement": "^0.2.16",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))",
+          "rename": "native-tls-crate"
+        },
+        {
+          "name": "num_cpus",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "percent-encoding",
+          "requirement": "^2.3",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "pin-project-lite",
+          "requirement": "^0.2.11",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "quinn",
+          "requirement": "^0.11.1",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "runtime-tokio"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "rustls",
+          "requirement": "^0.23.4",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "std",
+            "tls12"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "rustls-pki-types",
+          "requirement": "^1.9.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [
+            "std"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "rustls-platform-verifier",
+          "requirement": ">=0.6.0, <0.8.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "serde",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "derive"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "serde",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_json",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_urlencoded",
+          "requirement": "^0.7.1",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "sync_wrapper",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "futures"
+          ]
+        },
+        {
+          "name": "tokio",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "macros",
+            "rt-multi-thread"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "tokio",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "net",
+            "time"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "tokio-native-tls",
+          "requirement": "^0.3.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "tokio-rustls",
+          "requirement": "^0.26",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "tls12"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "tokio-util",
+          "requirement": "^0.7.9",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "io"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "tower",
+          "requirement": "^0.5.2",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "limit"
+          ]
+        },
+        {
+          "name": "tower",
+          "requirement": "^0.5.2",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "retry",
+            "timeout",
+            "util"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "tower-http",
+          "requirement": "^0.7.1",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": false,
+          "features": [
+            "follow-redirect"
+          ],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "tower-service",
+          "requirement": "^0.3",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))"
+        },
+        {
+          "name": "url",
+          "requirement": "^2.4",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "wasm-bindgen",
+          "requirement": "^0.2.89",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "serde-serialize"
+          ],
+          "target": "cfg(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\")))"
+        },
+        {
+          "name": "wasm-bindgen",
+          "requirement": "^0.2.89",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\")))"
+        },
+        {
+          "name": "wasm-bindgen-futures",
+          "requirement": "^0.4.18",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\")))"
+        },
+        {
+          "name": "wasm-bindgen-test",
+          "requirement": "^0.3",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\")))"
+        },
+        {
+          "name": "wasm-streams",
+          "requirement": "^0.5",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\")))"
+        },
+        {
+          "name": "web-sys",
+          "requirement": "^0.3.28",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "AbortController",
+            "AbortSignal",
+            "Headers",
+            "Request",
+            "RequestInit",
+            "RequestMode",
+            "Response",
+            "Window",
+            "FormData",
+            "Blob",
+            "BlobPropertyBag",
+            "ServiceWorkerGlobalScope",
+            "RequestCredentials",
+            "File",
+            "ReadableStream",
+            "ReferrerPolicy",
+            "RequestCache"
+          ],
+          "target": "cfg(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\")))"
+        },
+        {
+          "name": "zstd",
+          "requirement": "^0.13",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [],
+          "target": "cfg(not(all(target_arch = \"wasm32\", any(target_os = \"unknown\", target_os = \"none\"))))",
+          "rename": "zstd_crate"
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#base64@0.23.1",
+        "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
+        "registry+https://github.com/rust-lang/crates.io-index#futures-core@0.3.31",
+        "registry+https://github.com/rust-lang/crates.io-index#futures-util@0.3.31",
+        "registry+https://github.com/rust-lang/crates.io-index#http-body-util@0.1.3",
+        "registry+https://github.com/rust-lang/crates.io-index#http-body@1.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
+        "registry+https://github.com/rust-lang/crates.io-index#js-sys@0.3.94",
+        "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
+        "registry+https://github.com/rust-lang/crates.io-index#percent-encoding@2.3.1",
+        "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
+        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
+        "registry+https://github.com/rust-lang/crates.io-index#sync_wrapper@1.0.1",
+        "registry+https://github.com/rust-lang/crates.io-index#tokio-util@0.7.19",
+        "registry+https://github.com/rust-lang/crates.io-index#tokio@1.50.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tower-http@0.7.1",
+        "registry+https://github.com/rust-lang/crates.io-index#tower-service@0.3.3",
+        "registry+https://github.com/rust-lang/crates.io-index#tower@0.5.2",
+        "registry+https://github.com/rust-lang/crates.io-index#url@2.5.4",
+        "registry+https://github.com/rust-lang/crates.io-index#wasm-bindgen-futures@0.4.67",
+        "registry+https://github.com/rust-lang/crates.io-index#wasm-bindgen@0.2.117",
+        "registry+https://github.com/rust-lang/crates.io-index#wasm-streams@0.5.0",
+        "registry+https://github.com/rust-lang/crates.io-index#web-sys@0.3.94"
+      ],
+      "enabled_features": [
+        "json",
+        "stream"
       ]
     },
     {
@@ -167935,22 +169079,28 @@
       ]
     },
     {
-      "id": "git+https://github.com/nrelab/cognix-vendor.git#rmcp@0.10.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#rmcp@2.2.0",
       "name": "rmcp",
-      "version": "0.10.0",
-      "source": "git+https://github.com/nrelab/cognix-vendor.git?rev=a631bd1526947172296a3d1ea989d936b376e536#a631bd1526947172296a3d1ea989d936b376e536",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/nrelab/cognix-vendor.git",
-        "rev": "a631bd1526947172296a3d1ea989d936b376e536",
-        "resolved_revision": "a631bd1526947172296a3d1ea989d936b376e536",
-        "pinned": true
-      },
-      "license": "MIT",
+      "version": "2.2.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "14db48ee17a9ba61810ab1a9c1beb7d06d8136ae39ac25a1137f10d357af01af",
+      "license": "Apache-2.0",
       "repository": "https://github.com/modelcontextprotocol/rust-sdk/",
       "description": "Rust SDK for Model Context Protocol",
       "is_workspace_member": false,
       "targets": [
+        {
+          "name": "build-script-build",
+          "kind": [
+            "custom-build"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
         {
           "name": "rmcp",
           "kind": [
@@ -167960,6 +169110,51 @@
             "lib"
           ],
           "required_features": []
+        },
+        {
+          "name": "test_cancelled_response",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_client_credentials",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "auth"
+          ]
+        },
+        {
+          "name": "test_client_initialization",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_close_connection",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server"
+          ]
         },
         {
           "name": "test_completion",
@@ -167980,6 +169175,34 @@
             "bin"
           ],
           "required_features": []
+        },
+        {
+          "name": "test_custom_headers",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server",
+            "transport-streamable-http-client-reqwest",
+            "transport-streamable-http-server"
+          ]
+        },
+        {
+          "name": "test_custom_request",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server"
+          ]
         },
         {
           "name": "test_deserialization",
@@ -168016,7 +169239,37 @@
           "required_features": []
         },
         {
+          "name": "test_handler_wrappers",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_inflight_response_drain",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
           "name": "test_json_schema_detection",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_list_tools_result",
           "kind": [
             "test"
           ],
@@ -168063,6 +169316,16 @@
             "schemars",
             "server"
           ]
+        },
+        {
+          "name": "test_meta_helpers",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
         },
         {
           "name": "test_notification",
@@ -168119,7 +169382,10 @@
           "crate_types": [
             "bin"
           ],
-          "required_features": []
+          "required_features": [
+            "client",
+            "server"
+          ]
         },
         {
           "name": "test_prompt_routers",
@@ -168130,6 +169396,33 @@
             "bin"
           ],
           "required_features": []
+        },
+        {
+          "name": "test_protocol_version_negotiation",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server"
+          ]
+        },
+        {
+          "name": "test_request_timeout_progress",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "macros",
+            "server"
+          ]
         },
         {
           "name": "test_resource_link",
@@ -168152,7 +169445,7 @@
           "required_features": []
         },
         {
-          "name": "test_sampling",
+          "name": "test_resource_not_found_version",
           "kind": [
             "test"
           ],
@@ -168160,6 +169453,206 @@
             "bin"
           ],
           "required_features": []
+        },
+        {
+          "name": "test_sampling",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server"
+          ]
+        },
+        {
+          "name": "test_server_initialization",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_sse_concurrent_streams",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "reqwest",
+            "server",
+            "transport-streamable-http-client",
+            "transport-streamable-http-server"
+          ]
+        },
+        {
+          "name": "test_stateless_protocol_version",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "reqwest",
+            "server",
+            "transport-streamable-http-server"
+          ]
+        },
+        {
+          "name": "test_stdio_response_concurrency",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_streamable_http_4xx_error_body",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "transport-streamable-http-client",
+            "transport-streamable-http-client-reqwest"
+          ]
+        },
+        {
+          "name": "test_streamable_http_connection_reuse",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "macros",
+            "schemars",
+            "server",
+            "transport-streamable-http-client",
+            "transport-streamable-http-client-reqwest",
+            "transport-streamable-http-server"
+          ]
+        },
+        {
+          "name": "test_streamable_http_empty_2xx_notification",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_streamable_http_idle_timeout_log",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_streamable_http_init_timeout",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_streamable_http_json_response",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "reqwest",
+            "server",
+            "transport-streamable-http-server"
+          ]
+        },
+        {
+          "name": "test_streamable_http_priming",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "reqwest",
+            "server",
+            "transport-streamable-http-server"
+          ]
+        },
+        {
+          "name": "test_streamable_http_protocol_version",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "reqwest",
+            "server",
+            "transport-streamable-http-server"
+          ]
+        },
+        {
+          "name": "test_streamable_http_session_store",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server",
+            "transport-streamable-http-client-reqwest",
+            "transport-streamable-http-server"
+          ]
+        },
+        {
+          "name": "test_streamable_http_stale_session",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server",
+            "transport-streamable-http-client",
+            "transport-streamable-http-client-reqwest",
+            "transport-streamable-http-server"
+          ]
         },
         {
           "name": "test_structured_output",
@@ -168172,7 +169665,41 @@
           "required_features": []
         },
         {
+          "name": "test_task",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "macros",
+            "server"
+          ]
+        },
+        {
+          "name": "test_task_support_validation",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
           "name": "test_tool_builder_methods",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "test_tool_disable_notification",
           "kind": [
             "test"
           ],
@@ -168235,6 +169762,33 @@
           "required_features": []
         },
         {
+          "name": "test_trace_context",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server"
+          ]
+        },
+        {
+          "name": "test_unix_socket_transport",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "client",
+            "server",
+            "transport-streamable-http-client-unix-socket"
+          ]
+        },
+        {
           "name": "test_with_js",
           "kind": [
             "test"
@@ -168247,7 +169801,6 @@
             "client",
             "server",
             "transport-child-process",
-            "transport-sse-server",
             "transport-streamable-http-client",
             "transport-streamable-http-server"
           ]
@@ -168264,9 +169817,7 @@
             "client",
             "reqwest",
             "server",
-            "transport-child-process",
-            "transport-sse-client",
-            "transport-sse-server"
+            "transport-child-process"
           ]
         }
       ],
@@ -168278,6 +169829,11 @@
           "__reqwest",
           "dep:oauth2",
           "dep:url"
+        ],
+        "auth-client-credentials-jwt": [
+          "auth",
+          "dep:jsonwebtoken",
+          "uuid"
         ],
         "base64": [
           "dep:base64"
@@ -168294,23 +169850,33 @@
           "macros",
           "server"
         ],
-        "elicitation": [],
+        "elicitation": [
+          "dep:url"
+        ],
+        "local": [
+          "rmcp-macros?/local"
+        ],
         "macros": [
           "dep:pastey",
           "dep:rmcp-macros"
         ],
         "reqwest": [
           "__reqwest",
-          "reqwest?/rustls-tls"
+          "reqwest?/rustls"
+        ],
+        "reqwest-native-tls": [
+          "__reqwest",
+          "reqwest?/native-tls"
         ],
         "reqwest-tls-no-provider": [
           "__reqwest",
-          "reqwest?/rustls-tls-no-provider"
+          "reqwest?/rustls-no-provider"
         ],
         "schemars": [
           "dep:schemars"
         ],
         "server": [
+          "dep:pastey",
           "dep:schemars",
           "transport-async-rw"
         ],
@@ -168341,26 +169907,21 @@
           "tokio/io-std",
           "transport-async-rw"
         ],
-        "transport-sse-client": [
-          "client-side-sse",
-          "transport-worker"
-        ],
-        "transport-sse-client-reqwest": [
-          "reqwest",
-          "transport-sse-client"
-        ],
-        "transport-sse-server": [
-          "dep:axum",
-          "server-side-http",
-          "transport-async-rw",
-          "transport-worker"
-        ],
         "transport-streamable-http-client": [
           "client-side-sse",
           "transport-worker"
         ],
         "transport-streamable-http-client-reqwest": [
-          "reqwest",
+          "__reqwest",
+          "transport-streamable-http-client"
+        ],
+        "transport-streamable-http-client-unix-socket": [
+          "dep:bytes",
+          "dep:http",
+          "dep:http-body-util",
+          "dep:hyper",
+          "dep:hyper-util",
+          "tokio/net",
           "transport-streamable-http-client"
         ],
         "transport-streamable-http-server": [
@@ -168377,6 +169938,10 @@
         ],
         "uuid": [
           "dep:uuid"
+        ],
+        "which-command": [
+          "dep:which",
+          "transport-child-process"
         ]
       },
       "dependencies": [
@@ -168416,14 +169981,6 @@
           ]
         },
         {
-          "name": "axum",
-          "requirement": "^0.8",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "base64",
           "requirement": "^0.22",
           "kind": "normal",
@@ -168458,9 +170015,10 @@
           "requirement": "^0.4.38",
           "kind": "normal",
           "optional": false,
-          "uses_default_features": true,
+          "uses_default_features": false,
           "features": [
-            "serde"
+            "serde",
+            "now"
           ],
           "target": "cfg(not(all(target_family = \"wasm\", target_os = \"unknown\")))"
         },
@@ -168497,11 +170055,61 @@
           "features": []
         },
         {
+          "name": "hyper",
+          "requirement": "^1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "server",
+            "http1"
+          ]
+        },
+        {
+          "name": "hyper",
+          "requirement": "^1",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [
+            "client",
+            "http1"
+          ]
+        },
+        {
+          "name": "hyper-util",
+          "requirement": "^0.1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "tokio"
+          ]
+        },
+        {
+          "name": "hyper-util",
+          "requirement": "^0.1",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [
+            "tokio"
+          ]
+        },
+        {
+          "name": "jsonwebtoken",
+          "requirement": "^10",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "oauth2",
           "requirement": "^5.0",
           "kind": "normal",
           "optional": true,
-          "uses_default_features": true,
+          "uses_default_features": false,
           "features": []
         },
         {
@@ -168522,7 +170130,7 @@
         },
         {
           "name": "process-wrap",
-          "requirement": "^8.2",
+          "requirement": "^9.0",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -168532,7 +170140,7 @@
         },
         {
           "name": "rand",
-          "requirement": "^0.9",
+          "requirement": "^0.10",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -168540,7 +170148,7 @@
         },
         {
           "name": "reqwest",
-          "requirement": "^0.12",
+          "requirement": "^0.13.2",
           "kind": "normal",
           "optional": true,
           "uses_default_features": false,
@@ -168551,9 +170159,17 @@
         },
         {
           "name": "rmcp-macros",
-          "requirement": "^0.10.0",
+          "requirement": "^2.2.0",
           "kind": "normal",
           "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "rstest",
+          "requirement": "^0.26.1",
+          "kind": "dev",
+          "optional": false,
           "uses_default_features": true,
           "features": []
         },
@@ -168654,6 +170270,14 @@
         {
           "name": "tower-service",
           "requirement": "^0.3",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tower-service",
+          "requirement": "^0.3",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -168704,24 +170328,28 @@
           "features": [
             "v4"
           ]
+        },
+        {
+          "name": "which",
+          "requirement": "^8",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
         }
       ],
       "resolved_dependencies": [
-        "git+https://github.com/nrelab/cognix-vendor.git#rmcp-macros@0.10.0",
         "registry+https://github.com/rust-lang/crates.io-index#async-trait@0.1.89",
-        "registry+https://github.com/rust-lang/crates.io-index#base64@0.22.1",
         "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
         "registry+https://github.com/rust-lang/crates.io-index#futures@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
         "registry+https://github.com/rust-lang/crates.io-index#oauth2@5.0.0",
-        "registry+https://github.com/rust-lang/crates.io-index#pastey@0.2.1",
         "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
-        "registry+https://github.com/rust-lang/crates.io-index#process-wrap@8.2.1",
-        "registry+https://github.com/rust-lang/crates.io-index#reqwest@0.12.28",
-        "registry+https://github.com/rust-lang/crates.io-index#schemars@1.0.4",
+        "registry+https://github.com/rust-lang/crates.io-index#process-wrap@9.1.1",
+        "registry+https://github.com/rust-lang/crates.io-index#reqwest@0.13.6",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
-        "registry+https://github.com/rust-lang/crates.io-index#sse-stream@0.2.1",
+        "registry+https://github.com/rust-lang/crates.io-index#sse-stream@0.2.6",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "registry+https://github.com/rust-lang/crates.io-index#tokio-stream@0.1.17",
         "registry+https://github.com/rust-lang/crates.io-index#tokio-util@0.7.19",
@@ -168732,103 +170360,14 @@
       "enabled_features": [
         "__reqwest",
         "auth",
-        "base64",
         "client",
         "client-side-sse",
-        "default",
-        "macros",
-        "reqwest",
-        "server",
         "transport-async-rw",
         "transport-child-process",
-        "transport-sse-client",
-        "transport-sse-client-reqwest",
         "transport-streamable-http-client",
         "transport-streamable-http-client-reqwest",
         "transport-worker"
       ]
-    },
-    {
-      "id": "git+https://github.com/nrelab/cognix-vendor.git#rmcp-macros@0.10.0",
-      "name": "rmcp-macros",
-      "version": "0.10.0",
-      "source": "git+https://github.com/nrelab/cognix-vendor.git?rev=a631bd1526947172296a3d1ea989d936b376e536#a631bd1526947172296a3d1ea989d936b376e536",
-      "source_kind": "git",
-      "git": {
-        "url": "https://github.com/nrelab/cognix-vendor.git",
-        "rev": "a631bd1526947172296a3d1ea989d936b376e536",
-        "resolved_revision": "a631bd1526947172296a3d1ea989d936b376e536",
-        "pinned": true
-      },
-      "license": "MIT",
-      "repository": "https://github.com/modelcontextprotocol/rust-sdk/",
-      "description": "Rust SDK for Model Context Protocol macros library",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "rmcp_macros",
-          "kind": [
-            "proc-macro"
-          ],
-          "crate_types": [
-            "proc-macro"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {},
-      "dependencies": [
-        {
-          "name": "darling",
-          "requirement": "^0.21",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "proc-macro2",
-          "requirement": "^1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "quote",
-          "requirement": "^1",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "serde_json",
-          "requirement": "^1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "syn",
-          "requirement": "^2",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "full"
-          ]
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#darling@0.21.3",
-        "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.113",
-        "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.45",
-        "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
-        "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.117"
-      ],
-      "enabled_features": []
     },
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#roxmltree@0.18.1",
@@ -172622,7 +174161,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#errno@0.3.10",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
         "registry+https://github.com/rust-lang/crates.io-index#linux-raw-sys@0.4.15",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
       ],
       "enabled_features": [
         "alloc",
@@ -172987,7 +174526,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#errno@0.3.10",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
         "registry+https://github.com/rust-lang/crates.io-index#linux-raw-sys@0.11.0",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
       ],
       "enabled_features": [
         "alloc",
@@ -174263,7 +175802,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#security-framework-sys@2.15.0",
         "registry+https://github.com/rust-lang/crates.io-index#security-framework@3.5.1",
         "registry+https://github.com/rust-lang/crates.io-index#webpki-root-certs@1.0.1",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
       ],
       "enabled_features": []
     },
@@ -189072,14 +190611,14 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#sse-stream@0.2.1",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#sse-stream@0.2.6",
       "name": "sse-stream",
-      "version": "0.2.1",
+      "version": "0.2.6",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "eb4dc4d33c68ec1f27d386b5610a351922656e1fdf5c05bbaad930cd1519479a",
-      "license": "MIT/Apache-2.0",
+      "checksum": "c25ac7aff0abd1dbc474536e40416e1102c7dd9bfba0b9861c6d357f835dcfb4",
+      "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/4t145/sse-stream/",
       "description": "Conversion between http body and sse stream",
       "is_workspace_member": false,
@@ -193705,13 +195244,13 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#system-configuration@0.6.1",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#system-configuration@0.8.0",
       "name": "system-configuration",
-      "version": "0.6.1",
+      "version": "0.8.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "3c879d448e9d986b661742763247d3693ed13609438cf3d006f51f5368a5ba6b",
+      "checksum": "501336eb7ba9e417300a6a0fa985721065467aa83a6dcf0422a8e43e4c0328fa",
       "license": "MIT OR Apache-2.0",
       "repository": "https://github.com/mullvad/system-configuration-rs",
       "description": "Bindings to SystemConfiguration framework for macOS",
@@ -193760,7 +195299,7 @@
         },
         {
           "name": "core-foundation",
-          "requirement": "^0.9",
+          "requirement": "^0.10",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -193776,8 +195315,8 @@
         }
       ],
       "resolved_dependencies": [
+        "git+https://github.com/servo/core-foundation-rs#core-foundation@0.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.0",
-        "registry+https://github.com/rust-lang/crates.io-index#core-foundation@0.9.4",
         "registry+https://github.com/rust-lang/crates.io-index#system-configuration-sys@0.6.0"
       ],
       "enabled_features": []
@@ -196606,7 +198145,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#getrandom@0.3.4",
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
         "registry+https://github.com/rust-lang/crates.io-index#rustix@1.1.2",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
       ],
       "enabled_features": [
         "default",
@@ -209008,6 +210547,588 @@
       ]
     },
     {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#tower-http@0.7.1",
+      "name": "tower-http",
+      "version": "0.7.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "08a05a66a4fdd61cbbe0a1d755ffe0ca6aba159dd4820936a0ff8a8278245b9c",
+      "license": "MIT",
+      "repository": "https://github.com/tower-rs/tower-http",
+      "description": "Tower middleware and utilities for HTTP clients and servers",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "tower_http",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {
+        "add-extension": [],
+        "auth": [
+          "base64",
+          "validate-request"
+        ],
+        "base64": [
+          "dep:base64"
+        ],
+        "catch-panic": [
+          "dep:http-body",
+          "dep:http-body-util",
+          "futures-util/std",
+          "tracing"
+        ],
+        "compression-br": [
+          "async-compression?/brotli",
+          "dep:async-compression",
+          "dep:http-body",
+          "dep:tokio",
+          "futures-core",
+          "tokio-util"
+        ],
+        "compression-deflate": [
+          "async-compression?/zlib",
+          "dep:async-compression",
+          "dep:http-body",
+          "dep:tokio",
+          "futures-core",
+          "tokio-util"
+        ],
+        "compression-full": [
+          "compression-br",
+          "compression-deflate",
+          "compression-gzip",
+          "compression-zstd"
+        ],
+        "compression-gzip": [
+          "async-compression?/gzip",
+          "dep:async-compression",
+          "dep:http-body",
+          "dep:tokio",
+          "futures-core",
+          "tokio-util"
+        ],
+        "compression-zstd": [
+          "async-compression?/zstd",
+          "dep:async-compression",
+          "dep:http-body",
+          "dep:tokio",
+          "futures-core",
+          "tokio-util"
+        ],
+        "cors": [],
+        "csrf": [],
+        "decompression-br": [
+          "async-compression?/brotli",
+          "dep:async-compression",
+          "dep:http-body",
+          "dep:http-body-util",
+          "dep:tokio",
+          "futures-core",
+          "tokio-util"
+        ],
+        "decompression-deflate": [
+          "async-compression?/zlib",
+          "dep:async-compression",
+          "dep:http-body",
+          "dep:http-body-util",
+          "dep:tokio",
+          "futures-core",
+          "tokio-util"
+        ],
+        "decompression-full": [
+          "decompression-br",
+          "decompression-deflate",
+          "decompression-gzip",
+          "decompression-zstd"
+        ],
+        "decompression-gzip": [
+          "async-compression?/gzip",
+          "dep:async-compression",
+          "dep:http-body",
+          "dep:http-body-util",
+          "dep:tokio",
+          "futures-core",
+          "tokio-util"
+        ],
+        "decompression-zstd": [
+          "async-compression?/zstd",
+          "dep:async-compression",
+          "dep:http-body",
+          "dep:http-body-util",
+          "dep:tokio",
+          "futures-core",
+          "tokio-util"
+        ],
+        "default": [],
+        "follow-redirect": [
+          "dep:http-body",
+          "dep:url",
+          "futures-util",
+          "tower/util"
+        ],
+        "fs": [
+          "dep:http-body",
+          "dep:http-body-util",
+          "dep:http-range-header",
+          "dep:tokio",
+          "futures-core",
+          "futures-util",
+          "futures-util/alloc",
+          "httpdate",
+          "mime",
+          "mime_guess",
+          "set-status",
+          "tokio-util/io",
+          "tokio?/fs",
+          "tokio?/io-util"
+        ],
+        "full": [
+          "add-extension",
+          "auth",
+          "catch-panic",
+          "compression-full",
+          "cors",
+          "csrf",
+          "decompression-full",
+          "follow-redirect",
+          "fs",
+          "limit",
+          "map-request-body",
+          "map-response-body",
+          "metrics",
+          "normalize-path",
+          "on-early-drop",
+          "propagate-header",
+          "redirect",
+          "request-id",
+          "sensitive-headers",
+          "set-header",
+          "set-status",
+          "timeout",
+          "trace",
+          "util",
+          "validate-request"
+        ],
+        "futures-core": [
+          "dep:futures-core"
+        ],
+        "futures-util": [
+          "dep:futures-util"
+        ],
+        "httpdate": [
+          "dep:httpdate"
+        ],
+        "limit": [
+          "dep:http-body",
+          "dep:http-body-util"
+        ],
+        "map-request-body": [],
+        "map-response-body": [],
+        "metrics": [
+          "dep:http-body",
+          "dep:tokio",
+          "tokio?/time"
+        ],
+        "mime": [
+          "dep:mime"
+        ],
+        "mime_guess": [
+          "dep:mime_guess"
+        ],
+        "normalize-path": [],
+        "on-early-drop": [
+          "dep:http-body"
+        ],
+        "propagate-header": [],
+        "redirect": [],
+        "request-id": [
+          "uuid"
+        ],
+        "sensitive-headers": [],
+        "set-header": [],
+        "set-status": [],
+        "timeout": [
+          "dep:http-body",
+          "dep:tokio",
+          "tokio?/time"
+        ],
+        "tokio-util": [
+          "dep:tokio-util"
+        ],
+        "tower": [
+          "dep:tower"
+        ],
+        "trace": [
+          "dep:http-body",
+          "tracing"
+        ],
+        "tracing": [
+          "dep:tracing"
+        ],
+        "util": [
+          "tower"
+        ],
+        "uuid": [
+          "dep:uuid"
+        ],
+        "validate-request": [
+          "mime"
+        ]
+      },
+      "dependencies": [
+        {
+          "name": "async-compression",
+          "requirement": "^0.4",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [
+            "tokio"
+          ]
+        },
+        {
+          "name": "base64",
+          "requirement": "^0.22",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "bitflags",
+          "requirement": "^2.0.2",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "brotli",
+          "requirement": "^8",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "bytes",
+          "requirement": "^1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "bytes",
+          "requirement": "^1",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "flate2",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "futures-core",
+          "requirement": "^0.3",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "futures-util",
+          "requirement": "^0.3.14",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "futures-util",
+          "requirement": "^0.3.14",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "http",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "http-body",
+          "requirement": "^1.0.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "http-body",
+          "requirement": "^1.0.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "http-body-util",
+          "requirement": "^0.1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "http-body-util",
+          "requirement": "^0.1.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "http-range-header",
+          "requirement": "^0.4.2",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "httpdate",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "hyper",
+          "requirement": "^1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "hyper-util",
+          "requirement": "^0.1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "client-legacy",
+            "http1",
+            "server",
+            "service",
+            "tokio"
+          ]
+        },
+        {
+          "name": "mime",
+          "requirement": "^0.3.17",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "mime_guess",
+          "requirement": "^2",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "once_cell",
+          "requirement": "^1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "percent-encoding",
+          "requirement": "^2.1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "pin-project-lite",
+          "requirement": "^0.2.7",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_json",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "sync_wrapper",
+          "requirement": "^1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tokio",
+          "requirement": "^1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "full"
+          ]
+        },
+        {
+          "name": "tokio",
+          "requirement": "^1.6",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "tokio-util",
+          "requirement": "^0.7",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "io"
+          ]
+        },
+        {
+          "name": "tower",
+          "requirement": "^0.5",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "buffer",
+            "util",
+            "retry",
+            "make",
+            "timeout"
+          ]
+        },
+        {
+          "name": "tower",
+          "requirement": "^0.5",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tower-layer",
+          "requirement": "^0.3.3",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tower-service",
+          "requirement": "^0.3",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tracing",
+          "requirement": "^0.1",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "tracing-subscriber",
+          "requirement": "^0.3",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "url",
+          "requirement": "^2.5",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "uuid",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": true,
+          "features": [
+            "v4"
+          ]
+        },
+        {
+          "name": "zstd",
+          "requirement": "^0.13",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#bitflags@2.13.0",
+        "registry+https://github.com/rust-lang/crates.io-index#bytes@1.11.1",
+        "registry+https://github.com/rust-lang/crates.io-index#futures-util@0.3.31",
+        "registry+https://github.com/rust-lang/crates.io-index#http-body@1.1.0",
+        "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
+        "registry+https://github.com/rust-lang/crates.io-index#percent-encoding@2.3.1",
+        "registry+https://github.com/rust-lang/crates.io-index#pin-project-lite@0.2.16",
+        "registry+https://github.com/rust-lang/crates.io-index#tower-layer@0.3.3",
+        "registry+https://github.com/rust-lang/crates.io-index#tower-service@0.3.3",
+        "registry+https://github.com/rust-lang/crates.io-index#tower@0.5.2",
+        "registry+https://github.com/rust-lang/crates.io-index#url@2.5.4"
+      ],
+      "enabled_features": [
+        "follow-redirect",
+        "futures-util",
+        "tower"
+      ]
+    },
+    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#tower-layer@0.3.3",
       "name": "tower-layer",
       "version": "0.3.3",
@@ -217364,13 +219485,13 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#want@0.3.1",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#want@0.3.2",
       "name": "want",
-      "version": "0.3.1",
+      "version": "0.3.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "bfa7760aed19e106de2c7c0b581b509f2f25d3dacaf737cb82ac61bc6d760b0e",
+      "checksum": "ec4cdd0dd910afe868b7ef477227d8d538b46b3075031afee8a9f2acb0a2ed0b",
       "license": "MIT",
       "repository": "https://github.com/seanmonstar/want",
       "description": "Detect when another Future wants a result.",
@@ -218256,6 +220377,193 @@
         {
           "name": "web-sys",
           "requirement": "^0.3.64",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "AbortSignal",
+            "QueuingStrategy",
+            "ReadableStream",
+            "ReadableStreamType",
+            "ReadableWritablePair",
+            "ReadableStreamByobReader",
+            "ReadableStreamReaderMode",
+            "ReadableStreamReadResult",
+            "ReadableStreamByobRequest",
+            "ReadableStreamDefaultReader",
+            "ReadableByteStreamController",
+            "ReadableStreamGetReaderOptions",
+            "ReadableStreamDefaultController",
+            "StreamPipeOptions",
+            "TransformStream",
+            "TransformStreamDefaultController",
+            "Transformer",
+            "UnderlyingSink",
+            "UnderlyingSource",
+            "WritableStream",
+            "WritableStreamDefaultController",
+            "WritableStreamDefaultWriter"
+          ]
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#futures-util@0.3.31",
+        "registry+https://github.com/rust-lang/crates.io-index#js-sys@0.3.94",
+        "registry+https://github.com/rust-lang/crates.io-index#wasm-bindgen-futures@0.4.67",
+        "registry+https://github.com/rust-lang/crates.io-index#wasm-bindgen@0.2.117",
+        "registry+https://github.com/rust-lang/crates.io-index#web-sys@0.3.94"
+      ],
+      "enabled_features": []
+    },
+    {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#wasm-streams@0.5.0",
+      "name": "wasm-streams",
+      "version": "0.5.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "9d1ec4f6517c9e11ae630e200b2b65d193279042e28edd4a2cda233e46670bbb",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/MattiasBuelens/wasm-streams/",
+      "description": "Bridging between web streams and Rust streams using WebAssembly\n",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "fetch_as_stream",
+          "kind": [
+            "example"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "unit",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "wasm_streams",
+          "kind": [
+            "cdylib",
+            "rlib"
+          ],
+          "crate_types": [
+            "cdylib",
+            "rlib"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "web",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {},
+      "dependencies": [
+        {
+          "name": "futures-util",
+          "requirement": "^0.3.31",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "io",
+            "sink"
+          ]
+        },
+        {
+          "name": "gloo-timers",
+          "requirement": "^0.3.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "futures"
+          ]
+        },
+        {
+          "name": "js-sys",
+          "requirement": "^0.3.85",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "pin-project",
+          "requirement": "^1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "tokio",
+          "requirement": "^1",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "macros",
+            "rt"
+          ]
+        },
+        {
+          "name": "wasm-bindgen",
+          "requirement": "^0.2.108",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "wasm-bindgen-futures",
+          "requirement": "^0.4.58",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "wasm-bindgen-test",
+          "requirement": "^0.3.58",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "web-sys",
+          "requirement": "^0.3.85",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": [
+            "console",
+            "AbortSignal",
+            "ErrorEvent",
+            "PromiseRejectionEvent",
+            "Response",
+            "ReadableStream",
+            "Window"
+          ]
+        },
+        {
+          "name": "web-sys",
+          "requirement": "^0.3.85",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -222909,6 +225217,7 @@
         "ReadableStreamReaderMode",
         "ReadableStreamType",
         "ReadableWritablePair",
+        "ReferrerPolicy",
         "Request",
         "RequestCache",
         "RequestCredentials",
@@ -224029,8 +226338,8 @@
         "registry+https://github.com/rust-lang/crates.io-index#graphql-ws-client@0.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#http-body-util@0.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.16",
-        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.8.1",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper-util@0.1.23",
+        "registry+https://github.com/rust-lang/crates.io-index#hyper@1.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
         "registry+https://github.com/rust-lang/crates.io-index#percent-encoding@2.3.1",
@@ -226751,7 +229060,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#objc2-quartz-core@0.3.2",
         "registry+https://github.com/rust-lang/crates.io-index#objc2@0.6.3",
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
-        "registry+https://github.com/rust-lang/crates.io-index#ordered-float@3.9.2",
+        "registry+https://github.com/rust-lang/crates.io-index#ordered-float@5.3.0",
         "registry+https://github.com/rust-lang/crates.io-index#parking_lot@0.12.5",
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic-util@0.2.4",
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.11.1",
@@ -227907,7 +230216,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
       ],
       "enabled_features": []
     },
@@ -230125,7 +232434,6 @@
         "Win32_System_Diagnostics",
         "Win32_System_Diagnostics_Debug",
         "Win32_System_Diagnostics_ToolHelp",
-        "Win32_System_IO",
         "Win32_System_JobObjects",
         "Win32_System_Kernel",
         "Win32_System_Memory",
@@ -232271,8 +234579,10 @@
         "Win32_System_DataExchange",
         "Win32_System_Diagnostics",
         "Win32_System_Diagnostics_Debug",
+        "Win32_System_Diagnostics_ToolHelp",
         "Win32_System_Environment",
         "Win32_System_IO",
+        "Win32_System_JobObjects",
         "Win32_System_Kernel",
         "Win32_System_LibraryLoader",
         "Win32_System_Memory",
@@ -234289,11 +236599,7 @@
       ],
       "enabled_features": [
         "Win32",
-        "Win32_Foundation",
         "Win32_Globalization",
-        "Win32_Security",
-        "Win32_System",
-        "Win32_System_Pipes",
         "default"
       ]
     },
@@ -235037,29 +237343,17 @@
         "Win32_Graphics_Dwm",
         "Win32_Graphics_Gdi",
         "Win32_Media",
-        "Win32_NetworkManagement",
-        "Win32_NetworkManagement_IpHelper",
         "Win32_Networking",
         "Win32_Networking_WinSock",
-        "Win32_Security",
-        "Win32_Security_Cryptography",
-        "Win32_Storage",
-        "Win32_Storage_FileSystem",
         "Win32_System",
         "Win32_System_Com",
         "Win32_System_Com_StructuredStorage",
-        "Win32_System_Console",
-        "Win32_System_DataExchange",
-        "Win32_System_Diagnostics",
-        "Win32_System_Diagnostics_Debug",
         "Win32_System_IO",
         "Win32_System_LibraryLoader",
-        "Win32_System_Memory",
         "Win32_System_Ole",
         "Win32_System_SystemInformation",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
-        "Win32_System_Time",
         "Win32_System_WindowsProgramming",
         "Win32_UI",
         "Win32_UI_Accessibility",
@@ -235852,10 +238146,12 @@
         "Win32_Storage_FileSystem",
         "Win32_System",
         "Win32_System_Console",
+        "Win32_System_DataExchange",
         "Win32_System_Diagnostics",
         "Win32_System_Diagnostics_Debug",
         "Win32_System_IO",
         "Win32_System_Memory",
+        "Win32_System_Ole",
         "Win32_System_Registry",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
@@ -236675,6 +238971,7 @@
         "Win32_System_SystemInformation",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
+        "Win32_System_Time",
         "Win32_System_WindowsProgramming",
         "Win32_UI",
         "Win32_UI_Shell",
