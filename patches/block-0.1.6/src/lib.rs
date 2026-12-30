@@ -54,6 +54,8 @@ use std::ops::{Deref, DerefMut};
 use std::os::raw::{c_int, c_ulong, c_void};
 use std::ptr;
 
+#[allow(dead_code)]
+#[repr(C)]
 enum Class { Unit }
 
 #[cfg_attr(any(target_os = "macos", target_os = "ios"),
