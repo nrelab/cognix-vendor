@@ -1,0 +1,16 @@
+[package]
+name = "unwrap-infallible"
+version = "1.0.0"
+authors = ["Mikhail Zabaluev <mikhail.zabaluev@gmail.com>"]
+edition = "2024"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/mzabaluev/unwrap-infallible"
+description = "Unwrapping Result values with compile-time guarantee of infallibility"
+keywords = ["infallible", "never-type", "conversion", "maintainability", "refactoring"]
+categories = ["rust-patterns"]
+
+[features]
+default = []
+unstable = ["never_type"]
+never_type = []

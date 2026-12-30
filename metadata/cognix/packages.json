@@ -3,7 +3,7 @@
   "consumer": "cognix",
   "manifest_path": "/Users/khulnasoft/Desktop/cognix/cognix/Cargo.toml",
   "lockfile_path": "Cargo.lock",
-  "lockfile_sha256": "4545c2e43f2b1b1aedc9e20e7071c3cec9bd77343d09c111e38bc9684d14f7c5",
+  "lockfile_sha256": "72c527054e6495f6ec85f030272ede407ec6df011d9237494e79516498cd57e1",
   "package_count": 1582,
   "packages": [
     {
@@ -7676,7 +7676,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#objc2@0.6.3",
         "registry+https://github.com/rust-lang/crates.io-index#parking_lot@0.12.5",
         "registry+https://github.com/rust-lang/crates.io-index#percent-encoding@2.3.1",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0",
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0",
         "registry+https://github.com/rust-lang/crates.io-index#wl-clipboard-rs@0.9.3",
         "registry+https://github.com/rust-lang/crates.io-index#x11rb@0.13.2"
       ],
@@ -40865,7 +40865,7 @@
         },
         {
           "name": "tantivy",
-          "requirement": "^0.26.0",
+          "requirement": "^0.27.0",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -41476,7 +41476,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#syntect@5.2.0",
         "registry+https://github.com/rust-lang/crates.io-index#sysinfo@0.37.0",
         "registry+https://github.com/rust-lang/crates.io-index#tabwriter@1.4.1",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy@0.26.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy@0.27.0",
         "registry+https://github.com/rust-lang/crates.io-index#tempfile@3.23.0",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "registry+https://github.com/rust-lang/crates.io-index#thousands@0.2.0",
@@ -45892,7 +45892,7 @@
         },
         {
           "name": "tantivy",
-          "requirement": "^0.26.0",
+          "requirement": "^0.27.0",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -45920,7 +45920,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#sha2@0.10.9",
         "registry+https://github.com/rust-lang/crates.io-index#strum@0.27.1",
         "registry+https://github.com/rust-lang/crates.io-index#strum_macros@0.27.1",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy@0.26.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy@0.27.0",
         "workspace#cognix_core@0.0.0",
         "workspace#cognix_errors@0.0.0",
         "workspace#cognix_features@0.0.0",
@@ -49892,7 +49892,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -63759,48 +63759,18 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#datasketches@0.2.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#datasketches@0.5.0",
       "name": "datasketches",
-      "version": "0.2.0",
+      "version": "0.5.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "c286de4e81ea2590afc24d754e0f83810c566f50a1388fa75ebd57928c0d9745",
+      "checksum": "11c0bd7d22989969a619bae09147b992a6aa7f31dd4f9d9af6345f533744781f",
       "license": "Apache-2.0",
       "repository": "https://github.com/apache/datasketches-rust",
       "description": "A software library of stochastic streaming algorithms (a.k.a. sketches)",
       "is_workspace_member": false,
       "targets": [
-        {
-          "name": "bloom_serialization_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "common",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "countmin_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
         {
           "name": "datasketches",
           "kind": [
@@ -63810,101 +63780,53 @@
             "lib"
           ],
           "required_features": []
-        },
-        {
-          "name": "frequencies_serialization_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "frequencies_update_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "hll_serialization_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "hll_union_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "hll_update_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "tdigest_serialization_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "tdigest_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "theta_sketch_test",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
         }
       ],
-      "features": {},
+      "features": {
+        "bloom": [],
+        "countmin": [],
+        "cpc": [],
+        "default": [],
+        "frequencies": [],
+        "hll": [],
+        "req": [
+          "dep:rand"
+        ],
+        "tdigest": [],
+        "theta": [],
+        "tuple": []
+      },
       "dependencies": [
         {
           "name": "googletest",
-          "requirement": "^0.14.2",
+          "requirement": "^0.14.3",
           "kind": "dev",
           "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "insta",
+          "requirement": "^1.48.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "rand",
+          "requirement": "^0.10.0",
+          "kind": "normal",
+          "optional": true,
           "uses_default_features": true,
           "features": []
         }
       ],
       "resolved_dependencies": [],
-      "enabled_features": []
+      "enabled_features": [
+        "default",
+        "hll"
+      ]
     },
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#dbl@0.3.2",
@@ -69918,7 +69840,7 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#cfg-if@1.0.4",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -73428,7 +73350,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "std"
@@ -79387,6 +79309,136 @@
         "registry+https://github.com/rust-lang/crates.io-index#pkg-config@0.3.32"
       ],
       "enabled_features": []
+    },
+    {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#frostem@1.20260821.8",
+      "name": "frostem",
+      "version": "1.20260821.8",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "9e2488a10218a17366ce6bd38b6d081b4387a9548d350029db9feddc9bb44d6d",
+      "license": "BSD-3-Clause",
+      "repository": "https://github.com/Xuanwo/frostem",
+      "description": "Pre-built Snowball stemmers for Rust (tracks snowball main)",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "frostem",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {
+        "all": [
+          "arabic",
+          "armenian",
+          "basque",
+          "catalan",
+          "czech",
+          "danish",
+          "dutch",
+          "dutch_porter",
+          "earlymodernenglish",
+          "english",
+          "esperanto",
+          "estonian",
+          "finnish",
+          "french",
+          "german",
+          "greek",
+          "hindi",
+          "hungarian",
+          "indonesian",
+          "irish",
+          "italian",
+          "lithuanian",
+          "lovins",
+          "nepali",
+          "norwegian",
+          "persian",
+          "polish",
+          "porter",
+          "portuguese",
+          "romanian",
+          "russian",
+          "serbian",
+          "sesotho",
+          "spanish",
+          "swedish",
+          "tamil",
+          "turkish",
+          "yiddish"
+        ],
+        "arabic": [],
+        "armenian": [],
+        "basque": [],
+        "catalan": [],
+        "czech": [],
+        "danish": [],
+        "default": [
+          "all"
+        ],
+        "dutch": [],
+        "dutch_porter": [],
+        "earlymodernenglish": [],
+        "english": [],
+        "esperanto": [],
+        "estonian": [],
+        "finnish": [],
+        "french": [],
+        "german": [],
+        "greek": [],
+        "hindi": [],
+        "hungarian": [],
+        "indonesian": [],
+        "irish": [],
+        "italian": [],
+        "lithuanian": [],
+        "lovins": [],
+        "nepali": [],
+        "norwegian": [],
+        "persian": [],
+        "polish": [],
+        "porter": [],
+        "portuguese": [],
+        "romanian": [],
+        "russian": [],
+        "serbian": [],
+        "sesotho": [],
+        "spanish": [],
+        "swedish": [],
+        "tamil": [],
+        "turkish": [],
+        "yiddish": []
+      },
+      "dependencies": [],
+      "resolved_dependencies": [],
+      "enabled_features": [
+        "arabic",
+        "danish",
+        "dutch",
+        "english",
+        "finnish",
+        "french",
+        "german",
+        "greek",
+        "hungarian",
+        "italian",
+        "norwegian",
+        "portuguese",
+        "romanian",
+        "russian",
+        "spanish",
+        "swedish",
+        "tamil",
+        "turkish"
+      ]
     },
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#fs4@0.13.1",
@@ -102403,7 +102455,7 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#hermit-abi@0.5.2",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -105236,7 +105288,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic-util@0.2.4",
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.11.1",
         "registry+https://github.com/rust-lang/crates.io-index#serde_core@1.0.230",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "alloc",
@@ -111764,76 +111816,6 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#lru@0.16.3",
-      "name": "lru",
-      "version": "0.16.3",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "source_kind": "registry",
-      "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "a1dc47f592c06f33f8e3aea9591776ec7c9f9e4124778ff8a3c3b87159f7e593",
-      "license": "MIT",
-      "repository": "https://github.com/jeromefroe/lru-rs.git",
-      "description": "A LRU cache implementation",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "lru",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {
-        "default": [
-          "hashbrown"
-        ],
-        "hashbrown": [
-          "dep:hashbrown"
-        ],
-        "nightly": [
-          "hashbrown",
-          "hashbrown/nightly"
-        ]
-      },
-      "dependencies": [
-        {
-          "name": "hashbrown",
-          "requirement": "^0.16.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "scoped_threadpool",
-          "requirement": "0.1.*",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "stats_alloc",
-          "requirement": "0.1.*",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#hashbrown@0.16.0"
-      ],
-      "enabled_features": [
-        "default",
-        "hashbrown"
-      ]
-    },
-    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#lru@0.18.2",
       "name": "lru",
       "version": "0.18.2",
@@ -112524,13 +112506,13 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#lz4_flex@0.13.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#lz4_flex@0.14.2",
       "name": "lz4_flex",
-      "version": "0.13.0",
+      "version": "0.14.2",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "db9a0d582c2874f68138a16ce1867e0ffde6c0bb0a0df85e1f36d04146db488a",
+      "checksum": "f56455fff36934a9500d69062aec1c77037179b6f0669e4d5d6b72b84722d6a3",
       "license": "MIT",
       "repository": "https://github.com/pseitz/lz4_flex",
       "description": "Fastest LZ4 implementation in Rust, no unsafe by default.",
@@ -112548,6 +112530,7 @@
         }
       ],
       "features": {
+        "alloc": [],
         "checked-decode": [],
         "default": [
           "checked-decode",
@@ -112563,12 +112546,14 @@
         "nightly": [],
         "safe-decode": [],
         "safe-encode": [],
-        "std": []
+        "std": [
+          "alloc"
+        ]
       },
       "dependencies": [
         {
           "name": "binggan",
-          "requirement": "^0.14.0",
+          "requirement": "^0.16.0",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -117984,13 +117969,13 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#murmurhash32@0.3.1",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#murmurhash32@0.4.0",
       "name": "murmurhash32",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "2195bf6aa996a481483b29d62a7663eed3fe39600c460e323f8ff41e90bdd89b",
+      "checksum": "a8afc6df942f4c022d70c5725e18df1a705773870e5b7f96fde94ca0334ce77a",
       "license": "MIT",
       "repository": "https://github.com/quickwit-inc/murmurhash32",
       "description": "A simple implementation of murmurhash32_2",
@@ -124771,7 +124756,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#base64@0.22.1",
+        "registry+https://github.com/rust-lang/crates.io-index#base64@0.21.7",
         "registry+https://github.com/rust-lang/crates.io-index#chrono@0.4.40",
         "registry+https://github.com/rust-lang/crates.io-index#getrandom@0.2.16",
         "registry+https://github.com/rust-lang/crates.io-index#http@1.6.0",
@@ -144408,7 +144393,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.45.0"
       ],
       "enabled_features": [
         "io_safety"
@@ -155406,7 +155391,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#heck@0.5.0",
-        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
+        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.10.5",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
         "registry+https://github.com/rust-lang/crates.io-index#multimap@0.10.1",
         "registry+https://github.com/rust-lang/crates.io-index#petgraph@0.8.3",
@@ -155493,7 +155478,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
-        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
+        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.10.5",
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.113",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.45",
         "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.117"
@@ -155571,7 +155556,7 @@
       ],
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#anyhow@1.0.79",
-        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
+        "registry+https://github.com/rust-lang/crates.io-index#itertools@0.10.5",
         "registry+https://github.com/rust-lang/crates.io-index#proc-macro2@1.0.113",
         "registry+https://github.com/rust-lang/crates.io-index#quote@1.0.45",
         "registry+https://github.com/rust-lang/crates.io-index#syn@2.0.117"
@@ -158343,7 +158328,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
         "registry+https://github.com/rust-lang/crates.io-index#socket2@0.5.10",
         "registry+https://github.com/rust-lang/crates.io-index#tracing@0.1.45",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "tracing"
@@ -172637,7 +172622,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#errno@0.3.10",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
         "registry+https://github.com/rust-lang/crates.io-index#linux-raw-sys@0.4.15",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.59.0"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "alloc",
@@ -173002,7 +172987,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#errno@0.3.10",
         "registry+https://github.com/rust-lang/crates.io-index#libc@0.2.192",
         "registry+https://github.com/rust-lang/crates.io-index#linux-raw-sys@0.11.0",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "alloc",
@@ -174278,7 +174263,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#security-framework-sys@2.15.0",
         "registry+https://github.com/rust-lang/crates.io-index#security-framework@3.5.1",
         "registry+https://github.com/rust-lang/crates.io-index#webpki-root-certs@1.0.1",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -180703,6 +180688,80 @@
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230"
       ],
       "enabled_features": []
+    },
+    {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#serde-tuple-vec-map@1.0.1",
+      "name": "serde-tuple-vec-map",
+      "version": "1.0.1",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "a04d0ebe0de77d7d445bb729a895dcb0a288854b267ca85f030ce51cdc578c82",
+      "license": "MIT",
+      "repository": "https://github.com/daboross/serde-tuple-vec-map/",
+      "description": "Deserialize a serialized map to a Vec<(K, V)> in serde",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "integration",
+          "kind": [
+            "test"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "tuple_vec_map",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {
+        "default": [
+          "std"
+        ],
+        "std": []
+      },
+      "dependencies": [
+        {
+          "name": "serde",
+          "requirement": "^1.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
+          "name": "serde_derive",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "serde_json",
+          "requirement": "^1.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        }
+      ],
+      "resolved_dependencies": [
+        "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230"
+      ],
+      "enabled_features": [
+        "default",
+        "std"
+      ]
     },
     {
       "id": "registry+https://github.com/rust-lang/crates.io-index#serde-wasm-bindgen@0.6.5",
@@ -193866,13 +193925,13 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy@0.26.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy@0.27.0",
       "name": "tantivy",
-      "version": "0.26.0",
+      "version": "0.27.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "778da245841522199d512d19511b041425d8cff3a8f262b4e1516fceb050289a",
+      "checksum": "ad1ebacf6bc124b741ffbfb088f9835cb55e1e2ff57e182e9219e3efa1377b97",
       "license": "MIT",
       "repository": "https://github.com/quickwit-oss/tantivy",
       "description": "Search engine library",
@@ -193897,6 +193956,18 @@
             "bin"
           ],
           "required_features": []
+        },
+        {
+          "name": "aggregation_jitexpr",
+          "kind": [
+            "example"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": [
+            "jitexpr"
+          ]
         },
         {
           "name": "analyzer",
@@ -193980,6 +194051,16 @@
         },
         {
           "name": "exists_json",
+          "kind": [
+            "bench"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "exists_query",
           "kind": [
             "bench"
           ],
@@ -194081,6 +194162,16 @@
           "required_features": []
         },
         {
+          "name": "intersection_bench",
+          "kind": [
+            "bench"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
           "name": "ip_field",
           "kind": [
             "example"
@@ -194141,6 +194232,16 @@
           "required_features": []
         },
         {
+          "name": "query_parser_nested",
+          "kind": [
+            "bench"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
           "name": "range_queries",
           "kind": [
             "bench"
@@ -194164,6 +194265,16 @@
           "name": "regex_all_terms",
           "kind": [
             "bench"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "reload_after_commit",
+          "kind": [
+            "example"
           ],
           "crate_types": [
             "bin"
@@ -194242,6 +194353,9 @@
           "fail",
           "fail/failpoints"
         ],
+        "frostem": [
+          "dep:frostem"
+        ],
         "fs4": [
           "dep:fs4"
         ],
@@ -194250,6 +194364,10 @@
         ],
         "futures-util": [
           "dep:futures-util"
+        ],
+        "jitexpr": [
+          "dep:hashbrown",
+          "dep:jitexpr"
         ],
         "lz4-compression": [
           "lz4_flex"
@@ -194270,14 +194388,11 @@
           "futures-util",
           "sstable"
         ],
-        "rust-stemmers": [
-          "dep:rust-stemmers"
-        ],
         "sstable": [
           "dep:sstable"
         ],
         "stemmer": [
-          "rust-stemmers"
+          "frostem"
         ],
         "stopwords": [],
         "tempfile": [
@@ -194310,7 +194425,7 @@
         },
         {
           "name": "base64",
-          "requirement": "^0.22.0",
+          "requirement": "^0.23.0",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -194318,7 +194433,7 @@
         },
         {
           "name": "binggan",
-          "requirement": "^0.15.3",
+          "requirement": "^0.17.0",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -194368,7 +194483,7 @@
         },
         {
           "name": "criterion",
-          "requirement": "^0.5",
+          "requirement": "^0.8",
           "kind": "dev",
           "optional": false,
           "uses_default_features": false,
@@ -194385,11 +194500,13 @@
         },
         {
           "name": "datasketches",
-          "requirement": "^0.2.0",
+          "requirement": "^0.5.0",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
-          "features": []
+          "features": [
+            "hll"
+          ]
         },
         {
           "name": "downcast-rs",
@@ -194434,6 +194551,33 @@
           "features": []
         },
         {
+          "name": "frostem",
+          "requirement": "^1.20260804.0",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": [
+            "arabic",
+            "danish",
+            "dutch",
+            "english",
+            "finnish",
+            "french",
+            "german",
+            "greek",
+            "hungarian",
+            "italian",
+            "norwegian",
+            "portuguese",
+            "romanian",
+            "russian",
+            "spanish",
+            "swedish",
+            "tamil",
+            "turkish"
+          ]
+        },
+        {
           "name": "fs4",
           "requirement": "^0.13.1",
           "kind": "normal",
@@ -194466,6 +194610,14 @@
           "features": []
         },
         {
+          "name": "hashbrown",
+          "requirement": "^0.17",
+          "kind": "normal",
+          "optional": true,
+          "uses_default_features": false,
+          "features": []
+        },
+        {
           "name": "htmlescape",
           "requirement": "^0.3.1",
           "kind": "normal",
@@ -194478,6 +194630,14 @@
           "requirement": "^0.14.0",
           "kind": "normal",
           "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
+          "name": "jitexpr",
+          "requirement": "^0.1",
+          "kind": "normal",
+          "optional": true,
           "uses_default_features": true,
           "features": []
         },
@@ -194499,7 +194659,7 @@
         },
         {
           "name": "lru",
-          "requirement": "^0.16.3",
+          "requirement": "^0.18.2",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -194507,7 +194667,7 @@
         },
         {
           "name": "lz4_flex",
-          "requirement": "^0.13",
+          "requirement": "^0.14",
           "kind": "normal",
           "optional": true,
           "uses_default_features": false,
@@ -194639,14 +194799,6 @@
           ]
         },
         {
-          "name": "rust-stemmers",
-          "requirement": "^1.2.0",
-          "kind": "normal",
-          "optional": true,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
           "name": "rustc-hash",
           "requirement": "^2.0.0",
           "kind": "normal",
@@ -194663,6 +194815,14 @@
           "features": [
             "derive"
           ]
+        },
+        {
+          "name": "serde-tuple-vec-map",
+          "requirement": "^1.0.1",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
         },
         {
           "name": "serde_json",
@@ -194692,7 +194852,7 @@
         },
         {
           "name": "tantivy-bitpacker",
-          "requirement": "^0.10",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -194700,7 +194860,7 @@
         },
         {
           "name": "tantivy-columnar",
-          "requirement": "^0.7",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -194709,7 +194869,7 @@
         },
         {
           "name": "tantivy-common",
-          "requirement": "^0.11",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -194726,7 +194886,7 @@
         },
         {
           "name": "tantivy-query-grammar",
-          "requirement": "^0.26.0",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -194735,7 +194895,7 @@
         },
         {
           "name": "tantivy-sstable",
-          "requirement": "^0.7",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -194744,7 +194904,7 @@
         },
         {
           "name": "tantivy-stacker",
-          "requirement": "^0.7",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -194814,6 +194974,14 @@
           "features": []
         },
         {
+          "name": "unwrap-infallible",
+          "requirement": "^1.0.0",
+          "kind": "normal",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
+        {
           "name": "uuid",
           "requirement": "^1.0.0",
           "kind": "normal",
@@ -194835,7 +195003,7 @@
         },
         {
           "name": "zstd",
-          "requirement": "^0.13",
+          "requirement": "^0.14",
           "kind": "normal",
           "optional": true,
           "uses_default_features": false,
@@ -194845,72 +195013,74 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#aho-corasick@1.1.3",
         "registry+https://github.com/rust-lang/crates.io-index#arc-swap@1.7.1",
-        "registry+https://github.com/rust-lang/crates.io-index#base64@0.22.1",
+        "registry+https://github.com/rust-lang/crates.io-index#base64@0.23.1",
         "registry+https://github.com/rust-lang/crates.io-index#bitpacking@0.9.3",
         "registry+https://github.com/rust-lang/crates.io-index#bon@3.7.1",
         "registry+https://github.com/rust-lang/crates.io-index#byteorder@1.5.0",
         "registry+https://github.com/rust-lang/crates.io-index#census@0.4.2",
         "registry+https://github.com/rust-lang/crates.io-index#crc32fast@1.5.0",
         "registry+https://github.com/rust-lang/crates.io-index#crossbeam-channel@0.5.8",
-        "registry+https://github.com/rust-lang/crates.io-index#datasketches@0.2.0",
+        "registry+https://github.com/rust-lang/crates.io-index#datasketches@0.5.0",
         "registry+https://github.com/rust-lang/crates.io-index#downcast-rs@2.0.2",
         "registry+https://github.com/rust-lang/crates.io-index#fastdivide@0.4.2",
         "registry+https://github.com/rust-lang/crates.io-index#fnv@1.0.7",
+        "registry+https://github.com/rust-lang/crates.io-index#frostem@1.20260821.8",
         "registry+https://github.com/rust-lang/crates.io-index#fs4@0.13.1",
         "registry+https://github.com/rust-lang/crates.io-index#htmlescape@0.3.1",
         "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
         "registry+https://github.com/rust-lang/crates.io-index#levenshtein_automata@0.2.1",
         "registry+https://github.com/rust-lang/crates.io-index#log@0.4.29",
-        "registry+https://github.com/rust-lang/crates.io-index#lru@0.16.3",
-        "registry+https://github.com/rust-lang/crates.io-index#lz4_flex@0.13.0",
+        "registry+https://github.com/rust-lang/crates.io-index#lru@0.18.2",
+        "registry+https://github.com/rust-lang/crates.io-index#lz4_flex@0.14.2",
         "registry+https://github.com/rust-lang/crates.io-index#measure_time@0.9.0",
         "registry+https://github.com/rust-lang/crates.io-index#memmap2@0.9.7",
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
         "registry+https://github.com/rust-lang/crates.io-index#oneshot@0.1.13",
         "registry+https://github.com/rust-lang/crates.io-index#rayon@1.10.0",
         "registry+https://github.com/rust-lang/crates.io-index#regex@1.11.1",
-        "registry+https://github.com/rust-lang/crates.io-index#rust-stemmers@1.2.0",
         "registry+https://github.com/rust-lang/crates.io-index#rustc-hash@2.1.1",
+        "registry+https://github.com/rust-lang/crates.io-index#serde-tuple-vec-map@1.0.1",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
         "registry+https://github.com/rust-lang/crates.io-index#serde_json@1.0.145",
         "registry+https://github.com/rust-lang/crates.io-index#sketches-ddsketch@0.4.0",
         "registry+https://github.com/rust-lang/crates.io-index#smallvec@1.15.1",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-bitpacker@0.10.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-columnar@0.7.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.11.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-bitpacker@0.27.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-columnar@0.27.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.27.0",
         "registry+https://github.com/rust-lang/crates.io-index#tantivy-fst@0.5.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-query-grammar@0.26.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-stacker@0.7.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-query-grammar@0.27.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-stacker@0.27.0",
         "registry+https://github.com/rust-lang/crates.io-index#tantivy-tokenizer-api@0.7.0",
         "registry+https://github.com/rust-lang/crates.io-index#tempfile@3.23.0",
         "registry+https://github.com/rust-lang/crates.io-index#thiserror@2.0.17",
         "registry+https://github.com/rust-lang/crates.io-index#time@0.3.47",
         "registry+https://github.com/rust-lang/crates.io-index#typetag@0.2.21",
+        "registry+https://github.com/rust-lang/crates.io-index#unwrap-infallible@1.0.0",
         "registry+https://github.com/rust-lang/crates.io-index#uuid@1.19.0",
         "registry+https://github.com/rust-lang/crates.io-index#winapi@0.3.9"
       ],
       "enabled_features": [
         "columnar-zstd-compression",
         "default",
+        "frostem",
         "fs4",
         "lz4-compression",
         "lz4_flex",
         "memmap2",
         "mmap",
-        "rust-stemmers",
         "stemmer",
         "stopwords",
         "tempfile"
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-bitpacker@0.10.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-bitpacker@0.27.0",
       "name": "tantivy-bitpacker",
-      "version": "0.10.0",
+      "version": "0.27.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "4fed3d674429bcd2de5d0a6d1aa5495fed8afd9c5ecce993019caf7615f53fa4",
+      "checksum": "2c803ac72b3356f48fe4a399a03e058addd5c94e793e0bb7c6bcc224b238fcd7",
       "license": "MIT",
       "repository": "https://github.com/quickwit-oss/tantivy",
       "description": "Tantivy-sub crate: bitpacking",
@@ -194939,6 +195109,14 @@
       ],
       "features": {},
       "dependencies": [
+        {
+          "name": "binggan",
+          "requirement": "^0.17.0",
+          "kind": "dev",
+          "optional": false,
+          "uses_default_features": true,
+          "features": []
+        },
         {
           "name": "bitpacking",
           "requirement": "^0.9.2",
@@ -194972,13 +195150,13 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-columnar@0.7.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-columnar@0.27.0",
       "name": "tantivy-columnar",
-      "version": "0.7.0",
+      "version": "0.27.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "c57166f5bcfd478f370ab8445afb4678dce44801fa5ce5c451aaf8595583c5dc",
+      "checksum": "95101fe3dd4a76156bdeff8d14ad41c547f2c1bce7ee0d23fdb6f95599f312ec",
       "license": "MIT",
       "repository": "https://github.com/quickwit-oss/tantivy",
       "description": "column oriented storage for tantivy",
@@ -195026,6 +195204,16 @@
         },
         {
           "name": "bench_merge",
+          "kind": [
+            "bench"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "bench_multivalue_docids",
           "kind": [
             "bench"
           ],
@@ -195093,7 +195281,7 @@
       "dependencies": [
         {
           "name": "binggan",
-          "requirement": "^0.15.3",
+          "requirement": "^0.17.0",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -195142,7 +195330,7 @@
         {
           "name": "rand",
           "requirement": "^0.9",
-          "kind": "dev",
+          "kind": "normal",
           "optional": false,
           "uses_default_features": true,
           "features": []
@@ -195157,7 +195345,7 @@
         },
         {
           "name": "tantivy-bitpacker",
-          "requirement": "^0.10",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -195165,7 +195353,7 @@
         },
         {
           "name": "tantivy-common",
-          "requirement": "^0.11",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -195174,7 +195362,7 @@
         },
         {
           "name": "tantivy-sstable",
-          "requirement": "^0.7",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -195183,7 +195371,7 @@
         },
         {
           "name": "tantivy-stacker",
-          "requirement": "^0.7",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -195195,24 +195383,25 @@
         "registry+https://github.com/rust-lang/crates.io-index#downcast-rs@2.0.2",
         "registry+https://github.com/rust-lang/crates.io-index#fastdivide@0.4.2",
         "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
+        "registry+https://github.com/rust-lang/crates.io-index#rand@0.9.5",
         "registry+https://github.com/rust-lang/crates.io-index#serde@1.0.230",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-bitpacker@0.10.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.11.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-sstable@0.7.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-stacker@0.7.0"
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-bitpacker@0.27.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.27.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-sstable@0.27.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-stacker@0.27.0"
       ],
       "enabled_features": [
         "zstd-compression"
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.11.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.27.0",
       "name": "tantivy-common",
-      "version": "0.11.0",
+      "version": "0.27.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "bbf10915aa75da3c3b0d58b58853d2e889efbaf32d4982a4c3715dde6bba23e5",
+      "checksum": "66d062ce97f2a26f2a7b2ed5d926a62241f762e4395ac110eb5c18f3b4a13b71",
       "license": "MIT",
       "repository": "https://github.com/quickwit-oss/tantivy",
       "description": "common traits and utility functions used by multiple tantivy subcrates",
@@ -195251,7 +195440,7 @@
         },
         {
           "name": "binggan",
-          "requirement": "^0.15.3",
+          "requirement": "^0.17.0",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -195452,13 +195641,13 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-query-grammar@0.26.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-query-grammar@0.27.0",
       "name": "tantivy-query-grammar",
-      "version": "0.26.0",
+      "version": "0.27.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "dfadb8526b6da90704feb293b0701a6aae62ea14983143344be2dc5ce30f1d82",
+      "checksum": "2ef6729a14fc5c5a662ee549a176640743577ef35c70ae7e86f0ca07fa83d161",
       "license": "MIT",
       "repository": "https://github.com/quickwit-oss/tantivy",
       "description": "Search engine library",
@@ -195530,13 +195719,13 @@
       "enabled_features": []
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-sstable@0.7.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-sstable@0.27.0",
       "name": "tantivy-sstable",
-      "version": "0.7.0",
+      "version": "0.27.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "8a2cfc3ac5164cbadc28965ffb145a8f47582a60ae5897859ad8d4316596c606",
+      "checksum": "9d6b3567417750e8aeb6e7c9c5ae8701376c07c06d51991050825832c2f8c431",
       "license": "MIT",
       "repository": "https://github.com/quickwit-oss/tantivy",
       "description": "sstables for tantivy",
@@ -195594,7 +195783,7 @@
       "dependencies": [
         {
           "name": "criterion",
-          "requirement": "^0.5",
+          "requirement": "^0.8",
           "kind": "dev",
           "optional": false,
           "uses_default_features": false,
@@ -195642,7 +195831,7 @@
         },
         {
           "name": "tantivy-bitpacker",
-          "requirement": "^0.10",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -195650,7 +195839,7 @@
         },
         {
           "name": "tantivy-common",
-          "requirement": "^0.11",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -195667,7 +195856,7 @@
         },
         {
           "name": "zstd",
-          "requirement": "^0.13",
+          "requirement": "^0.14",
           "kind": "normal",
           "optional": true,
           "uses_default_features": true,
@@ -195679,10 +195868,10 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#futures-util@0.3.31",
         "registry+https://github.com/rust-lang/crates.io-index#itertools@0.14.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-bitpacker@0.10.0",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.11.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-bitpacker@0.27.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.27.0",
         "registry+https://github.com/rust-lang/crates.io-index#tantivy-fst@0.5.0",
-        "registry+https://github.com/rust-lang/crates.io-index#zstd@0.13.3"
+        "registry+https://github.com/rust-lang/crates.io-index#zstd@0.14.6"
       ],
       "enabled_features": [
         "zstd",
@@ -195690,13 +195879,13 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-stacker@0.7.0",
+      "id": "registry+https://github.com/rust-lang/crates.io-index#tantivy-stacker@0.27.0",
       "name": "tantivy-stacker",
-      "version": "0.7.0",
+      "version": "0.27.0",
       "source": "registry+https://github.com/rust-lang/crates.io-index",
       "source_kind": "registry",
       "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "6cbb051742da9d53ca9e8fff43a9b10e319338b24e2c0e15d0372df19ffeb951",
+      "checksum": "c4213e34acf53de44ab4778aafec3c6800a781be6a7c1906579acdc23c114d94",
       "license": "MIT",
       "repository": "https://github.com/quickwit-oss/tantivy",
       "description": "term hashmap used for indexing",
@@ -195753,7 +195942,7 @@
         },
         {
           "name": "binggan",
-          "requirement": "^0.15.3",
+          "requirement": "^0.17.0",
           "kind": "dev",
           "optional": false,
           "uses_default_features": true,
@@ -195761,7 +195950,7 @@
         },
         {
           "name": "murmurhash32",
-          "requirement": "^0.3",
+          "requirement": "^0.4",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -195801,7 +195990,7 @@
         },
         {
           "name": "tantivy-common",
-          "requirement": "^0.11",
+          "requirement": "^0.27",
           "kind": "normal",
           "optional": false,
           "uses_default_features": true,
@@ -195818,8 +196007,8 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#murmurhash32@0.3.1",
-        "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.11.0"
+        "registry+https://github.com/rust-lang/crates.io-index#murmurhash32@0.4.0",
+        "registry+https://github.com/rust-lang/crates.io-index#tantivy-common@0.27.0"
       ],
       "enabled_features": []
     },
@@ -196417,7 +196606,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#getrandom@0.3.4",
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
         "registry+https://github.com/rust-lang/crates.io-index#rustix@1.1.2",
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": [
         "default",
@@ -213771,6 +213960,53 @@
       "enabled_features": []
     },
     {
+      "id": "registry+https://github.com/rust-lang/crates.io-index#unwrap-infallible@1.0.0",
+      "name": "unwrap-infallible",
+      "version": "1.0.0",
+      "source": "registry+https://github.com/rust-lang/crates.io-index",
+      "source_kind": "registry",
+      "registry": "https://github.com/rust-lang/crates.io-index",
+      "checksum": "e497bb1f828cc9fb236722c2eaa100dcf201563f38f4da6252357a59037adf31",
+      "license": "MIT OR Apache-2.0",
+      "repository": "https://github.com/mzabaluev/unwrap-infallible",
+      "description": "Unwrapping Result values with compile-time guarantee of infallibility",
+      "is_workspace_member": false,
+      "targets": [
+        {
+          "name": "impl_for_third_party_type",
+          "kind": [
+            "example"
+          ],
+          "crate_types": [
+            "bin"
+          ],
+          "required_features": []
+        },
+        {
+          "name": "unwrap_infallible",
+          "kind": [
+            "lib"
+          ],
+          "crate_types": [
+            "lib"
+          ],
+          "required_features": []
+        }
+      ],
+      "features": {
+        "default": [],
+        "never_type": [],
+        "unstable": [
+          "never_type"
+        ]
+      },
+      "dependencies": [],
+      "resolved_dependencies": [],
+      "enabled_features": [
+        "default"
+      ]
+    },
+    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#ureq@3.0.12",
       "name": "ureq",
       "version": "3.0.12",
@@ -226515,7 +226751,7 @@
         "registry+https://github.com/rust-lang/crates.io-index#objc2-quartz-core@0.3.2",
         "registry+https://github.com/rust-lang/crates.io-index#objc2@0.6.3",
         "registry+https://github.com/rust-lang/crates.io-index#once_cell@1.21.3",
-        "registry+https://github.com/rust-lang/crates.io-index#ordered-float@5.3.0",
+        "registry+https://github.com/rust-lang/crates.io-index#ordered-float@3.9.2",
         "registry+https://github.com/rust-lang/crates.io-index#parking_lot@0.12.5",
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic-util@0.2.4",
         "registry+https://github.com/rust-lang/crates.io-index#portable-atomic@1.11.1",
@@ -227671,7 +227907,7 @@
         }
       ],
       "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.61.2"
+        "registry+https://github.com/rust-lang/crates.io-index#windows-sys@0.52.0"
       ],
       "enabled_features": []
     },
@@ -234053,7 +234289,11 @@
       ],
       "enabled_features": [
         "Win32",
+        "Win32_Foundation",
         "Win32_Globalization",
+        "Win32_Security",
+        "Win32_System",
+        "Win32_System_Pipes",
         "default"
       ]
     },
@@ -234797,17 +235037,29 @@
         "Win32_Graphics_Dwm",
         "Win32_Graphics_Gdi",
         "Win32_Media",
+        "Win32_NetworkManagement",
+        "Win32_NetworkManagement_IpHelper",
         "Win32_Networking",
         "Win32_Networking_WinSock",
+        "Win32_Security",
+        "Win32_Security_Cryptography",
+        "Win32_Storage",
+        "Win32_Storage_FileSystem",
         "Win32_System",
         "Win32_System_Com",
         "Win32_System_Com_StructuredStorage",
+        "Win32_System_Console",
+        "Win32_System_DataExchange",
+        "Win32_System_Diagnostics",
+        "Win32_System_Diagnostics_Debug",
         "Win32_System_IO",
         "Win32_System_LibraryLoader",
+        "Win32_System_Memory",
         "Win32_System_Ole",
         "Win32_System_SystemInformation",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
+        "Win32_System_Time",
         "Win32_System_WindowsProgramming",
         "Win32_UI",
         "Win32_UI_Accessibility",
@@ -235600,12 +235852,10 @@
         "Win32_Storage_FileSystem",
         "Win32_System",
         "Win32_System_Console",
-        "Win32_System_DataExchange",
         "Win32_System_Diagnostics",
         "Win32_System_Diagnostics_Debug",
         "Win32_System_IO",
         "Win32_System_Memory",
-        "Win32_System_Ole",
         "Win32_System_Registry",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
@@ -236425,7 +236675,6 @@
         "Win32_System_SystemInformation",
         "Win32_System_SystemServices",
         "Win32_System_Threading",
-        "Win32_System_Time",
         "Win32_System_WindowsProgramming",
         "Win32_UI",
         "Win32_UI_Shell",
@@ -247725,204 +247974,6 @@
       ]
     },
     {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#zstd@0.13.3",
-      "name": "zstd",
-      "version": "0.13.3",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "source_kind": "registry",
-      "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "e91ee311a569c327171651566e07972200e76fcfe2242a4fa446149a3881c08a",
-      "license": "MIT",
-      "repository": "https://github.com/gyscos/zstd-rs",
-      "description": "Binding for the zstd compression library.",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "basic",
-          "kind": [
-            "example"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "benchmark",
-          "kind": [
-            "example"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "issue_182",
-          "kind": [
-            "test"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "stream",
-          "kind": [
-            "example"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "train",
-          "kind": [
-            "example"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": [
-            "zdict_builder"
-          ]
-        },
-        {
-          "name": "zstd",
-          "kind": [
-            "example"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "zstd",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "zstdcat",
-          "kind": [
-            "example"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {
-        "arrays": [
-          "zstd-safe/arrays"
-        ],
-        "bindgen": [
-          "zstd-safe/bindgen"
-        ],
-        "debug": [
-          "zstd-safe/debug"
-        ],
-        "default": [
-          "arrays",
-          "legacy",
-          "zdict_builder"
-        ],
-        "doc-cfg": [],
-        "experimental": [
-          "zstd-safe/experimental"
-        ],
-        "fat-lto": [
-          "zstd-safe/fat-lto"
-        ],
-        "legacy": [
-          "zstd-safe/legacy"
-        ],
-        "no_asm": [
-          "zstd-safe/no_asm"
-        ],
-        "pkg-config": [
-          "zstd-safe/pkg-config"
-        ],
-        "thin": [
-          "zstd-safe/thin"
-        ],
-        "thin-lto": [
-          "zstd-safe/thin-lto"
-        ],
-        "wasm": [],
-        "zdict_builder": [
-          "zstd-safe/zdict_builder"
-        ],
-        "zstdmt": [
-          "zstd-safe/zstdmt"
-        ]
-      },
-      "dependencies": [
-        {
-          "name": "clap",
-          "requirement": "^4.0",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": [
-            "derive"
-          ]
-        },
-        {
-          "name": "humansize",
-          "requirement": "^2.0",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "partial-io",
-          "requirement": "^0.5",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "walkdir",
-          "requirement": "^2.2",
-          "kind": "dev",
-          "optional": false,
-          "uses_default_features": true,
-          "features": []
-        },
-        {
-          "name": "zstd-safe",
-          "requirement": "^7.1.0",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": false,
-          "features": [
-            "std"
-          ]
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#zstd-safe@7.2.4"
-      ],
-      "enabled_features": [
-        "arrays",
-        "default",
-        "experimental",
-        "legacy",
-        "zdict_builder"
-      ]
-    },
-    {
       "id": "registry+https://github.com/rust-lang/crates.io-index#zstd@0.14.6",
       "name": "zstd",
       "version": "0.14.6",
@@ -248214,108 +248265,11 @@
       "resolved_dependencies": [
         "registry+https://github.com/rust-lang/crates.io-index#zstd-safe@8.5.0"
       ],
-      "enabled_features": []
-    },
-    {
-      "id": "registry+https://github.com/rust-lang/crates.io-index#zstd-safe@7.2.4",
-      "name": "zstd-safe",
-      "version": "7.2.4",
-      "source": "registry+https://github.com/rust-lang/crates.io-index",
-      "source_kind": "registry",
-      "registry": "https://github.com/rust-lang/crates.io-index",
-      "checksum": "8f49c4d5f0abb602a93fb8736af2a4f4dd9512e36f7f570d66e65ff867ed3b9d",
-      "license": "MIT OR Apache-2.0",
-      "repository": "https://github.com/gyscos/zstd-rs",
-      "description": "Safe low-level bindings for the zstd compression library.",
-      "is_workspace_member": false,
-      "targets": [
-        {
-          "name": "build-script-build",
-          "kind": [
-            "custom-build"
-          ],
-          "crate_types": [
-            "bin"
-          ],
-          "required_features": []
-        },
-        {
-          "name": "zstd_safe",
-          "kind": [
-            "lib"
-          ],
-          "crate_types": [
-            "lib"
-          ],
-          "required_features": []
-        }
-      ],
-      "features": {
-        "arrays": [],
-        "bindgen": [
-          "zstd-sys/bindgen"
-        ],
-        "debug": [
-          "zstd-sys/debug"
-        ],
-        "default": [
-          "arrays",
-          "legacy",
-          "zdict_builder"
-        ],
-        "doc-cfg": [],
-        "experimental": [
-          "zstd-sys/experimental"
-        ],
-        "fat-lto": [
-          "zstd-sys/fat-lto"
-        ],
-        "legacy": [
-          "zstd-sys/legacy"
-        ],
-        "no_asm": [
-          "zstd-sys/no_asm"
-        ],
-        "pkg-config": [
-          "zstd-sys/pkg-config"
-        ],
-        "seekable": [
-          "zstd-sys/seekable"
-        ],
-        "std": [
-          "zstd-sys/std"
-        ],
-        "thin": [
-          "zstd-sys/thin"
-        ],
-        "thin-lto": [
-          "zstd-sys/thin-lto"
-        ],
-        "zdict_builder": [
-          "zstd-sys/zdict_builder"
-        ],
-        "zstdmt": [
-          "zstd-sys/zstdmt"
-        ]
-      },
-      "dependencies": [
-        {
-          "name": "zstd-sys",
-          "requirement": "^2.0.15",
-          "kind": "normal",
-          "optional": false,
-          "uses_default_features": false,
-          "features": []
-        }
-      ],
-      "resolved_dependencies": [
-        "registry+https://github.com/rust-lang/crates.io-index#zstd-sys@2.2.1+zstd.1.6.0"
-      ],
       "enabled_features": [
         "arrays",
+        "default",
         "experimental",
         "legacy",
-        "std",
         "zdict_builder"
       ]
     },
@@ -248461,7 +248415,11 @@
       ],
       "enabled_features": [
         "alloc",
-        "std"
+        "arrays",
+        "experimental",
+        "legacy",
+        "std",
+        "zdict_builder"
       ]
     },
     {
