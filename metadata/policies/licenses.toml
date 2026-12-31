@@ -13,6 +13,7 @@ allowed = [
     "BSD-2-Clause",
     "BSD-3-Clause",
     "BSL-1.0",
+    "bzip2-1.0.6",
     "CC0-1.0",
     "CDLA-Permissive-2.0",
     "ISC",
@@ -24,6 +25,7 @@ allowed = [
     "Unlicense",
     "Unicode-3.0",
     "Unicode-DFS-2016",
+    "WTFPL",
     "Zlib",
     "zlib-acknowledgement",
 ]
